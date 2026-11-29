@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "status": "PUBLISHED",
+  "issueDateKST": "2026-11-27",
+  "issueNumber": 69,
+  "issueLabel": "제69호",
+  "schedule": "Mon-Fri 08:00 KST",
+  "publishedAt": "2026-11-26T23:01:06.682Z",
+  "previousIssueDateKST": "2026-11-20",
+  "components": {
+    "marketDateKST": "2026-11-27",
+    "marketDataDate": "2026-11-25",
+    "newsDateKST": "2026-11-27",
+    "competitorDateKST": "2026-11-27",
+    "aiDateKST": "2026-11-27",
+    "aiUsesCompetitorIntelligence": true
+  }
+}
