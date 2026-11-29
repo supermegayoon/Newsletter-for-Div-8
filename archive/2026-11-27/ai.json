@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "asOf": "2026-11-27T01:06:23.159Z",
+  "generatedDateKST": "2026-11-27",
+  "schedule": "Mon-Fri 08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "usesCompetitorIntelligence": true,
+  "competitorDateKST": "2026-11-27",
+  "insight": {
+    "headline": {
+      "kr": "2026년 11월 27일 8담당 데일리 마켓 브리프: Holiday 시즌 풀필먼트 및 블랙프라이데이 promotion 총력",
+      "en": "Team 8 Daily Market Brief - Nov 27, 2026: Holiday Fulfillment & Black Force Promotion Strategies"
+    },
+    "summary": {
+      "kr": "주요 바이어들이 Holiday 시즌을 맞아 온디맨드 배송 확대와 대규모 할인 행사를 본격화하고 있습니다. Kohl's와 Macy's는 매장 기반 물류와 이벤트를 강화하고 있으며, A&F는 견고한 실적 모멘텀을 바탕으로 sourcing 수요를 자극하고 있습니다.",
+      "en": "Key buyers are scaling up on-demand delivery and aggressive promotional campaigns for the holiday season. Kohl's and Macy's are enhancing store-based fulfillment and events, while A&F continues to drive strong sourcing demand backed by solid earnings momentum."
+    },
+    "tags": [
+      "#Team8Daily",
+      "#Holiday2026",
+      "#BlackFriday",
+      "#ApparelSourcing"
+    ],
+    "buyerInsights": [
+      {
+        "buyer": "Kohl's",
+        "kr": "1,100개 이상 매장에서 온디맨드 배송을 개시하며 연말 E-commerce 물동량을 극대화하고 있습니다. Target 등의 경쟁 구도를 고려할 때 빠른 재고 회전과 신속한 reorder 대응이 필수적입니다.",
+        "en": "Kohl's launched on-demand delivery across 1,100+ stores to maximize holiday e-commerce volume. Considering competitor moves like Target, rapid inventory turns and agile reorder support are critical."
+      },
+      {
+        "buyer": "A&F / Hollister",
+        "kr": "Q3 11% 매출 성장과 guidance 상향에 힘입어 탄탄한 실적 모멘텀을 유지 중입니다. American Eagle의 친환경 세탁 및 promotion 공세에 대응해 차별화된 디자인과 품질 경쟁력을 어필해야 합니다.",
+        "en": "A&F maintains solid momentum backed by 11% Q3 sales growth and an upgraded outlook. To counter moves by American Eagle, we must highlight differentiated design and quality competitiveness."
+      },
+      {
+        "buyer": "Macy's",
+        "kr": "제100회 추수감사절 Parade 성료 및 500개 이상의 블랙프라이데이 패션 딜을 전개하며 초기 재고 소진에 집중하고 있습니다. Nordstrom 등의 세일 공세 속에서 sell-through 모니터링이 중요합니다.",
+        "en": "Macy's successfully hosted its 100th parade and launched 500+ Black Friday fashion deals to accelerate sell-through. Close sell-through monitoring is needed amid aggressive promotions from rivals like Nordstrom."
+      }
+    ],
+    "opportunities": [
+      {
+        "kr": "A&F의 실적 호조 및 연간 guidance 상향에 따른 추가 reorder 및 신규 sourcing 물량 선점 기회 활용",
+        "en": "Capture potential reorder and new sourcing volume expansions driven by A&F's strong earnings and raised outlook."
+      },
+      {
+        "kr": "Kohl's 및 Macy's의 Holiday E-commerce 물동량 급증에 맞춘 긴급 벤더 배송 및 재고 최적화 제안",
+        "en": "Pitch expedited vendor logistics and inventory optimization to support Kohl's and Macy's surging holiday e-commerce volume."
+      },
+      {
+        "kr": "주요 경쟁사(Target, American Eagle, Nordstrom)의 promotion 트렌드 분석을 통한 바이어 맞춤형 상품 제안",
+        "en": "Deliver tailored buyer assortment proposals by benchmarking promotional trends from key competitors (Target, American Eagle, Nordstrom)."
+      }
+    ],
+    "risk": {
+      "level": "MEDIUM",
+      "kr": "블랙프라이데이 직후 초기 재고 소진율 저조 시 연말 추가 오더 감소 및 promotion margin 압박 우려",
+      "en": "Risk of reduced year-end reorders and margin pressure if early sell-through rates fall short following Black Friday."
+    },
+    "actions": [
+      {
+        "owner": "Team 8",
+        "kr": "Kohl's의 온디맨드 배송 확대에 따른 당사 물류 및 lead time 준수 여부 재점검",
+        "en": "Re-verify internal logistics and lead-time adherence in line with Kohl's expanded on-demand delivery."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "A&F 향 추가 reorder 가능 품목 리스트업 및 생산 일정 사전 조율",
+        "en": "List potential reorder items for A&F and pre-coordinate production schedules."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "Macy's 및 주요 바이어의 블랙프라이데이 sell-through 데이터 일일 모니터링 체계 가동",
+        "en": "Activate a daily monitoring system for Black_Friday sell-through data across Macy's and core buyers."
+      }
+    ]
+  }
+}
