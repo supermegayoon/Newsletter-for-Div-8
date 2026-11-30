@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "asOf": "2026-11-29T23:01:01.794Z",
+  "generatedDateKST": "2026-11-30",
+  "schedule": "Mon-Fri 08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "usesCompetitorIntelligence": true,
+  "competitorDateKST": "2026-11-30",
+  "insight": {
+    "headline": {
+      "kr": "Abercrombie & Fitch 실적 호조 및 Holiday 사이버 위크 promotion 총력전",
+      "en": "Abercrombie & Fitch Guidance Raise and Holiday Cyber Week Promotion Intensifies"
+    },
+    "summary": {
+      "kr": "A&F가 견조한 의류 수요를 바탕으로 연간 전망을 상향 조정한 가운데, Kohl's와 Macy's 등 주요 바이어들은 블랙 프라이데이 및 사이버 위크 promotion을 연장하며 재고 소진과 traffic 확보에 집중하고 있습니다.",
+      "en": "As A&F raises annual forecasts on strong apparel demand, major buyers like Kohl's and Macy's extend Black Friday and Cyber Week promotions to drive traffic and inventory clearance."
+    },
+    "tags": [
+      "#HolidaySeason",
+      "#CyberWeek",
+      "#ApparelDemand",
+      "#VendorStrategy"
+    ],
+    "buyerInsights": [
+      {
+        "buyer": "Kohl's",
+        "kr": "추수감사절 offline 매장 휴점에도 불구하고 Uber와의 온디맨드 배송 Partnership 및 공격적인 사이버 위크 딜을 전개하며 디지털/풀필먼트 경쟁력을 강화하고 있습니다.",
+        "en": "Despite store closures on Thanksgiving, Kohl's is enhancing digital and fulfillment competitiveness through an on-demand delivery partnership with Uber and aggressive Cyber Week deals."
+      },
+      {
+        "buyer": "A&F / Hollister",
+        "kr": "강력한 의류(Apparel) 수요에 힘입어 3분기 기록적 실적과 연간 실적 전망을 상향 조정하였으며, Holiday 시즌 주도권을 공고히 하고 있습니다.",
+        "en": "Driven by strong apparel demand, A&F posted record Q3 results, raised annual guidance, and solidified its leadership position for the holiday season."
+      },
+      {
+        "buyer": "Macy's",
+        "kr": "추수감사절 Parade 및 Holiday 윈도우 디스플레이 등 offline traffic 유인 프로그램을 본격 가동하며 시즌 sell-through 모니터링이 필요한 시점입니다.",
+        "en": "Macy's launched core offline traffic drivers such as the Thanksgiving Day Parade and holiday windows, requiring close monitoring of seasonal sell-through."
+      }
+    ],
+    "opportunities": [
+      {
+        "kr": "A&F의 실적 호조에서 확인된 견조한 의류 소비 트렌드를 반영하여 인기 품목 중심의 reorder 및 추가 물량 준비 전략 수립",
+        "en": "Formulate reorder and supplementary production strategies centered on top-performing items, reflecting robust apparel consumer trends seen in A&F's strong earnings."
+      },
+      {
+        "kr": "Kohl's 및 주요 유통사의 사이버 위크 연장 promotion에 대응해 가격 경쟁력 있는 번들 상품 및 실속형 기획 아이템 제안",
+        "en": "Propose competitively priced bundle deals and value-driven items responding to Kohl's and other retailers' extended Cyber Week promotions."
+      }
+    ],
+    "risk": {
+      "level": "MEDIUM",
+      "kr": "경쟁사들의 대대적인 연장 할인 및 클리어런스 공세(예: JCPenney, Nordstrom Rack)로 인한 margin 압박 및 재고 소진 경쟁 심화",
+      "en": "Intensified margin pressure and inventory clearance competition due to aggressive extended markdowns and clearance sales by competitors (e.g., JCPenney, Nordstrom Rack)."
+    },
+    "actions": [
+      {
+        "owner": "Team 8",
+        "kr": "주요 바이어별 사이버 위크 초기 sell-through 데이터 분석 및 주력 category별 재고 현황 긴급 점검",
+        "en": "Analyze initial Cyber Week sell-through data by major buyer and urgently review inventory status across key categories."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "환율 하락(USD/KRW) 및 원자재(코튼) 가격 변동성에 따른 원가 구조 점검 및 대응 방안 마련",
+        "en": "Review cost structures and prepare countermeasures against USD/KRW exchange rate drops and cotton price volatility."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "Holiday 시즌 이후의 reorder 수요에 선제적으로 대응하기 위한 협력사 생산 일정 조율",
+        "en": "Coordinate production schedules with vendors to proactively respond to post-holiday season reorder demand."
+      }
+    ]
+  }
+}
