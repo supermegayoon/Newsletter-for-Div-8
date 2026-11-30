@@ -1,54 +1,45 @@
 {
   "ok": true,
-  "asOf": "2026-11-29T23:56:07.985Z",
-  "generatedDateKST": "2026-11-30",
+  "asOf": "2026-11-30T23:41:09.673Z",
+  "generatedDateKST": "2026-12-01",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "items": [
     {
       "level": "HIGH",
-      "title_kr": "USTR의 방글라데시 등 14개국 대상 Section 301 과잉생산 관세(15~40%) 추진",
-      "title_en": "USTR Proposes Section 301 Overcapacity Tariffs of 15% to 40% on 14 Trading Partners Including Bangladesh",
-      "body_kr": "미국 무역대표부(USTR)가 구조적 과잉생산 조사를 바탕으로 방글라데시를 포함한 14개 교역국의 의류 및 직물 수출품에 15~40% 수준의 Section 301 관세 부과를 제안했습니다.",
-      "body_en": "The USTR has issued determinations proposing Section 301 tariffs ranging from 15% to 40% on apparel and textile exports from 14 trading partners, including Bangladesh, based on structural excess capacity investigations.",
-      "action_kr": "방글라데시 및 대상국가 소싱 비중을 재검토하고, 관세 비용 반영에 따른 원가(costing) 및 마진 영향 분석을 즉시 개시할 것.",
-      "action_en": "Re-evaluate sourcing exposure in Bangladesh and targeted countries, and immediately analyze the impact of proposed tariffs on costing and margins.",
+      "title_kr": "USTR Section 301 제조 과잉설비 관세 제안",
+      "title_en": "USTR Proposes Section 301 Manufacturing Overcapacity Tariffs",
+      "body_kr": "USTR이 구조적 과잉 설비 조사에 따라 14개 교역 상대국을 대상으로 15%~40% 수준의 Section 301 관세 부상을 제안했습니다.",
+      "body_en": "The USTR has proposed Section 301 tariffs ranging from 15% to 40% on 14 trading partners following structural excess capacity investigations.",
+      "action_kr": "영향을 받는 소싱 국가별 관세 리스크를 검토하고, 우회 생산 기지 및 대안 Sourcing 믹스 재조정을 준비하세요.",
+      "action_en": "Review tariff risks by sourcing country and prepare to adjust sourcing mixes and alternative production hubs.",
+      "source": "Foley & Lardner LLP",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVJEZm01ZGdLTTJxbmZPM2ZlYmhvYU5SU0pPR0tYQUxYcGpMdVoxM0pXY09ldlZ0UEdMQkdibEpGMktWZ2RvbUFaeUplRW4tMXFoNUVOYlMwZG1mZy1makQ5d0NJUFBFdGM0QUdBeVd3OTNfVkFTU3N2bW1BWDFlMzVPZnBFc2E5MkY4TGNqcDlMTS1lOHhBek1pZE1tQUZmdDN4R0w0UjR2UU45QmxMTjhmTXpLYk5SaDBVLU96ZGRkcUhmOXRrRVBwZGdqOGcwZEQ0?oc=5",
+      "date": "2026.11.30"
+    },
+    {
+      "level": "HIGH",
+      "title_kr": "미국 신규 관세안, 방글라데시 등 주요 의류 수출국 타격",
+      "title_en": "Proposed US Tariffs Put Major Apparel Exporters Like Bangladesh Under Pressure",
+      "body_kr": "미국의 새로운 관세 제안으로 방글라데시를 포함한 주요 국가의 의류 수출이 큰 압박을 받으며 소싱 경쟁 구도가 흔들리고 있습니다.",
+      "body_en": "New U.S. tariff proposals put major apparel exporters like Bangladesh under pressure, shifting the competitive sourcing landscape.",
+      "action_kr": "방글라데시 및 인도 등 타깃 국가의 costing 변동성을 시뮬레이션하고 바이어 제안 가격 방어 전략을 수립하세요.",
+      "action_en": "Simulate costing volatility for targeted countries like Bangladesh and formulate pricing defense strategies for buyers.",
       "source": "Textile Today",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1JBMXlxdnlkMVNkVHZvQXRKZ1JQM0V2SnpDd0ZmZ2ZZelk2Z3JPTHFwV3ViUkN2UkVOaDhxWFRYVlBSNURGaTJoR0h4Tlpld2hpaTRKOHpCQU9nTXNwSWY4TW5mWDFubE02ek5BXzBUQ2luYk1aRmNOTkozbDVWY3FnOHB2ZGJxQzFUa0VGRlJ6bmh6OFVWNndtdmxjS25NN2pSeA?oc=5",
       "date": "2026.11.28"
     },
     {
-      "level": "HIGH",
-      "title_kr": "인도네시아 의류협회, 미국 시장 내 섬유 수출 관세 확정 촉구",
-      "title_en": "Indonesian Garment Association Urges Government to Secure Textile Export Tariffs in US Market",
-      "body_kr": "Amid evolving U.S. tariff proposals and trade pressures, the Indonesian Garment Association is urging government action to secure predictable textile export tariffs in the U.S. market, increasing supply chain uncertainty.",
-      "action_kr": "인도네시아 벤더들의 생산 캐파(capacity) 변동성을 모니터링하고 대체 소싱 포트폴리오를 점검할 것.",
-      "action_en": "Monitor capacity volatility among Indonesian vendors and review alternative sourcing portfolios.",
-      "source": "BigGo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aYlBBWkJmaUd1YnAxYlJveDc2eVlZTGthTHVQTTMwVEVaOXNYWU1XZ1pzWTI3OVVyZzdNMFJBS21NNUQ0T2Q0OUxNYl9KRUNSdC13SGoyazFTQ2xWbWpfQmdwTDlCRVdHMmNNV3ZENlpIQjdTRHc?oc=5",
-      "date": "2026.11.27"
-    },
-    {
       "level": "MEDIUM",
-      "title_kr": "AAFA 연구, CAFTA-DR 지역 내 섬유 대 섬유 재활용 잠재력 조명",
+      "title_kr": "AAFA, CAFTA-DR 지역 내 섬유 간 리사이클링 잠재력 조명",
       "title_en": "AAFA Study Highlights Textile-to-Textile Recycling Potential in CAFTA-DR",
-      "body_kr": "The AAFA has highlighted textile-to-textile recycling potential and infrastructure developments within the CAFTA-DR region in a recent study.",
-      "action_kr": "CAFTA-DR 지역 협력사들과 연계하여 친환경 순환 경제 및 지속 가능한 리사이클 소싱 요건을 선제적으로 준비할 것.",
-      "action_en": "Proactively prepare sustainable recycled sourcing requirements in collaboration with CAFTA-DR regional partners.",
+      "body_kr": "AAFA 연구에 따르면 CAFTA-DR 지역은 향후 친환경 의류 생산을 위한 섬유 간 리사이클링(textile-to-textile) 인프라 확대 잠재력이 높습니다.",
+      "body_en": "AAFA research highlights strong potential for expanding textile-to-textile recycling infrastructure within the CAFTA-DR region for sustainable apparel.",
+      "action_kr": "CAFTA-DR 기반 바이어의 친환경 소싱 요구에 맞춰 리사이클드 원단 공급망과 인증 현황을 사전 점검하세요.",
+      "action_en": "Pre-audit recycled fabric supply chains and certifications to meet eco-sourcing demands from CAFTA-DR-based buyers.",
       "source": "Yahoo Finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTDNfbHFObXVWYXNzRzl5dU9Qc2ZJckppU2ZJNVdDQ1dnN0xsMzNxQ2c5djZUeVN6Z0p5T3BlVVRVTHR1ZjJ0MGE4aUNRdUwzMkJ6LVVMTEZYOTFmQXVQb0dEbE1zWGgxRGhXV0c4ZEVZb2RjWXhfNnhOWHZZUmJfQ1FIQU4yWjQxQTB3?oc=5",
       "date": "2026.11.23"
-    },
-    {
-      "level": "MEDIUM",
-      "title_kr": "GLP-1 체중감량 약물 확산, 패션 소비 트렌드 및 핏 선호도에 영향",
-      "title_en": "GLP-1 Weight-Loss Drugs Quietly Redirecting U.S. Consumer Spending and Sizing Preferences",
-      "body_kr": "The rise of GLP-1 weight-loss drugs is subtly shifting U.S. consumer spending patterns and body shapes, altering apparel fit and silhouette preferences.",
-      "action_kr": "MD 및 디자인 팀은 향후 미국 바이어들의 사이즈 라인업 조정 및 신규 핏 트렌드 요청에 대비할 것.",
-      "action_en": "Prepare merchandising and design teams for potential adjustments in size lineups and new fit trends requested by U.S. buyers.",
-      "source": "Latin Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Xb2h3bFE0NkpzRlpMT2Jaek1VQ05KbGxJUGVpVjZzN19IbFFYYVJpYkJoWXZrQTNjMFFLaUdISndxQ25fRDdiTlNzRW9iRmx3RlkwZGRRR2dMTUVrbWFESFZNOUo5eFNtY1F4aTNaSXQ0SUJ2Z0pMamxBeW5pZw?oc=5",
-      "date": "2026.11.28"
     }
   ]
 }
