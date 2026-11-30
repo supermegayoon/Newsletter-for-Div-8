@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "asOf": "2026-11-29T23:00:34.372Z",
+  "generatedDateKST": "2026-11-30",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 0,
+    "within7d": 3,
+    "total": 4,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Abercrombie & Fitch",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "실적 및 전망 상향",
+      "category_en": "Earnings & Guidance",
+      "date": "2026.11.25",
+      "title_kr": "Abercrombie & Fitch, 강력한 apparel 수요 힘입어 연간 sales 및 profit guidance 상향",
+      "title_en": "Abercrombie & Fitch Raises Annual Sales and Profit Forecast on Strong Apparel Demand",
+      "body_kr": "Abercrombie & Fitch는 강력한 apparel 수요에 힘입어 3분기 기록적인 sales를 달성하며 연간 sales와 profit outlook을 상향 조정했습니다. 이는 최근 retail 시장의 견조한 소비 trend를 반영하는 지표로, vendor들의 reorder 및 물량 준비 전략에 긍정적인 시그널을 줍니다.",
+      "body_en": "Abercrombie & Fitch posted record Q3 sales and raised its annual outlook driven by strong apparel demand. This signals robust consumer momentum, supporting vendor reorder strategies.",
+      "source": "Chain Store Age",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTzExNmdzN1ZqZXBfREVNSVdpd0tZeGYzODhweHVFY0ZpOUIzWF94aENKS0Rrb2x0R0hCUmk3MHR0YmMxZ2pYeVRtZUVYbEVveEt0bEluS0diUUUxdkpSQkhseldmQkZlWENrUG92dTdseklyRllEVHBwMVN2Vmc5OFVDX2p5RVk?oc=5",
+      "ageHours": 103.9097613888889
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "매장 및 마케팅",
+      "category_en": "Stores & Marketing",
+      "date": "2026.11.25",
+      "title_kr": "Macy's, Thanksgiving Day Parade 100주년 맞이 Holiday merchandise 및 window display 공개",
+      "title_en": "Macy's Unveils Thanksgiving Day Parade and Holiday Windows in New York",
+      "body_kr": "Macy's가 Thanksgiving Day Parade와 연계된 다양한 Holiday merchandise와 뉴욕 플래그십 store의 holiday window display를 공개했습니다. 연말 store traffic을 견인하는 핵심 seasonal 프로그램으로, 향후 sell-through 추이를 모니터링해야 합니다.",
+      "body_en": "Macy's launched its historic Thanksgiving Day Parade and iconic holiday windows to drive store traffic. Retail teams should monitor these seasonal sell-through results.",
+      "source": "New York Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNXy1HZkRzLU5za3Z4YW1IVlBFZFhfakxUa2MzbFROSk5sY3F1cGtjTUhYclJTWkNQM1JMU0FWVDRRQWgxbHg4LWNyZWN3VzQ0Z1JsclVSWXdhTmJVM3BiVVhkWFZCdXZuOTgtNWVpVjQ4b0hZdGliSmZXdHNFR2xZUFB3Sk1idEliZ3BLWVI5Tkx5cTRJeVM0NlhCTQ?oc=5",
+      "ageHours": 100.70811583333334
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "promotion 및 실적",
+      "category_en": "Promotion & Earnings",
+      "date": "2026.11.25",
+      "title_kr": "Kohl's, Thanksgiving 휴점 속 Thanksgiving Day Parade 및 Black Friday Cyber Deals 전개",
+      "title_en": "Kohl's Closes Stores on Thanksgiving While Launching Aggressive Black Friday Cyber Deals",
+      "body_kr": "Kohl's는 Thanksgiving 당일 offline store 문을 닫는 대신 적극적인 Black Friday와 Cyber Deals promotion을 전개했습니다. 특히 private brand와 footwear category의 매출 호조가 전체 sales 성장을 견인한 것으로 나타났습니다.",
+      "body_en": "Kohl's closed brick-and-mortar stores on Thanksgiving while rolling out aggressive Cyber Deals. Private brands and footwear categories drove solid sales growth during the holiday window.",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjR3WTF5MWhWQWtFUDRMMVBiN290dWt5aDZETXpwWmhWT0pqR2FDeUNaakdDYTdRTjJLTEVjeFB0UVpsRWh1dnNPazZqY211bGt0NllPT0dkbUZBMEN0UzBWNmwtTWQ3emFrWWNEWGp1LVkzUnVkaTNyN2tfeFoySnVodVBIWGhFMjZwbzhxTXAzaGtUUWVoNXJpVXo2VGtVMXJF?oc=5",
+      "ageHours": 96.224755
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "물류 및 배송",
+      "category_en": "Fulfillment Partnership",
+      "date": "2026.11.18",
+      "title_kr": "Kohl's, Uber와 Partnership 체결하고 전국 단위 on-demand delivery retail channel 도입",
+      "title_en": "Kohl's Partners with Uber to Launch Nationwide On-Demand Delivery Retail Channel",
+      "body_kr": "Kohl's가 Uber와의 partnership을 통해 미국 전역에 걸쳐 on-demand delivery retail channel을 공식 론칭했습니다. Holiday season의 급증하는 고객 fulfillment 수요에 대응하고 offline store 기반의 배송 경쟁력을 높이기 위한 조치입니다.",
+      "body_en": "Kohl's launched a nationwide on-demand delivery partnership with Uber. This fulfillment expansion targets surging holiday consumer demand and leverages store inventory for fast delivery.",
+      "source": "Fashion United",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1ZlTkxIemh2OXR5dlN1M3A4aTJuUTB3TmNXRDJCRndDOUVtUlBEUTB3ZzAtM3pqdHRrQkxDZEdkbW1RWUVOTVVKamIzWG9FQ0ZHYzFJM2d0MmpRZkJ4NnBzXzNma001SjBTa2c1QXdzdHpCNFhmSzFwTld3alBVZm9qSXJyaFd5dEFIM2RHTVVWRXF3NExfdlRDN0pLdGpkeHQxbFpHY3NuVjZtbWQza2RzcktxUzg?oc=5",
+      "ageHours": 279.0080883333333
+    }
+  ]
+}
