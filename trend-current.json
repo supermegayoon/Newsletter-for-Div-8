@@ -1,45 +1,57 @@
 {
   "ok": true,
-  "asOf": "2026-11-30T23:41:09.673Z",
-  "generatedDateKST": "2026-12-01",
+  "asOf": "2026-12-01T23:48:19.362Z",
+  "generatedDateKST": "2026-12-02",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "items": [
     {
       "level": "HIGH",
-      "title_kr": "USTR Section 301 제조 과잉설비 관세 제안",
-      "title_en": "USTR Proposes Section 301 Manufacturing Overcapacity Tariffs",
-      "body_kr": "USTR이 구조적 과잉 설비 조사에 따라 14개 교역 상대국을 대상으로 15%~40% 수준의 Section 301 관세 부상을 제안했습니다.",
-      "body_en": "The USTR has proposed Section 301 tariffs ranging from 15% to 40% on 14 trading partners following structural excess capacity investigations.",
-      "action_kr": "영향을 받는 소싱 국가별 관세 리스크를 검토하고, 우회 생산 기지 및 대안 Sourcing 믹스 재조정을 준비하세요.",
-      "action_en": "Review tariff risks by sourcing country and prepare to adjust sourcing mixes and alternative production hubs.",
-      "source": "Foley & Lardner LLP",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVJEZm01ZGdLTTJxbmZPM2ZlYmhvYU5SU0pPR0tYQUxYcGpMdVoxM0pXY09ldlZ0UEdMQkdibEpGMktWZ2RvbUFaeUplRW4tMXFoNUVOYlMwZG1mZy1makQ5d0NJUFBFdGM0QUdBeVd3OTNfVkFTU3N2bW1BWDFlMzVPZnBFc2E5MkY4TGNqcDlMTS1lOHhBek1pZE1tQUZmdDN4R0w0UjR2UU45QmxMTjhmTXpLYk5SaDBVLU96ZGRkcUhmOXRrRVBwZGdqOGcwZEQ0?oc=5",
-      "date": "2026.11.30"
+      "title_kr": "USTR, 14개국 대상 Section 301 제조 과잉생산 관세 제안 (1월 5일 의견 마감)",
+      "title_en": "USTR Proposes Section 301 Overcapacity Tariffs on 14 Economies (Comments Due Jan 5)",
+      "body_kr": "미국 무역대표부(USTR)가 14개 경제권을 대상으로 과잉생산 대응 Section 301 관세를 제안했으며, 2027년 1월 5일까지 의견 수렴을 진행합니다.",
+      "body_en": "The USTR has proposed Section 301 overcapacity tariffs targeting 14 economies, with public comments due on January 5, 2027.",
+      "action_kr": "영향권 내 소싱 국가의 관세 리스크를 검토하고, 주요 바이어와의 코스팅 및 공급망 다변화 전략을 재점검하세요.",
+      "action_en": "Review tariff risks in affected sourcing countries and reassess costing and supply chain diversification with key buyers.",
+      "source": "JD Supra",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV29MOUJXaEExbmY3TjFHODNxMXVaSVhaazJLMVlHT010ZXFJQTV4OW5LRWhrbjBSbXg1WmQzVW1hbXpqV0ZiU2xFdUpISXVHVjBRaEdVUl9ISU1lT3JVR1BZdDhFR1dwQ1p3S2pZa3dGekdUV0V1U3dGdFRDRXRjUXFaRjZneV9mTWc?oc=5",
+      "date": "2026.12.01"
     },
     {
-      "level": "HIGH",
-      "title_kr": "미국 신규 관세안, 방글라데시 등 주요 의류 수출국 타격",
-      "title_en": "Proposed US Tariffs Put Major Apparel Exporters Like Bangladesh Under Pressure",
-      "body_kr": "미국의 새로운 관세 제안으로 방글라데시를 포함한 주요 국가의 의류 수출이 큰 압박을 받으며 소싱 경쟁 구도가 흔들리고 있습니다.",
-      "body_en": "New U.S. tariff proposals put major apparel exporters like Bangladesh under pressure, shifting the competitive sourcing landscape.",
-      "action_kr": "방글라데시 및 인도 등 타깃 국가의 costing 변동성을 시뮬레이션하고 바이어 제안 가격 방어 전략을 수립하세요.",
-      "action_en": "Simulate costing volatility for targeted countries like Bangladesh and formulate pricing defense strategies for buyers.",
-      "source": "Textile Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1JBMXlxdnlkMVNkVHZvQXRKZ1JQM0V2SnpDd0ZmZ2ZZelk2Z3JPTHFwV3ViUkN2UkVOaDhxWFRYVlBSNURGaTJoR0h4Tlpld2hpaTRKOHpCQU9nTXNwSWY4TW5mWDFubE02ek5BXzBUQ2luYk1aRmNOTkozbDVWY3FnOHB2ZGJxQzFUa0VGRlJ6bmh6OFVWNndtdmxjS25NN2pSeA?oc=5",
-      "date": "2026.11.28"
+      "level": "MEDIUM",
+      "title_kr": "매이시스, 3분기 실적 발표 및 홀리데이 시즌 수요·매장 개편 집중",
+      "title_en": "Macy's Q3 Preview: Holiday Demand and Store Revamp in Focus",
+      "body_kr": "매이시스가 3분기 실적 발표를 통해 홀리데이 시즌 소비자 수요 대응과 매장 리뱀프 전략에 집중하고 있습니다.",
+      "body_en": "Macy's Q3 preview highlights a strong focus on holiday consumer demand and store revamp strategies.",
+      "action_kr": "매이시스의 홀리데이 시즌 리오더 및 매장 개편에 맞춘 의류 재고 및 납기 일정을 철저히 관리하세요.",
+      "action_en": "Strictly manage apparel inventory and delivery schedules aligned with Macy's holiday season reorders and store revamps.",
+      "source": "Fibre2Fashion",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUzBqREVudVItOHFScnY3UWJBMHQ4c3dzZV9VSS1LQlpmUF9JYW4wd1pySUlCNVNhTFl3NjZWeWhfMm0ydFc1SVFMUXpzckVfaE56YzBrV2swTzVjVVJHTnlHdTh0ZEdiWTFaa0ozREJxbWRZLVJRZkFTU0F2SnZoZGF5czJ1dXQ0ZTEyb3lNSEh6MmZkUGxDV1FWakFjOUtiNVc5VXFENkZsZUp4R0lBSjlscHdNUTNmRF9VSUg0dG1QSEo4X0JHcWEwc0t5OU5FY05faGRiQld4dw?oc=5",
+      "date": "2026.12.01"
     },
     {
       "level": "MEDIUM",
       "title_kr": "AAFA, CAFTA-DR 지역 내 섬유 간 리사이클링 잠재력 조명",
       "title_en": "AAFA Study Highlights Textile-to-Textile Recycling Potential in CAFTA-DR",
-      "body_kr": "AAFA 연구에 따르면 CAFTA-DR 지역은 향후 친환경 의류 생산을 위한 섬유 간 리사이클링(textile-to-textile) 인프라 확대 잠재력이 높습니다.",
-      "body_en": "AAFA research highlights strong potential for expanding textile-to-textile recycling infrastructure within the CAFTA-DR region for sustainable apparel.",
-      "action_kr": "CAFTA-DR 기반 바이어의 친환경 소싱 요구에 맞춰 리사이클드 원단 공급망과 인증 현황을 사전 점검하세요.",
-      "action_en": "Pre-audit recycled fabric supply chains and certifications to meet eco-sourcing demands from CAFTA-DR-based buyers.",
+      "body_kr": "미국의류신발협회(AAFA) 연구에 따르면 CAFTA-DR 지역 내에서 섬유-대-섬유(textile-to-textile) 리사이클링 역량이 주목받고 있습니다.",
+      "body_en": "An AAFA study highlights growing textile-to-textile recycling potential and capabilities within the CAFTA-DR region.",
+      "action_kr": "CAFTA-DR 지역 바이어들의 친환경 리사이클링 소싱 요구에 맞춰 원단 조달 및 지속가능성 인증을 준비하세요.",
+      "action_en": "Prepare fabric sourcing and sustainability certifications to meet eco-friendly recycling demands from CAFTA-DR buyers.",
       "source": "Yahoo Finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTDNfbHFObXVWYXNzRzl5dU9Qc2ZJckppU2ZJNVdDQ1dnN0xsMzNxQ2c5djZUeVN6Z0p5T3BlVVRVTHR1ZjJ0MGE4aUNRdUwzMkJ6LVVMTEZYOTFmQXVQb0dEbE1zWGgxRGhXV0c4ZEVZb2RjWXhfNnhOWHZZUmJfQ1FIQU4yWjQxQTB3?oc=5",
       "date": "2026.11.23"
+    },
+    {
+      "level": "MEDIUM",
+      "title_kr": "맥킨지, 2027년 패션 트렌드 발표… 미국 시장 최대 성장에 주목",
+      "title_en": "McKinsey Reports US to Record Largest Rise in Fashion Spending Through 2028",
+      "body_kr": "맥킨지의 2027년 패션 전망 보고서에 따르면 미국이 향후 패션 지출 증가폭이 가장 큰 시장이 될 것으로 예상됩니다.",
+      "body_en": "McKinsey's fashion report indicates the US will record the largest increase in fashion spending through 2028.",
+      "action_kr": "미국 시장을 타겟으로 하는 바이어들의 물량 확대 계획에 맞춰 생산 capacity를 선제적으로 확보하세요.",
+      "action_en": "Proactively secure production capacity to match volume expansion plans from buyers targeting the US market.",
+      "source": "Fibre2Fashion",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNC1GeS1nUFRlM3BIOUJUdXlGRzFWZExNdVd2NTdRb29RcTA4TW0yb0MtTG13TXY0NjV0eWlBaVRaRDlFY3NqS2R0ZEJscHZFOXJyLXdDUm9CYlk0anNZbWRBMHhob3dzQjk3djk1czU1T0FucEVFMjlKY2cxZTI4alYxallXbEpydVJzbWt3Ql9sekJxdWNsd09ncHN3RlFBQk5FbDNKb3RnRmU2cGR0dUVMdDNmdGlaWDQ5ZzdJYlhESWhYVmowQWh1alU2X1VuTmFMNzVMNFFSdGlIb0ZMbFphOHRSdw?oc=5",
+      "date": "2026.11.30"
     }
   ]
 }
