@@ -434,16 +434,16 @@
         "brand": "Kohl's",
         "platform": "News",
         "date": "2026-12-02",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYTBRNTVvQnI2Wm5FZXh3UjBIWE91NFp1WTMweC1hV0tGOTAzcTBscHZ3dmQ4ZkFHbUVBckxoS0ljVGxHT3VHWTljSFhfLWtvNlBwbEo2bm5QaURIdGR5VlJKVjVDRGdTZVBfbTFrT3BTZFhzWmZvYVhMZjhBNkJOeDVhNWtIQUhCLWQ3UmxhM0V6elJnRUNSVmljMnJBQnV3S0U0Ukc4YmVpVXR2dGdGNUlwblMxajh6VHZrS0VjYkl2Z3dBanRrR1RMSjdoNGdJNWUw?oc=5",
-        "publisher": "Milwaukee Journal Sentinel",
+        "sourceUrl": "https://finance.yahoo.com/small-business/articles/kohls-plans-attract-holiday-shoppers-153124667.html",
+        "publisher": "Milwaukee Journal Sentinel / Yahoo",
         "signal": "UPDATE",
         "headline": {
           "kr": "콜스, 낮은 가격을 앞세워 연말 쇼핑객 유치 계획",
           "en": "Kohl's plans to attract holiday shoppers with emphasis on low prices - Milwaukee Journal Sentinel"
         },
         "summary": {
-          "kr": "",
-          "en": ""
+          "kr": "콜스는 연말 선물 수요를 겨냥해 5~20달러대 상품을 강조하고, 연말 선물 매장 상품의 약 절반을 새 상품으로 구성했다고 밝혔다.",
+          "en": "Kohl's is emphasizing $5–$20 gifts for the holidays and says nearly half of its holiday gift assortment is new."
         },
         "whyItMatters": {
           "kr": "",
@@ -459,16 +459,16 @@
         "brand": "A&F / Hollister",
         "platform": "News",
         "date": "2026-12-01",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNG9MaDV3S1J3RjYzTUc2S0FRcUpLS0hqbjRtSDA5SkpUNkxvRDBoUHB1ZXFoaEw1UkFJYlo5bTJQTFF0QWRyMmt1Z21BUUhaaXQ3cjhiX3RyZjFSdnJiTldVaHBYM3BTUzB3c2VEcGZJMkpCMUJtNlZBTXdLa3RDUWlVczJPc0lCWU9VSHJKSEp4NzNkUVNKcEcyY0FnallBRzRBYXVKWURGb2h3VnhKZ0ZjVG02aml6UXJDV1dTTkxyUE9VSGd0NW56aGZaQ1FsaTRiMg?oc=5",
-        "publisher": "TradingView",
+        "sourceUrl": "https://www.zacks.com/stock/news/3037656/abercrombie-fitch-and-yeti-have-been-highlighted-as-zacks-bull-and-bear-of-the-day",
+        "publisher": "Zacks",
         "signal": "UPDATE",
         "headline": {
           "kr": "애버크롬비앤피치와 예티, 잭스의 ‘오늘의 강세·약세 종목’으로 소개",
           "en": "Abercrombie & Fitch and YETI have been highlighted as Zacks Bull and Bear of the Day - TradingView"
         },
         "summary": {
-          "kr": "",
-          "en": ""
+          "kr": "잭스는 A&F를 ‘오늘의 강세 종목’으로 선정하며 3분기 실적 호조, 연간 전망 상향, 신규 매장 성과를 근거로 들었다.",
+          "en": "Zacks named A&F its Bull of the Day, citing strong third-quarter results, raised annual guidance and productive new stores."
         },
         "whyItMatters": {
           "kr": "",
@@ -484,16 +484,16 @@
         "brand": "Macy's",
         "platform": "News",
         "date": "2026-11-28",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLWJJWnQ1Y0Qzc28za0NMcmY2cEo3djlFWVNzRF9MYmhTUEYxM0xHY2Z2YS0zalBfYVRsQ1J3Q0dRWHJDeWstbzQ2MVNTdzlTTEY0M2M3MzRpcUNQSlcwUHRNRlozYVh3Y1pId1VPYkY4RTl1d043VXQyUDljc2JxbzlwbWhEVXJiVmhLSG1GbWtUVVpoRzlVaW1RQ1N5eFZidkliTU12cFRoelNkUmV1bDByTXdZcUwtSXRYZA?oc=5",
-        "publisher": "Inc.com",
+        "sourceUrl": "https://www.inc.com/moses-jeanfrancois/macy-founder-lost-4-stores-fifth-attempt-launched-6-billion-dollar-giant/91439622",
+        "publisher": "Inc.",
         "signal": "UPDATE",
         "headline": {
           "kr": "메이시스 창업자, 매장 네 곳을 잃은 뒤 다섯 번째 시도로 64억 달러 규모 기업 설립",
           "en": "Macy’s Founder Lost 4 Stores. His Fifth Attempt Launched a $6.4 Billion Giant - Inc.com"
         },
         "summary": {
-          "kr": "",
-          "en": ""
+          "kr": "Inc.는 메이시스 창업자가 앞선 네 차례 매장 폐점 뒤 1858년 뉴욕에 연 매장에서 사업을 확장한 역사를 소개했다.",
+          "en": "Inc. recounts how Macy's founder expanded from the New York store he opened in 1858 after four earlier stores closed."
         },
         "whyItMatters": {
           "kr": "",
@@ -509,7 +509,7 @@
         "brand": "Talbot's",
         "platform": "News",
         "date": "2026-11-30",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0c0dTQnpmcDFSNk1LWlJiWXM2THFzRXB5UkZ5SVk2ZF95aFAtTlhSYWg0U0pOdk9NLUkwRVJFcEU5N3I3QTBSU1h3aDFvTEFBeUt6TGQyWG5GTTdZV0RtSUVGeDE?oc=5",
+        "sourceUrl": "https://50isnotold.com/talbots-festive-winter-outfits/",
         "publisher": "50 IS NOT OLD",
         "signal": "UPDATE",
         "headline": {
@@ -517,8 +517,8 @@
           "en": "6 Festive Winter Outfits From Talbots for Women Over 50 - 50 IS NOT OLD"
         },
         "summary": {
-          "kr": "",
-          "en": ""
+          "kr": "패션 블로그 50 IS NOT OLD는 탈봇츠의 페어아일 니트와 타탄 체크 등으로 구성한 연말 겨울 코디 여섯 가지를 소개했다.",
+          "en": "The fashion blog 50 IS NOT OLD featured six festive Talbots outfits built around Fair Isle knits and tartan plaid."
         },
         "whyItMatters": {
           "kr": "",
