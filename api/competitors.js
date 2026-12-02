@@ -359,7 +359,7 @@ async function collectSocialEvidence(){
  return uniqueSocial(sources).map((source,index)=>({...source,id:index+1}));
 }
 
-const socialFields=["headline","summary","whyItMatters","action"];
+const socialFields=["headline","summary"];
 
 function validKoreanAnalysis(item){
  return !!item&&SOCIAL_TOPICS.includes(item.signal)&&socialFields.every(field=>
@@ -411,7 +411,7 @@ function formatSocial(evidence,analysis){
 
 async function buildSocial(){
  const evidence=await collectSocialEvidence();
- const groups=[SOCIAL_BRANDS.slice(0,2),SOCIAL_BRANDS.slice(2)];
+ const groups=[SOCIAL_BRANDS.slice(0,2),SOCIAL_BRANDS.slice(2,4),SOCIAL_BRANDS.slice(4)];
  const batches=groups.map(group=>group.flatMap(brand=>evidence.filter(item=>item.brand===brand.label).slice(0,3)));
  const results=await Promise.allSettled(batches.filter(batch=>batch.length).map(synthSocial));
  const analysis=results.flatMap(result=>{
