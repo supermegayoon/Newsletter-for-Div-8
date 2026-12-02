@@ -69,12 +69,13 @@
   const sourceOnly=Boolean(x.sourceOnly);
   const headline=p(x.headline)||x.title||"";
   const summary=p(x.summary);
+  const translated=sourceOnly&&/[가-힣]/.test(x.headline?.kr||"");
   const why=p(x.whyItMatters),action=p(x.action);
   const box=(label,value)=>value?`<div class="social-smallbox"><b>${label}</b><p>${e(value)}</p></div>`:"";
   const href=/^https:\/\//i.test(x.sourceUrl||"")?x.sourceUrl:"";
   return `<div class="dir-card social-card">
    <div class="social-meta"><span class="social-brand">${e(x.brand)}</span><span class="social-platform ${x.platform==="LinkedIn"?"linkedin":""}">${e(kind)}</span><span class="dtag">${e(x.signal||"UPDATE")}</span><span class="social-date">${e(x.date||"")}</span></div>
-   <h4>${e(headline)}</h4>${summary?`<p class="social-summary">${e(summary)}</p>`:sourceOnly?`<p class="social-summary">${en()?"Only the source headline is available. Open the link for details.":"영문 출처 제목만 확인됐습니다. 자세한 내용은 원문에서 확인해 주세요."}</p>`:""}
+   <h4>${e(headline)}</h4>${summary?`<p class="social-summary">${e(summary)}</p>`:sourceOnly?`<p class="social-summary">${en()?"Only the source headline is available. Open the link for details.":translated?"출처 제목을 번역했습니다. 본문 내용은 원문에서 확인해 주세요.":"영문 출처 제목만 확인됐습니다. 자세한 내용은 원문에서 확인해 주세요."}</p>`:""}
    ${(why||action)?`<div class="social-actions">${box(en()?"WHY IT MATTERS":"영업 시사점",why)}${box(en()?"TEAM 8 ACTION":"8담당 실행 제안",action)}</div>`:""}
    ${href?`<a class="social-open" target="_blank" rel="noopener noreferrer" href="${e(href)}">${e(x.publisher||kind)} ↗</a>`:""}</div>`;
  }
