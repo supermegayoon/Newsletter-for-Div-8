@@ -1,79 +1,80 @@
 {
   "ok": true,
-  "asOf": "2026-12-01T23:01:03.386Z",
-  "generatedDateKST": "2026-12-02",
+  "asOf": "2026-12-02T23:01:05.621Z",
+  "generatedDateKST": "2026-12-03",
   "schedule": "Mon-Fri 08:00 KST",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "usesCompetitorIntelligence": true,
-  "competitorDateKST": "2026-12-02",
+  "competitorDateKST": "2026-12-03",
   "insight": {
     "headline": {
-      "kr": "아베크롬비 공격적 출점 및 Holiday 시즌 promotion 격화",
-      "en": "Abercrombie's Aggressive Store Expansion and Intensifying Holiday Promotions"
+      "kr": "메이시스 Q3 호실적 발표 및 애버크롬비 2026년 offline 매장 공격적 확장 가속화",
+      "en": "Macy's Beats Q3 Estimates While Abercrombie Accelerates Aggressive 2026 Store Expansion"
     },
     "summary": {
-      "kr": "2026년 12월 2일 기준, 아베크롬비는 2026년 50개 신규 매장 출점을 추진하며 성장세를 이어가고 있으며, 콜스와 메이시스는 Holiday traffic 확보를 위해 각각 뷰티 Partnership과 럭셔리 category 확장에 주력하고 있습니다. 반면 타겟, 노드스트롬 등 주요 경쟁사들은 대규모 사이버 위크 promotion으로 압박을 가하고 있어 철저한 재고 및 margin 관리가 요구됩니다.",
-      "en": "As of December 2, 2026, Abercrombie continues its growth trajectory targeting 50 new store openings in 2026, while Kohl's and Macy's focus on beauty partnerships and luxury expansion to capture holiday traffic. Meanwhile, major competitors like Target and Nordstrom are applying pressure through large-scale Cyber Week promotions, requiring strict inventory and margin management."
+      "kr": "메이시스가 예상을 웃도는 Q3 실적과 가이드라인 상향으로 턴어라운드 기대감을 높인 가운데, 콜스는 매출 반등에도 수익성 우려가 지속되고 있습니다. 애버크롬비는 2026년 50개 신규 매장 출점을 예고하며 견고한 offline traffic을 바탕으로 유통망 확장에 나서고 있습니다.",
+      "en": "Macy's raised its full-year outlook after beating Q3 expectations, while Kohl's faces ongoing earnings quality concerns despite a sales rebound. Meanwhile, Abercrombie & Fitch announced plans for 50 new stores in 2026, leveraging robust physical retail demand."
     },
     "tags": [
-      "#HolidaySeason",
-      "#StoreExpansion",
-      "#CyberWeek",
-      "#VendorStrategy"
+      "#MacysTurnaround",
+      "#AbercrombieExpansion",
+      "#KohlsPromotions",
+      "#HolidayRetail"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "세포라 기브와이프와 40% 사이버 딜 쿠폰 등 대규모 promotion을 전개 중이나, 타겟과 JCPenney의 공격적인 공세로 traffic 방어 및 추가 reorder 점검이 필수적입니다.",
-        "kr_old": "",
-        "en": "Executing large-scale promotions including Sephora giveaways and 40% Cyber Deal coupons, but traffic defense and additional reorder checks are essential due to aggressive pushes by Target and JCPenney."
+        "kr": "사이버 위크 promotion과 디지털 도구를 적극 활용하여 traffic을 유도하고 있으나, 경쟁사들의 공격적인 할인 공세 속에서 margin 관리와 earnings quality 개선이 핵심 과제로 대두되고 있습니다.",
+        "en": "Actively driving traffic through Cyber Week promos and digital tools, but balancing aggressive discounting with margin control and earnings quality remains a core challenge amidst fierce competitor pricing."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "2026년 50개 신규 매장 오픈 계획 및 아일랜드 첫 아울렛 오픈 등 offline 채널 다변화를 가속화하고 있어 공급 물량 조율이 중요합니다.",
-        "kr_old": "",
-        "en": "Accelerating offline channel diversification with plans to open 50 new stores in 2026 and its first outlet in Ireland, making supply volume alignment crucial."
+        "kr": "아일랜드 1호 아울렛 매장의 대성황과 2026년 50개 신규 매장 출점 계획에 힘입어 강력한 offline 채널 확장세를 이어가며 코어 의류 및 애슬레저 category의 안정적인 물동량을 견인하고 있습니다.",
+        "en": "Continuing aggressive physical channel expansion, fueled by massive crowds at its first Irish outlet and plans for 50 new stores in 2026, driving steady volume for core apparel and activewear."
       },
       {
         "buyer": "Macy's",
-        "kr": "영국 럭셔리 브랜드 Cavvalure 입점 등 백화점 럭셔리 category 포트폴리오를 강화하고 있어 벤더사들은 입점 확대 추이에 주목해야 합니다.",
-        "kr_old": "",
-        "en": "Strengthening its department store luxury category portfolio through brands like Cavvalure; vendors must monitor luxury category expansion trends."
+        "kr": "Q3 예상치 상회 및 가이드라인 상향 조정으로 턴어라운드 청신호를 켰으나, 최근 일부 리모델링 매장의 실적 부진 보도도 있어 매장별 효율화 및 마크다운 전략 점검이 필요합니다.",
+        "en": "Signaling turnaround progress with a Q3 beat and guidance raise, though mixed reports on fixed store performance suggest a need to closely monitor store-level efficiency and markdown strategies."
       }
     ],
     "opportunities": [
       {
-        "kr": "아베크롬비의 offline 매장 50개 추가 출점 계획에 발맞춘 초기 공급 물량 선제적 확보 및 재고 최적화",
-        "en": "Proactively securing initial supply volumes and optimizing inventory in line with Abercrombie's plan to open 50 additional offline stores."
+        "kr": "애버크롬비의 2026년 offline 매장 50개 확장에 선제 대응하여 핵심 코어 의류 및 캐주얼 라인의 물동량 증대 기회 확보",
+        "en": "Secure expanded output for core casual lines by proactively aligning with Abercrombie's plan to open 50 new stores in 2026."
       },
       {
-        "kr": "콜스의 Holiday peak 시즌 sell-through 속도 분석을 통한 신속한 추가 reorder 대응 체계 구축",
-        "en": "Establishing a swift additional reorder response system by analyzing Kohl's holiday peak season sell-through velocity."
+        "kr": "메이시스의 Q3 실적 개선 및 가이드라인 상향 기조에 발맞춰 reorder 및 다가오는 시즌 Partnership 확대를 위한 제안 강화",
+        "en": "Strengthen proposals for reorders and upcoming season partnerships, riding Macy's positive Q3 turnaround momentum."
+      },
+      {
+        "kr": "주요 유통업체들의 관세 환급금 확보(예: 콜스 등)에 따른 Sourcing 원가 협상력 제고 및 margin 개선 방안 모색",
+        "en": "Explore opportunities to improve sourcing cost structures and margins as major retailers record tariff refunds."
       }
     ],
     "risk": {
-      "level": "HIGH",
-      "kr": "타겟, 노드스트롬, 어반아웃피터스 등 주요 경쟁사들의 대규모 할인 및 사이버 위크 promotion 공세로 인한 margin 압박 및 고객 이탈 위험",
-      "en": "Margin pressure and customer churn risks driven by large-scale discounts and Cyber Week promotion offensives from key competitors like Target, Nordstrom, and Urban Outfitters."
+      "level": "MEDIUM",
+      "kr": "소비자 신중 기조와 콜스 등 백화점 채널의 치열한 Holiday promotion 경쟁으로 인한 margin 압박 및 수익성 저하 리스크 존재",
+      "en": "Potential margin compression and profitability risks arising from cautious consumer demand and fierce holiday promotional discounting across department store channels."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "콜스 및 메이시스의 Holiday 시즌 주말 sell-through 데이터 분석 및 긴급 reorder 물량 조율",
-        "en": "Analyze weekend sell-through data for Kohl's and Macy's holiday season and coordinate urgent reorder volumes."
+        "kr": "애버크롬비의 신규 매장 확장 계획에 발맞춘 2026년도 S/W 시즌 품목별 공급 일정 및 물량 조율",
+        "en": "Coordinate 2026 S/W seasonal supply schedules and volumes aligned with Abercrombie's new store expansion plans."
       },
       {
         "owner": "Team 8",
-        "kr": "아베크롬비의 2026년 신규 store 출점 로드맵에 따른 S/S 시즌 공급 일정 및 생산 캐파 점검",
-        "en": "Inspect S/S season delivery schedules and production capacity according to Abercrombie's 2026 new store opening roadmap."
+        "kr": "콜스 및 메이시스의 Holiday 시즌 판매 추이 및 promotion 반응을 모니터링하여 즉각적인 reorder 대응 체계 점검",
+        "en": "Monitor holiday season sales trends and promotional responses for Kohl's and Macy's to ensure agile reorder execution."
       },
       {
         "owner": "Team 8",
-        "kr": "경쟁사(타겟, 노드스트롬 등)의 promotion 대응을 위한 핵심 category별 번들 할인 및 margin 방어 전략 수립",
-        "en": "Establish bundle discount and margin defense strategies by core category to counter competitor promotions (Target, Nordstrom, etc.)."
+        "kr": "경쟁사들의 공격적인 사이버 위크 할인 공세에 대응하는 바이어별 마크다운 요청 사항 및 원가 조정 안건 검토",
+        "en": "Review buyer-specific markdown requests and cost adjustments to counter aggressive Cyber Week discounting by competitors."
       }
     ]
   }
