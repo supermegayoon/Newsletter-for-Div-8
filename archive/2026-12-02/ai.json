@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "asOf": "2026-12-01T23:01:03.386Z",
+  "generatedDateKST": "2026-12-02",
+  "schedule": "Mon-Fri 08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "usesCompetitorIntelligence": true,
+  "competitorDateKST": "2026-12-02",
+  "insight": {
+    "headline": {
+      "kr": "아베크롬비 공격적 출점 및 Holiday 시즌 promotion 격화",
+      "en": "Abercrombie's Aggressive Store Expansion and Intensifying Holiday Promotions"
+    },
+    "summary": {
+      "kr": "2026년 12월 2일 기준, 아베크롬비는 2026년 50개 신규 매장 출점을 추진하며 성장세를 이어가고 있으며, 콜스와 메이시스는 Holiday traffic 확보를 위해 각각 뷰티 Partnership과 럭셔리 category 확장에 주력하고 있습니다. 반면 타겟, 노드스트롬 등 주요 경쟁사들은 대규모 사이버 위크 promotion으로 압박을 가하고 있어 철저한 재고 및 margin 관리가 요구됩니다.",
+      "en": "As of December 2, 2026, Abercrombie continues its growth trajectory targeting 50 new store openings in 2026, while Kohl's and Macy's focus on beauty partnerships and luxury expansion to capture holiday traffic. Meanwhile, major competitors like Target and Nordstrom are applying pressure through large-scale Cyber Week promotions, requiring strict inventory and margin management."
+    },
+    "tags": [
+      "#HolidaySeason",
+      "#StoreExpansion",
+      "#CyberWeek",
+      "#VendorStrategy"
+    ],
+    "buyerInsights": [
+      {
+        "buyer": "Kohl's",
+        "kr": "세포라 기브와이프와 40% 사이버 딜 쿠폰 등 대규모 promotion을 전개 중이나, 타겟과 JCPenney의 공격적인 공세로 traffic 방어 및 추가 reorder 점검이 필수적입니다.",
+        "kr_old": "",
+        "en": "Executing large-scale promotions including Sephora giveaways and 40% Cyber Deal coupons, but traffic defense and additional reorder checks are essential due to aggressive pushes by Target and JCPenney."
+      },
+      {
+        "buyer": "A&F / Hollister",
+        "kr": "2026년 50개 신규 매장 오픈 계획 및 아일랜드 첫 아울렛 오픈 등 offline 채널 다변화를 가속화하고 있어 공급 물량 조율이 중요합니다.",
+        "kr_old": "",
+        "en": "Accelerating offline channel diversification with plans to open 50 new stores in 2026 and its first outlet in Ireland, making supply volume alignment crucial."
+      },
+      {
+        "buyer": "Macy's",
+        "kr": "영국 럭셔리 브랜드 Cavvalure 입점 등 백화점 럭셔리 category 포트폴리오를 강화하고 있어 벤더사들은 입점 확대 추이에 주목해야 합니다.",
+        "kr_old": "",
+        "en": "Strengthening its department store luxury category portfolio through brands like Cavvalure; vendors must monitor luxury category expansion trends."
+      }
+    ],
+    "opportunities": [
+      {
+        "kr": "아베크롬비의 offline 매장 50개 추가 출점 계획에 발맞춘 초기 공급 물량 선제적 확보 및 재고 최적화",
+        "en": "Proactively securing initial supply volumes and optimizing inventory in line with Abercrombie's plan to open 50 additional offline stores."
+      },
+      {
+        "kr": "콜스의 Holiday peak 시즌 sell-through 속도 분석을 통한 신속한 추가 reorder 대응 체계 구축",
+        "en": "Establishing a swift additional reorder response system by analyzing Kohl's holiday peak season sell-through velocity."
+      }
+    ],
+    "risk": {
+      "level": "HIGH",
+      "kr": "타겟, 노드스트롬, 어반아웃피터스 등 주요 경쟁사들의 대규모 할인 및 사이버 위크 promotion 공세로 인한 margin 압박 및 고객 이탈 위험",
+      "en": "Margin pressure and customer churn risks driven by large-scale discounts and Cyber Week promotion offensives from key competitors like Target, Nordstrom, and Urban Outfitters."
+    },
+    "actions": [
+      {
+        "owner": "Team 8",
+        "kr": "콜스 및 메이시스의 Holiday 시즌 주말 sell-through 데이터 분석 및 긴급 reorder 물량 조율",
+        "en": "Analyze weekend sell-through data for Kohl's and Macy's holiday season and coordinate urgent reorder volumes."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "아베크롬비의 2026년 신규 store 출점 로드맵에 따른 S/S 시즌 공급 일정 및 생산 캐파 점검",
+        "en": "Inspect S/S season delivery schedules and production capacity according to Abercrombie's 2026 new store opening roadmap."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "경쟁사(타겟, 노드스트롬 등)의 promotion 대응을 위한 핵심 category별 번들 할인 및 margin 방어 전략 수립",
+        "en": "Establish bundle discount and margin defense strategies by core category to counter competitor promotions (Target, Nordstrom, etc.)."
+      }
+    ]
+  }
+}
