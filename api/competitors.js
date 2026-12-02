@@ -335,7 +335,7 @@ async function socialNews(brand){
   return [{
    brand:brand.label,platform:official?"Official":"News",date,title,
    description:tag(item,"description").slice(0,350),url:url.href,key:url.href,
-   publisher:publisher.name
+   publisher:publisher.name,publisherDomain:domain
   }];
  }).slice(0,8);
 }
@@ -392,6 +392,9 @@ async function readArticle(source){
   });
   const final=httpsUrl(r.url);
   if(!r.ok||!final||final.hostname==="news.google.com"||!/html/i.test(r.headers.get("content-type")||""))return source;
+  const expected=(source.publisherDomain||"").replace(/^www\./,"");
+  const actual=final.hostname.replace(/^www\./,"");
+  if(expected&&actual!==expected&&!actual.endsWith("."+expected))return source;
   if(Number(r.headers.get("content-length")||0)>1500000)return source;
   const html=(await r.text()).slice(0,1500000);
   let body="";
