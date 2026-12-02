@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "asOf": "2026-12-01T23:00:36.828Z",
+  "generatedDateKST": "2026-12-02",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 3,
+    "within7d": 4,
+    "total": 4,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Retail & Partnership",
+      "category_en": "Retail & Partnership",
+      "date": "2026.11.30",
+      "title_kr": "British luxury brand Cavvalure가 Nordstrom과 Macy's를 통해 US market에 상륙했습니다.",
+      "title_en": "British luxury brand Cavvalure launches in US through Nordstrom and Macy's",
+      "body_kr": "Cavvalure가 주요 retail channel을 통해 미국 market에 진출하며 럭셔리 merchandise 포트폴리오를 강화하고 있습니다. 벤더사들은 주요 department store의 럭셔리 category 입점 확대 추이에 주목해야 합니다.",
+      "body_en": "Cavvalure enters the US market through key retail channels, strengthening its luxury merchandise portfolio. Vendors should monitor expansion trends in department store luxury categories.",
+      "source": "Fashion United",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaHNsVU5fVVRzTlJSS2hRWC1OcUhZTDc3TU9VYjNXN3AyWXZFcDdWUmItTmtiU3cyR25ZRVNiendORkRkeWd5TVdtSDNCX1BRcVdGc0dlWllzOXdFWGQtS0FNRXdJaVNqR0gyNEFPTEhLbG5PaGFOVFhTZlFxaGNya01fOWtEU3I4ZGRvWE9RZkZOYnRSQTFJYlBrX0xKY2psUWotYnZBT2ZLR3hqb25jUTVHbS1HcXZId0RRbG5lclR4Zw?oc=5",
+      "ageHours": 37.17771527777778
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Store Expansion",
+      "category_en": "Store Expansion",
+      "date": "2026.12.01",
+      "title_kr": "Abercrombie & Fitch가 전반적인 유통 둔화세에도 불구하고 2026년 50개의 새로운 store 오픈을 추진합니다.",
+      "title_en": "Abercrombie Plans 50 New Stores in 2026",
+      "body_kr": "Abercrombie가 적극적인 offline store expansion 전략을 고수하며 브랜드 성장세를 이어가고 있습니다. 벤더사들은 주요 브랜드의 공격적인 출점에 발맞춰 공급 물량과 재고 관리를 조율해야 합니다.",
+      "body_en": "Abercrombie continues its brand growth by pursuing an aggressive offline store expansion strategy for 2026. Vendors should align supply volume and inventory management with major brands' aggressive store openings.",
+      "source": "Wisevoter",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTlpai1MaGh5cUl4eFVFN2xOUUZrUElibU1rMWpUdlZMRTRUeFE0ZDFmVzRjNzdUM3lZN1RqWV9fMVgzU3pzeU5iZTRxOGhsNVVJQUV1enBDRmhSM3RoRlJTNVFWREtlV2NDb0V3MldIVFhPRWJ1bVdJNFdKOUFhZ3J5WnU?oc=5",
+      "ageHours": 11.845780833333333
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Retail & Store",
+      "category_en": "Retail & Store",
+      "date": "2026.12.01",
+      "title_kr": "Hollister가 The Boulevard에 아일랜드 섬 내 첫 번째 outlet store를 오픈했습니다.",
+      "title_en": "Hollister opens doors to its first outlet store on the island of Ireland at The Boulevard",
+      "body_kr": "Hollister가 아일랜드 지역에 최초의 outlet store를 열며 채널 다변화를 가속화하고 있습니다. 벤더사들은 offline 채널별 유통 전략과 아울렛 재고 소진 흐름을 모니터링해야 합니다.",
+      "body_en": "Hollister accelerates channel diversification by opening its first outlet store in the Irish region. Vendors must monitor offline channel distribution strategies and outlet inventory clearance flows.",
+      "source": "Retail Technology Innovation Hub",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbGpQRTU1bDByeUlYb2h1Z1dPSVRfcS1oaDQwOVJhejFKUkNWUEY5eDdTSmxxVktYZnkwZjZKcXMyNUlGejZNYkQySVRocmE4NjBUMkE4WC1PTTFIOVo0X1FNWUgwZ010aWRvV2hoQ09tdGcwdkNPYk1jSm50U3BUYVVUZFpvZHFINDFGOXg1b3NiWWtGTzNJeVFIN00wVWRqSUJxUVViNmY1QU43VXNpYlZxY3YxbWxBeVB5WklHaWN0OHRHRUEzNGJhWWN3RlJPbnlGd3JkVQ?oc=5",
+      "ageHours": 16.986058611111112
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Promotion & Holiday",
+      "category_en": "Promotion & Holiday",
+      "date": "2026.11.27",
+      "title_kr": "Kohl's가 Black Friday 주말을 맞아 Sephora giveaway와 40% Cyber Deals coupon promotion을 진행합니다.",
+      "title_en": "Kohl’s Black Friday sets Saturday Sephora giveaway and 40% Cyber Deals coupon",
+      "body_kr": "Kohl's가 대규모 할인 promotion과 뷰티 Partnership 경품 이벤트를 통해 Holiday traffic 확보에 주력하고 있습니다. 협력 벤더사들은 연말 peak 시즌의 sell-through 속도와 추가 reorder 수요를 점검해야 합니다.",
+      "body_en": "Kohl's focuses on securing holiday traffic through large-scale discount promotions and beauty partnership giveaway events. Partner vendors should check sell-through velocity and additional reorder demand during the peak year-end season.",
+      "source": "finchannel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTS1fOUsyTmxPMGpOY3g5VlhycE5ZeXJpdHpibjg0ZXVtWC1xMHFNbUtMeVBETms2VkVHY2NLN09Xa0lGUTNEN1ctTHN3WXloa2J4ZHdlalI4ZU84SU9ZMzc4RDl3OTB1eUtTMnFlUjRNem9HSC1LZ1hieFJiM2FSdmJPeDZMSHB2RWU5UHgtLUdXZUw0ZG9FdlVBclFXanRieFlsdDdmQ2Etcy1XMWNYMVktUGtKRWRycm0wazVkRExHaE5Sb25FckVZZzhqVnY1eHJ1SlFn?oc=5",
+      "ageHours": 95.22912166666667
+    }
+  ]
+}
