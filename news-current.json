@@ -1,86 +1,15 @@
 {
   "ok": true,
-  "asOf": "2026-12-02T23:00:37.573Z",
-  "generatedDateKST": "2026-12-03",
+  "asOf": "2026-12-03T23:00:44.155Z",
+  "generatedDateKST": "2026-12-04",
   "schedule": "08:00 KST",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "freshness": {
-    "within72h": 4,
-    "within7d": 5,
-    "total": 5,
+    "within72h": 0,
+    "within7d": 0,
+    "total": 0,
     "windowDays": 30
   },
-  "items": [
-    {
-      "brand": "Macy's",
-      "brandLabel": "Macy's",
-      "category_kr": "Earnings & 실적",
-      "category_en": "Earnings",
-      "date": "2026.12.02",
-      "title_kr": "Macy's, Q3 실적 예상치 상회 및 소비자 신중 기조 속 sales 1% 소폭 증가",
-      "title_en": "Macy's Beats Q3 Expectations, Sales Tick Up 1% Amid More Consumer Caution",
-      "body_kr": "Macy's가 시장 예상보다 양호한 Q3 실적을 기록하며 full-year guidance를 상향 조정했습니다. 신중한 consumer demand 환경 속에서도 NPS 상승과 턴어라운드 진전이 확인되어 향후 merchandise sourcing 전략에 긍정적 시그널입니다.",
-      "body_en": "Macy's beat Q3 estimates and raised full-year guidance despite cautious consumer demand, signaling progress in its turnaround. The positive NPS trend provides a solid backdrop for upcoming retail channel partnerships.",
-      "source": "The Motley Fool",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVFpkQ0xDaHNFWHdSd25WeE1UcEl6aDB5M01IY2E4bFd6bk12aGlZUlJlek9aRlBaNjRuNk5QcVFMSnRNYTVXNEhZSmZyVFVJY1gwWGFPREZkanVGZjY2cFVFYmh6V3UtenBDX091cGZLRExWQzF6MnliWnNDSUdzUUdPSEJyNF9WbW1rdkNwcEw3TDhFaXE5WG0zN3pWNGJr?oc=5",
-      "ageHours": 2.36
-    },
-    {
-      "brand": "Kohl's",
-      "brandLabel": "Kohl's",
-      "category_kr": "Earnings & 실적",
-      "category_en": "Earnings",
-      "date": "2026.12.02",
-      "title_kr": "Kohl's, Q3 매출 개선에도 불구하고 약한 earnings quality 우려 지속",
-      "title_en": "Is KSS a Buy Now as Better Sales Clash With Weak Earnings Quality?",
-      "body_kr": "Kohl's가 최근 sales 반등세를 보이고 있으나, earnings quality 측면에 대한 시장의 우려가 교차하고 있습니다. Holiday season을 맞아 진행 중인 적극적인 promotion과 margin 관리가 향후 vendor reorder에 직접적인 영향을 미칠 것입니다.",
-      "body_en": "Kohl's is experiencing a sales rebound, but market analysts remain focused on weak earnings quality. Active holiday promotions and inventory management will directly dictate upcoming vendor reorder patterns.",
-      "source": "TradingView",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOFIxTkFiN1RfMGNja2g3b1E4WFpXMHVWaGx5VWlTYndlTy1HMThZcy1lTEVHdTh4QjU0dm1GY1hzQm9VQV82RGwtMy1jZHFjeW5Fdlo4cE5LUXdCc2l2VWpBdGlXS1lqeWM2MzRNa21QUXptRV96RjNrdEVHSU5YTWM1cHUwM1dZbTZZaHhoZ1hLSzUwQTNDekplbXA5Mno1Mm8yRHJ3dUJ5VTk4b1ZweFdaVHpmbEo5ZksyNnZn?oc=5",
-      "ageHours": 7.14
-    },
-    {
-      "brand": "A&F / Hollister",
-      "brandLabel": "A&F / Hollister",
-      "category_kr": "Store Expansion",
-      "category_en": "Stores",
-      "date": "2026.12.01",
-      "title_kr": "Abercrombie & Fitch, offline retail 유통망 강화 위해 2026년 50개 new stores 오픈 계획",
-      "title_en": "Abercrombie Plans 50 New Stores in 2026",
-      "body_kr": "Abercrombie가 주요 mall 및 유통 채널에서 견고한 성장세를 바탕으로 2026년 총 50개의 new stores를 오픈한다고 밝혔습니다. 지속적인 store 확장 전략은 협력사들의 activewear 및 denim category 물동량 확대에 호재입니다.",
-      "body_en": "Abercrombie plans to open 50 new stores in 2026, bucking broader retail trends on the strength of solid mall traffic. This retail expansion strategy signals steady demand for core apparel categories and vendor output.",
-      "source": "Wisevoter",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTlpai1MaGh5cUl4eFVFN2xOUUZrUElibU1rMWpUdlZMRTRUeFE0ZDFmVzRjNzdUM3lZN1RqWV9fMVgzU3pzeU5iZTRxOGhsNVVJQUV1enBDRmhSM3RoRlJTNVFWREtlV2NDb0V3MldIVFhPRWJ1bVdJNFdKOUFhZ3J5WnU?oc=5",
-      "ageHours": 35.85
-    },
-    {
-      "brand": "A&F / Hollister",
-      "brandLabel": "A&F / Hollister",
-      "category_kr": "Store Expansion",
-      "category_en": "Stores",
-      "date": "2026.11.30",
-      "title_kr": "Hollister, 아일랜드 지역 첫 번째 outlet store 오픈에 수백 명 고객 인파 몰려",
-      "title_en": "Hollister welcomes hundreds of customers through the doors at first outlet store on the island of Ireland",
-      "body_kr": "Hollister가 아일랜드 북아일랜드 쇼핑 센터에 첫 번째 outlet store를 성공적으로 오픈하며 수백 명의 대기 행렬을 기록했습니다. offline store traffic 호조는 브랜드의 글로벌 channel 확장세가 여전히 강력함을 입증합니다.",
-      "body_en": "Hollister opened its first outlet store in Ireland to massive crowds and long queues, highlighting robust physical retail demand. Strong offline store traffic reinforces the brand's healthy international channel expansion.",
-      "source": "Retail Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ3JEWjlfbldIMnh1N201aEk4elUxb1V1M2kxbGFIdDNMaXhPdWVSeElLS0dJQ2FZYTJoTWM4YkxVRTRUVWo1UGRDdEdTQUczaFZrWUJRNFVBN0FTQlk2dHM1dDV6Zy05MVdjazV2WEpWY2pVSXlEalNlVVZFZTlINzdHWjNGQVVoWVc1enFmOTFqb0tmbWExS0pSYWwtcGdRNjQwYUhvZ0hiYUt4SWg2TTNfdXRvSWVEMThHQU1hYW9vSllMTk01UGg5ZlI?oc=5",
-      "ageHours": 52.11
-    },
-    {
-      "brand": "Kohl's",
-      "brandLabel": "Kohl's",
-      "category_kr": "Financial & Tariff",
-      "category_en": "Financial",
-      "date": "2026.11.27",
-      "title_kr": "Target, Best Buy 및 Kohl's 등 주요 retail러들, 관세 환급금 수억 달러 반영",
-      "title_en": "Shoppers helped pay Trump’s tariffs. Now Target, Best Buy, and Kohl’s are booking $387 million in refunds",
-      "body_kr": "과거 관세 비용을 부담했던 주요 유통업체들이 총 3,870만 달러 규모의 관세 환급금을 회계에 반영하고 있습니다. 향후 sourcing 및 FOB margin 개선에 긍정적인 원가 절감 요소로 작용할 전망입니다.",
-      "body_en": "Major retailers including Kohl's are booking a combined $387 million in tariff refunds after passing past costs onto consumers. This financial recovery could positively impact future sourcing margins and inventory costing.",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOODgyblJEaVRaZXRMbDlEMVNpX1FmUkw0UUR6dlB0dUNHUzR1ajVDOW9Vdl93a0xEa19GLTlITG5URFpNZXM1dHY5bXVnYnhHenQ2WTBONEhGVU5GRkhNVG5EYk04OEdQOEkzY2RNcm16Q3RIbS0wVDFtTVYxaG1uYXBXT21aS1pIQnB4cjZQNmxoOFNDR1NlblVMdC1Gbzg?oc=5",
-      "ageHours": 134.49
-    }
-  ]
+  "items": []
 }
