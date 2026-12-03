@@ -1,57 +1,45 @@
 {
   "ok": true,
-  "asOf": "2026-12-02T15:43:57.675Z",
-  "generatedDateKST": "2026-12-03",
+  "asOf": "2026-12-03T23:48:08.572Z",
+  "generatedDateKST": "2026-12-04",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "items": [
     {
       "level": "HIGH",
-      "title_kr": "USTR, 14개국 대상 Section 301 제조 과잉생산 관세 제안 (의견 수렴 중)",
-      "title_en": "USTR Proposes Section 301 Manufacturing Overcapacity Tariffs on 14 Economies",
-      "body_kr": "미국 무역대표부(USTR)가 14개 경제권을 대상으로 Section 301 제조 과잉생산 관세 부상을 제안했으며, 내년 1월 5일까지 의견 수렴을 진행 중이다.",
-      "body_en": "The USTR proposed Section 301 manufacturing overcapacity tariffs on 14 economies, with public comments open through January 5.",
-      "action_kr": "영향권에 있는 소싱 국가들의 생산 거점별 관세 리스크를 검토하고, 잠재적 costing 변동에 대비하여 바이어와 소통하십시오.",
-      "action_en": "Review tariff risks across sourcing hubs in targeted economies and prepare for potential costing impacts with buyers.",
+      "title_kr": "USTR, 14개국 대상 섹션 301 제조 공급과잉 관세 제안... 내년 1월 5일까지 의견 수렴",
+      "title_en": "USTR Proposes Section 301 Tariffs on 14 Economies; Comments Due January 5",
+      "body_kr": "미국 무역대표부(USTR)가 공급과잉 문제 대응을 위해 14개 교역 상대를 대상으로 15~40% 수준의 섹션 301 추가 관세를 제안했으며, 2027년 1월 5일까지 공개 의견 수렴을 진행 중이다.",
+      "body_en": "The USTR has proposed Section 301 tariffs of 15 to 40 percent on 14 trading partners addressing manufacturing overcapacity, with public comments due by January 5.",
+      "action_kr": "영향권 내 국가의 소싱 비중을 점검하고, 1월 5일 마감 전 관세 리스크에 따른 코스팅 및 대체 생산 기지 시나리오를 검토해야 한다.",
+      "action_en": "Audit sourcing exposure in affected regions and prepare cost models and alternative production scenarios ahead of the January 5 comment deadline.",
       "source": "JD Supra",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV29MOUJXaEExbmY3TjFHODNxMXVaSVhaazJLMVlHT010ZXFJQTV4OW5LRWhrbjBSbXg1WmQzVW1hbXpqV0ZiU2xFdUpISXVHVjBRaEdVUl9ISU1lT3JVR1BZdDhFR1dwQ1p3S2pZa3dGekdUV0V1U3dGdFRDRXRjUXFaRjZneV9mTWc?oc=5",
       "date": "2026.12.01"
     },
     {
-      "level": "HIGH",
-      "title_kr": "CAFTA-DR 지역 섬유 간(Textile-to-Textile) 리사이클링 잠재력 부각",
+      "level": "MEDIUM",
+      "title_kr": "아메리칸 이글, 데님 부진으로 홀리데이 시즌 전망 어두워... 주가 10% 하락",
+      "title_en": "American Eagle's Denim Weakness Clouds Holiday Forecast, Shares Slide 10%",
+      "body_kr": "아메리칸 이글이 핵심 카테고리인 데님의 판매 부진 여파로 홀리데이 시즌 실적 전망에 타격을 입으며 주가가 10% 급락했다.",
+      "body_en": "American Eagle shares slid 10% as weakness in its core denim category weighed down its holiday shopping forecast.",
+      "action_kr": "바이어들의 데님 오더 물량 변동성을 모니터링하고, 캐주얼 의류 라인업에서 트렌드 전환 수요에 맞춘 유연한 생산 캘린더를 유지해야 한다.",
+      "action_en": "Monitor order volatility for denim lines from key buyers and maintain a flexible production calendar to pivot toward shifting casualwear demands.",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSllTVmRqRzJMS21NNFljVWpDU3Fia0VQT1ZzRFp4VE1CbE1kQmF5V0dhMmF3UTZVaXlrUV8ycHF4TnlJaXo4aWdDd09zbFVKTEpLTXZmT0Znc0I2WXdpcEpfR0JUdS0tcVdtdFFMYzg4TmVZSFYza3lKZTVWV254blNKb1dYZmtNUHUwY21sUmh6bEFqbHE2cHpPYjlIdS1hSmxKd09zU3hFV1ZzMGt0SHFqUnk0MDlFdEt0VnVyYkdET3RsRDJ4dmlPdw?oc=5",
+      "date": "2026.12.02"
+    },
+    {
+      "level": "MEDIUM",
+      "title_kr": "AAFA 연구 보고서, CAFTA-DR 지역 내 섬유 대 섬유 재활용 잠재력 강조",
       "title_en": "AAFA Study Highlights Textile-to-Textile Recycling Potential in CAFTA-DR",
-      "body_kr": "미국의류신발협회(AAFA) 연구에 따르면 CAFTA-DR 지역 내 섬유 간 리사이클링 인프라와 친환경 소싱 잠재력이 주목받고 있다.",
-      "body_en": "An AAFA study highlights the potential for textile-to-textile recycling and sustainable sourcing infrastructure within the CAFTA-DR region.",
-      "action_kr": "CAFTA-DR 지역 협력업체들과 연계하여 순환 경제 및 리사이클링 소재 소싱 역량을 선제적으로 확보하십시오.",
-      "action_en": "Engage with CAFTA-DR partner vendors to proactively secure circular economy and recycled material sourcing capabilities.",
+      "body_kr": "미국의류신발협회(AAFA)의 최신 연구에 따르면 CAFTA-DR 지역은 향후 친환경 섬유 간 재활용 및 순환 경제 소싱의 핵심 거점으로 잠재력을 인정받고 있다.",
+      "body_en": "A recent AAFA study highlights the growing potential for textile-to-textile recycling and circular sourcing integration within the CAFTA-DR region.",
+      "action_kr": "CAFTA-DR 지역 바이어들의 친환경 및 리사이클 소재 소싱 요구에 맞춰 관련 인증 및 폐기물 재활용 방안을 제안할 준비를 해야 한다.",
+      "action_en": "Prepare to offer certified recycled material options and sustainable processing capabilities aligned with CAFTA-DR buyers' circular sourcing goals.",
       "source": "Yahoo Finance",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTDNfbHFObXVWYXNzRzl5dU9Qc2ZJckppU2ZJNVdDQ1dnN0xsMzNxQ2c5djZUeVN6Z0p5T3BlVVRVTHR1ZjJ0MGE4aUNRdUwzMkJ6LVVMTEZYOTFmQXVQb0dEbE1zWGgxRGhXV0c4ZEVZb2RjWXhfNnhOWHZZUmJfQ1FIQU4yWjQxQTB3?oc=5",
       "date": "2026.11.23"
-    },
-    {
-      "level": "MEDIUM",
-      "title_kr": "맥킨지 및 BoF 발행 '2027 패션 트렌드' 리포트 발표",
-      "title_en": "McKinsey & BoF Publish 2027 Fashion Industry Trends",
-      "body_kr": "맥킨지와 BoF가 2027년 글로벌 패션 시장의 소비 패턴 변화와 성장 전략을 담은 'The State of Fashion 2027'을 각각 발간했다.",
-      "body_en": "McKinsey and BoF released their 'State of Fashion 2027' reports outlining consumer shopping shifts and growth strategies.",
-      "action_kr": "리포트에서 제시된 2027년 주요 소비 트렌드를 분석하여 향후 바이어 제안 상품군과 디자인 방향성에 반영하십시오.",
-      "action_en": "Analyze the 2027 consumer trends highlighted in the reports and integrate them into upcoming buyer proposals and design directions.",
-      "source": "McKinsey & Company",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5",
-      "date": "2026.11.30"
-    },
-    {
-      "level": "MEDIUM",
-      "title_kr": "콜스(Kohl's), Q3 실적 발표 및 옴니채널 배송 전략 강화",
-      "title_en": "Kohl's Q3 Earnings Call Outlines Omnichannel and Delivery Strategies",
-      "body_kr": "콜스가 Q3 실적 발표를 통해 재고 관리 효율화 및 우버와의 온디맨드 딜리버리 등 옴니채널 강화 전략을 공유했다.",
-      "body_en": "Kohl's shared Q3 earnings highlights, focusing on inventory efficiency and omnichannel delivery partnerships like Uber.",
-      "action_kr": "콜스의 매장 재고 회전율 및 리드타임 요구사항을 점검하고, 온디맨드 풀필먼트에 적합한 신속 납기 대응 체계를 준비하십시오.",
-      "action_en": "Review Kohl's inventory turnover and lead time requirements, and prepare fast-turn fulfillment capabilities suited for on-demand delivery.",
-      "source": "The Globe and Mail",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTzAwY094V0ZVV19jMlVqZmNvTldDeEQxTGJhMTN3cV85NDF2Ny1QajVVUXN6RXRIVGpmLWFkc0xTWEtnelZfR0VfTmhWYVRLWDROaVlfSVJZQjM1Q2x5YUM1aTA5UXpuTlNwYWhIU0ZCUWdpa0FTTHBvdWludVZfT3BXTW4wbTNtWW1Ec2pzbU9zdXhhSFdOOXh1bGZLM0JsQnI2cDBnSVJnRTJGLUR4eE12UEFBU1ptQXRwTWF1cXhES1JC?oc=5",
-      "date": "2026.11.24"
     }
   ]
 }
