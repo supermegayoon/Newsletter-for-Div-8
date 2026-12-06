@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "asOf": "2026-12-03T23:00:44.155Z",
+  "generatedDateKST": "2026-12-04",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 0,
+    "within7d": 0,
+    "total": 0,
+    "windowDays": 30
+  },
+  "items": []
+}
