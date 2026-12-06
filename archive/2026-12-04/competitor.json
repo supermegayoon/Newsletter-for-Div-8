@@ -1,0 +1,485 @@
+{
+  "ok": true,
+  "generatedDateKST": "2026-12-04",
+  "asOf": "2026-12-03T23:01:05.880Z",
+  "schedule": "Mon-Fri 08:00 KST",
+  "windowDays": 7,
+  "analysisMode": "GEMINI",
+  "buyers": [
+    {
+      "buyer": "Kohl's",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "주요 경쟁사인 메이시스와 타겟이 홀리데이 시즌을 맞아 프로모션과 트래픽 관리에 집중하고 있습니다.",
+        "en": "Key competitors Macy's and Target are intensely focusing on holiday promotions and traffic management."
+      },
+      "competitors": [
+        {
+          "name": "Macy's",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "홀리데이 시즌을 맞아 안정적인 거래량과 트래픽을 유지하며 프로모션을 전개하고 있습니다.",
+            "en": "Maintaining steady transaction levels and traffic for the holiday season."
+          },
+          "whyItMatters": {
+            "kr": "백화점 및 아울렛 채널에서 고객 유입을 두고 직접적으로 경쟁하기 때문입니다.",
+            "en": "Directly competes for customer traffic in department store and value channels."
+          },
+          "action": {
+            "kr": "메이시스의 홀리데이 트래픽 유입 전략을 모니터링하고 대응 프로모션을 기획해야 합니다.",
+            "en": "Monitor Macy's holiday traffic strategy and plan counter-promotions."
+          },
+          "sources": [
+            {
+              "source": "WWD",
+              "sourceTier": "INDUSTRY",
+              "date": "2026.11.29",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1VpdEVDblNuempFRk1ncVhCbm14TkRuYXVDNDBOYWdtcmkyY21XNkpDdEFRY3l6dXFqSWoyejRSdEI0ODNtOTdhRG92OHJOcmUyb1djVU5Md255Tk1lLU9paTRQSzhpODQxQ3g1S3ZHdEFUbGlkN2R3Zk5VSTBiRmdTanl5VHRQQXpLY1p4V2hBNFpvcHV4ZHpyQlMtdDQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Target",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "블랙 프라이데이 및 사이버 먼데이 등 연말 쇼핑 시즌에 맞춰 대규모 할인 행사를 진행했습니다.",
+            "en": "Ran major discount events aligned with Black Friday and Cyber Monday."
+          },
+          "whyItMatters": {
+            "kr": "동일한 매스 머천다이징 및 의류 할인 수요층을 직접 타겟팅하기 때문입니다.",
+            "en": "Directly targets the same mass-merchandising and apparel discount customer base."
+          },
+          "action": {
+            "kr": "사이버 위크 이후 연말 할인율 경쟁력을 점검해야 합니다.",
+            "en": "Review post-Cyber Week discount competitiveness."
+          },
+          "sources": [
+            {
+              "source": "The Journal News | lohud.com",
+              "sourceTier": "GENERAL",
+              "date": "2026.11.27",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWdqZXdlTjRheXozbDFJVkpQQW12OE9TZFhRUWpFdHQ0N1N0OTRmeVBCYmxwcnYxRUQtX2h3ZVBMSWF0MTBqZ1VlZ1JOYnpheC1yQnRoUXFPcjBtZFJLYi1oRC0zaFdxN2JkVEpvSFhNYTM3VkhkVlBUM01ncV9PdFFpSUlvZUtLWEMwanJ3N3pzSGtPSnpUTldQT1NWbThVLVM4OEx2UXJUQ1d1blB0SUQxa0ZFdWR6?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "JCPenney",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "블랙 프라이데이 방문객 유치가 회복세를 보이며 사이버 주간 할인 행사를 연장했습니다.",
+            "en": "Black Friday turnout picked up and Cyber Week sales were extended."
+          },
+          "whyItMatters": {
+            "kr": "중저가 백화점 및 의류 리테일 시장에서 유사한 고객층을 공유합니다.",
+            "en": "Shares a similar customer base in the mid-tier department store and apparel retail market."
+          },
+          "action": {
+            "kr": "연장된 사이버 위크 프로모션 기간 동안의 재고 소진 현황을 파악해야 합니다.",
+            "en": "Track inventory clearance during the extended Cyber Week promotion period."
+          },
+          "sources": [
+            {
+              "source": "WWD",
+              "sourceTier": "INDUSTRY",
+              "date": "2026.11.27",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmdoaDRZYWlRa042SkVjaVNZNlhzOHFSbi1wUnVXU2ZYQm5rX1M3NndRNXkxLXp3eHRFaGdSaFRzRDRYYVhIUnd5Y196SDItdnVUaVV1RlFiQVFoNDA4NC1sSUVNNjgxcG5aYWw3TUFKek8tRHp5MjdkY2JscS13Tkh4d0lSanUtY1Y2b0k2OEJCQWY5M1JFTWZFTC10N0NBNXc?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "A&F / Hollister",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "아메리칸 이글의 데님 부진과 에어리 플래그십 오픈, 아리조아 및 어반 아웃피터스의 홀리데이 실적이 두드러집니다.",
+        "en": "American Eagle's denim weakness, Aerie's flagship opening, and strong holiday results from Aritzia and Urban Outfitters stand out."
+      },
+      "competitors": [
+        {
+          "name": "American Eagle",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "핵심 브랜드의 데님 약세 속에서도 에어리는 뉴욕 플래그십에서 저렴한 액티브웨어를 강화하고 있습니다.",
+            "en": "While core brand denim is weak, Aerie is emphasizing lower-priced activewear at its new NYC flagship."
+          },
+          "whyItMatters": {
+            "kr": "캐주얼 및 영 앤 머천다이징 카테고리에서 직접적인 시장 점유율 경쟁 대상입니다.",
+            "en": "Serves as a direct market share competitor in casual and young apparel merchandising."
+          },
+          "action": {
+            "kr": "에어리의 액티브웨어 가격 전략과 플래그십 반응을 분석해야 합니다.",
+            "en": "Analyze Aerie's activewear pricing strategy and flagship reception."
+          },
+          "sources": [
+            {
+              "source": "glossy.co",
+              "sourceTier": "INDUSTRY",
+              "date": "2026.12.02",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VEtxa0pJTjlSYW9uS1dFcm1Rd2RaaFVpMkRwbVlCOWE3UlA5MW1fNmpSWE9MeUdFeXRJMkRuallvQ2dfMmM3aXE0cVkzM3pkRHBXN2tQa3AxSjJxemEtZkVOWWpIc1M4V2FJS0hDMzQ4ekRw?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Aritzia",
+          "signal": "FINANCIAL",
+          "move": {
+            "kr": "홀리데이 쇼핑 시즌에 맞춰 주가가 급등하며 강력한 성장세를 보였습니다.",
+            "en": "Surged in stock value and showed robust growth ahead of the holiday shopping season."
+          },
+          "whyItMatters": {
+            "kr": "프리미엄 캐주얼 및 여성복 부문에서 영 타겟 고객층의 지출을 흡수하고 있습니다.",
+            "en": "Captures spend from young target demographics in the premium casual and womenswear sector."
+          },
+          "action": {
+            "kr": "Aritzia의 사이버 먼데이 프로모션과 인기 품목 구성을 벤치마킹해야 합니다.",
+            "en": "Benchmark Aritzia's Cyber Monday promotions and popular item assortment."
+          },
+          "sources": [
+            {
+              "source": "kalkine.ca",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.01",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLTEwbWZQTF9lN19YeUIwUktmUFRjdFpONms4anlzUnBsSUM4Q3ZkWmdwVTUzMkZKYnpwVUFNS0lFdldxRjU2WDg1ZDI2aU5MMFBmSk53VnU4RDRhV0o0X0hCamNNVlgyVmRQSy1IeG5GVjhya01DQ2ROeHk4dG5YdEZ0d3h2QjdFYUtCbXo5dw?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Urban Outfitters",
+          "signal": "FINANCIAL",
+          "move": {
+            "kr": "Free People과 Nuuly의 강력한 성장에 힘입어 기록적인 실적을 발표했습니다.",
+            "en": "Posted record results driven by strong performances from Free People and Nuuly."
+          },
+          "whyItMatters": {
+            "kr": "라이프스타일 영 캐주얼 시장에서의 브랜드 영향력이 한층 강화되었음을 의미합니다.",
+            "en": "Indicates strengthened brand influence in the lifestyle young casual market."
+          },
+          "action": {
+            "kr": "Free People 및 Nuuly의 세일즈 드라이버를 분석하여 자사 상품 기획에 참고해야 합니다.",
+            "en": "Analyze the sales drivers of Free People and Nuuly for internal merchandising reference."
+          },
+          "sources": [
+            {
+              "source": "Kalkine Media",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.03",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEF6R2J5cGVsUnJwdVRHbGNWWVA0Q0ZTemtnMG9EYVlzSFZYcVA3bU9MbkNpclVrM1VCa3RLX012dHg3S2Qycm1aQlNHelFkZGI4MHl1RFBqY3QyYWZ3a0hQV1ZWN203cWsxNUtHSVFXaUlnaS02bDRxbUxTUXRQS1NIRG52VzF3ZTJJN3k1aWlvQ0IzSjdVTTg2bVpLenMxVU9Ha1RId2xrQTV5XzZTOTN4VVlJQ1R0NU1Z?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Macy's",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "노드스트롬과 JCPenney가 공격적인 사이버 위크 프로모션과 대대적인 할인 공세를 펼치고 있습니다.",
+        "en": "Nordstrom and JCPenney are rolling out aggressive Cyber Week promotions and extensive discounts."
+      },
+      "competitors": [
+        {
+          "name": "Nordstrom",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "사이버 먼데이 이후에도 70% 이상 할인된 의류 클리어런스 및 프로모션을 지속하고 있습니다.",
+            "en": "Continuing clothing clearance and promotions exceeding 70% off post-Cyber Monday."
+          },
+          "whyItMatters": {
+            "kr": "프리미엄 백화점 채널의 잔여 재고 소진 및 트래픽 유치전에 직접적인 압박을 줍니다.",
+            "en": "Directly pressures traffic retention and inventory clearance in the premium department store channel."
+          },
+          "action": {
+            "kr": "노드스트롬의 후속 할인율에 대응하는 프로모션 연장 여부를 검토해야 합니다.",
+            "en": "Evaluate extending promotions to counter Nordstrom's post-holiday discounting."
+          },
+          "sources": [
+            {
+              "source": "CNN",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.01",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXNkMGs1ODBKT3h2UlJwVklPZlhmQXdDY1Z0TzlpNEJVQURYd2FtM0gwTHh5LXVJVlR0ai1tanp5NzladWJqVHNHOXJhczZybzhxQVdFaU9ja2tGeFlhWmRBTU9hRGlxUzNsbG80ZExSZ3QybVRLV1o0T0g4YVBoUVk1dVNFenM?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "JCPenney",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "블랙 프라이데이 방문객 집객 이후 사이버 위크 동안 최대 80% 할인 등 파격적인 의류 할인전을 전개했습니다.",
+            "en": "Executed deep apparel discounts of up to 80% off during Cyber Week following Black Friday."
+          },
+          "whyItMatters": {
+            "kr": "가치 지향형 백화점 고객층의 이탈을 유발할 수 있습니다.",
+            "en": "Risk of driving customer defection among value-oriented department store shoppers."
+          },
+          "action": {
+            "kr": "자사 할인 카테고리의 가격 경쟁력을 재점검해야 합니다.",
+            "en": "Re-verify price competitiveness across discounted categories."
+          },
+          "sources": [
+            {
+              "source": "New York Post",
+              "sourceTier": "GENERAL",
+              "date": "2026.11.30",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTIxWGdXUm0wcnBpQm9nU0xCWF9tNkZUTExvU3ExY0VvRkstamg4M0RiSUk2Q2NZb0ROZGxqYjlUTkNkSkJHMEtYak9GdUx6MXlYTEYyLWNibDJGT1F0REZYb2tqTVRvNTBpX19GbUNXV2VJWmlLZmZwY1B1VjRBWnR6ZWRqNEZo?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Dillard's",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "주요 블랙 프라이데이 및 홀리데이 시즌 할인 딜을 구성해 쇼핑객을 공략했습니다.",
+            "en": "Targeted shoppers with prominent Black Friday and holiday season discount deals."
+          },
+          "whyItMatters": {
+            "kr": "백화점 시장 내 전통적인 의류 및 잡화 매출 파이를 두고 경합합니다.",
+            "en": "Competes for traditional apparel and accessory sales share within the department store market."
+          },
+          "action": {
+            "kr": "백화점 채널 전반의 홀리데이 마케팅 동향을 모니터링해야 합니다.",
+            "en": "Monitor overarching holiday marketing trends across the department store sector."
+          },
+          "sources": [
+            {
+              "source": "NJ.com",
+              "sourceTier": "GENERAL",
+              "date": "2026.11.27",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3I2U1RkdGRBcnRveWM1U0VJbWFDLXVrYlktcEJZVjFQSDZlR1hWeE9RVmM5TmFaaDJNdmJoalF4VW9Qa0VnejZZSVlpbHl5aWE3UThlYWd1XzAwNkpwSXAzaDY3LU1lY0EtZmo4bUd5dmlwOGFJbFVXSmFKaksyOV9WWDhNRkFELUFreVBiQ3dIcE8wdk9hWmln0gGuAUFVX3lxTFBDWEpienZEc05Mb3VacGIxZHJRZWxYZ2NRMEhpU25VejVEWVVFNEE4eVJPTEpuZXZYUjhrcW4xUmMwX0dGYXZBVDdwY2JEc19oMldIb2lmb3hNZE9fOHRoOV9taG9ZNWU1ZnNzZ05VNHhtaWZ5TURCNHdvanpwUWdyYlE3dmRZZ1RGOFJrSlRRY1Z6Ym5wSF9TRHg1dVJ1YzlGWV9lbGJ6Vmh0SVRwUQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Ann Taylor",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "바나나 리퍼블릭과 J.Crew 등이 사이버 주간 연장 프로모션을 통해 오피스 및 여성복 수요를 흡수하고 있습니다.",
+        "en": "Banana Republic and J.Crew are capturing office and womenswear demand through extended Cyber Week promotions."
+      },
+      "competitors": [
+        {
+          "name": "Banana Republic",
+          "signal": "CHANNEL",
+          "move": {
+            "kr": "신규 매장을 오픈하고 사이버 주간에 걸친 대대적인 의류 할인 프로모션을 확장했습니다.",
+            "en": "Opened new retail locations and expanded extensive apparel discount promotions across Cyber Week."
+          },
+          "whyItMatters": {
+            "kr": "모던 클래식 및 커리어 우먼 의류 시장에서 직접적인 타겟층을 공유합니다.",
+            "en": "Shares direct target demographics in the modern classic and career womenswear market."
+          },
+          "action": {
+            "kr": "커리어 우먼 타겟층을 위한 오피스룩 할인 및 온오프라인 연계 프로모션을 강화해야 합니다.",
+            "en": "Strengthen office-look discounts and omnichannel promotions targeting career women."
+          },
+          "sources": [
+            {
+              "source": "BoiseDev",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.02",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaHRja1VPdWU3YmJyR0EyUUtsUktnQWhRemFvVWpKcTE5YUE2SF9vUEpJWGN3czliY1pGT2FoUEc0YkJ5UXYybURfVGtUMFFYeGQtd1UxVlNQWUNjSFhtZGxjNzE0Wk5WRnFpU0lpSXJtbk1rODFaOEduYXJyZVpvbUZqYjRxcEZQdnFPbFlTOHdEUXN0VVg0Y0l2VkZ6ZUxPOFhaejlfandMTzc5ZjJGMDdDZFM2YnpHTUJ5eXN5azBMWW1PeG4zUGFn?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "J.Crew",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "사이버 먼데이 종료 이후에도 70%가 넘는 클리어런스 할인 행사를 유지하고 있습니다.",
+            "en": "Maintaining clearance sales exceeding 70% off even after Cyber Monday."
+          },
+          "whyItMatters": {
+            "kr": "컨템포러리 클래식 캐주얼 및 포멀 의류 구매 고객의 예산을 분산시킵니다.",
+            "en": "Diversifies budgets of customers purchasing contemporary classic casual and formal apparel."
+          },
+          "action": {
+            "kr": "J.Crew의 지속적인 클리어런스 공세에 대응해 시그니처 아이템 프로모션을 조정해야 합니다.",
+            "en": "Adjust signature item promotions to counter J.Crew's ongoing clearance push."
+          },
+          "sources": [
+            {
+              "source": "CNN",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.01",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXNkMGs1ODBKT3h2UlJwVklPZlhmQXdDY1Z0TzlpNEJVQURYd2FtM0gwTHh5LXVJVlR0ai1tanp5NzladWJqVHNHOXJhczZybzhxQVdFaU9ja2tGeFlhWmRBTU9hRGlxUzNsbG80ZExSZ3QybVRLV1o0T0g4YVBoUVk1dVNFenM?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "White House Black Market",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "보도 매체와 에디터 추천을 통해 블랙 프라이데이 및 사이버 위크 주요 의류 딜을 노출했습니다.",
+            "en": "Featured key Black Friday and Cyber Week apparel deals via media and editor roundups."
+          },
+          "whyItMatters": {
+            "kr": "여성용 포멀 및 오피스 웨어 부문에서 직접적인 경쟁 구도를 형성합니다.",
+            "en": "Forms a direct competitive landscape in the womens formal and office wear category."
+          },
+          "action": {
+            "kr": "스타일링 에디토리얼 및 미디어 홍보 노출 효과를 분석해야 합니다.",
+            "en": "Analyze the promotional impact of styling editorials and media exposure."
+          },
+          "sources": [
+            {
+              "source": "TODAY.com",
+              "sourceTier": "GENERAL",
+              "date": "2026.11.29",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tNDQxbVVpV05ienBnTEVfeEVKMWhkTUFTSlU2YW1sWFFza2FkVmo3MlVGTklTaXhCM3htTHRVTERhdy1RZjRkRTMwbmdjN09LRGVTSnUtcUNPQlA5RUhIc1RITmVvRk5kSE12dHZ3?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Talbot's",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "랜즈엔드가 사이버 위크 이후까지 지속적인 할인 딜을 진행하며 전통적 여성복 시장의 트래픽을 유도하고 있습니다.",
+        "en": "Lands' End continues discounting past Cyber Week, driving traffic within the traditional womenswear market."
+      },
+      "competitors": [
+        {
+          "name": "Lands' End",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "사이버 먼데이 종료 이후에도 엄선된 80여 개의 대규모 할인 딜을 계속해서 유지하고 있습니다.",
+            "en": "Continuing over 83 major curated discount deals well past the end of Cyber Monday."
+          },
+          "whyItMatters": {
+            "kr": "충성도 높은 중장년층 여성 고객 및 전통 의류 소비자의 이탈을 초래할 수 있습니다.",
+            "en": "Risk of defection among loyal middle-aged female customers and traditional apparel shoppers."
+          },
+          "action": {
+            "kr": "연말 시즌에 대비하여 타보츠만의 차별화된 멤버십 혜택과 겨울 아우터 프로모션을 점검해야 합니다.",
+            "en": "Review Talbots-specific membership perks and winter outerwear promotions for the year-end season."
+          },
+          "sources": [
+            {
+              "source": "CNN",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.03",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMTVpZ2wyeVJ3Z0tzemJGNlhCaWxVT0UtNGNIZUNkaWM4TzlrZWU4YnJjbkwyUl9nSHlpYzJyMlFrYW9IV3ZXRzM3RENMaFdwUlo5Y21HSzJmNUNkcnFmcU9LQktXcXE0TnBaY3pXUTFoUVZRWWxLRTFtMGpZTi1lajR3?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "socialPulse": {
+    "ok": true,
+    "generatedDateKST": "2026-12-04",
+    "windowDays": 14,
+    "analysisMode": "GEMINI",
+    "brands": [
+      "Kohl's",
+      "A&F / Hollister",
+      "Macy's",
+      "Ann Taylor",
+      "Talbot's"
+    ],
+    "items": [
+      {
+        "brand": "Kohl's",
+        "platform": "Official",
+        "date": "2026-11-25",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS0V3ZXF1LUhrZ3FjaXlONmRxVmlVNEt1X1k0MElpd3ZURnNwMGdObG8tem5aV2V0MGJQTy1xeXUxNENyNERGYm5lQnhwX1hjbFZoaXB3ZDVmU1RIVk5zR2hLMFNHSUdtNFVhQzlrWHRVRmxHczVGU1pPbllNS0lMLUYzM2gxTmlhMXVGOVo0bV9NczJ6RTNjRzUxc3hqQQ?oc=5",
+        "publisher": "Kohl's Corporate",
+        "signal": "DIGITAL",
+        "headline": {
+          "kr": "콜스, 사이버 주간 쇼핑을 위한 디지털 도구 출시",
+          "en": "Kohl's Launches Digital Tools for Cyber Week Shopping"
+        },
+        "summary": {
+          "kr": "콜스 코퍼레이션은 고객들이 사이버 주간 쇼핑을 쉽게 할 수 있도록 디지털 도구를 강조했습니다.",
+          "en": "Kohl's Corporate highlighted digital tools to make Cyber Week shopping easy for customers."
+        },
+        "whyItMatters": {
+          "kr": "온라인 쇼핑 시즌에 디지털 편의성은 고객 참여와 매출 증대에 직접적인 영향을 줍니다.",
+          "en": "Digital convenience during peak online shopping seasons directly impacts customer engagement and sales growth."
+        },
+        "action": {
+          "kr": "당사의 모바일 쇼핑 인터페이스와 결제 프로세스의 편의성을 점검하세요.",
+          "en": "Review the convenience of our mobile shopping interface and checkout process."
+        }
+      },
+      {
+        "brand": "A&F / Hollister",
+        "platform": "News",
+        "date": "2026-12-04",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc3BJVURwOVVPd0dTeVd0a0FZQ0ozMWpuY004NklKcjdJaU9GQkpwUHRuR3ZqamticjB2a2s2RmdkbkoxLXFOSHB5ejdmYkVsam4wWFZGTG9XWXpwbTFvOWg0MzJUckRaaEtBZU9QVWxhNGZNYy1IQU5kVkdET0c0WWp2Y2VWVjh2Rk93dXVEcDl1X01BdXpJaHpKLTVHMW9qSVItUUJDZVc4dlNqMnd5SlNoRno?oc=5",
+        "publisher": "Marketing Dive",
+        "signal": "CAMPAIGN",
+        "headline": {
+          "kr": "아베크롬비 앤 피치, 홀리데이 캠페인에 실제 커플 기용",
+          "en": "Abercrombie & Fitch Casts Real-Life Couple for Holiday Campaign"
+        },
+        "summary": {
+          "kr": "아베크롬비 앤 피치는 홀리데이 캠페인을 위해 실제 커플인 압달라와 휴스턴을 캐스팅했습니다.",
+          "en": "Abercrombie & Fitch cast real-life couple Abdalla and Heuston for their holiday campaign."
+        },
+        "whyItMatters": {
+          "kr": "실제 인물을 활용한 진정성 있는 마케팅은 브랜드 친밀도와 소비자 공감대를 높입니다.",
+          "en": "Authentic marketing using real individuals increases brand affinity and consumer relatability."
+        },
+        "action": {
+          "kr": "진정성 있는 스토리텔링을 강조한 인플루언서 협업 마케팅 방안을 기획하세요.",
+          "en": "Plan influencer collaboration marketing strategies that emphasize authentic storytelling."
+        }
+      },
+      {
+        "brand": "Macy's",
+        "platform": "News",
+        "date": "2026-12-03",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNnF5X3hSU3JmZEUyZThOVndoak1ra1FNLXZsMXhiY3FkamZzTXIzUG02djBjbW9HSU1aeGltbVhWUWRrOE5iV0tmakppZjA4MjZkRVFMM1A3eVBVb2NlQWEyWHRlOEJqc1QzWFFJeXcxalVhQkN5QlB2QmFxNFlfX0Vya29Sa1pXaFhUZnhVOFJhZXlQLTFGeFJHMGpfUFNQcGlrUWxFUzYyYmxITnp0TjBwVUc1cHhRcUE1YlVHWFBKZ09KY2d1b2pBRTFRUTlS?oc=5",
+        "publisher": "Reuters",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "자금난을 겪는 홀리데이 쇼핑객들이 발을 빼면서 전망 상향에도 메이시스 주가 하락 - 로이터",
+          "en": "Macy's shares fall despite forecast boost as cash-strapped holiday shoppers retreat - Reuters"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Talbot's",
+        "platform": "News",
+        "date": "2026-12-03",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGJ1MkxyUVhqcndVdkcxaEhkZGpPbmVOdG51aEQ1bk9GRy1xSkxuLWN0YUJFOXI2Z2xqZWY1RDh3cFh4eDkxU1pxNjRKMFFXSFNDOTVYdm5PQ1NrMnBZcWUyaUV3bWhFdkNlaXUwMXoyblhaOWJHZEl3UGNOX3FnUXktWkQ0RGxROFlUSEJ1SzlJTnNIMjFDWlc2ZVoxZTJsb1VnYm96UUdoTXVHNTQ3dHdGYw?oc=5",
+        "publisher": "CMSWire",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "야후, 마스터카드, 탈봇츠, 마케팅 속도와 고객 신뢰 사이에서 저울질 - CMS와이어",
+          "en": "Yahoo, Mastercard and Talbots Weigh Marketing Speed Against Customer Trust - CMSWire"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      }
+    ]
+  }
+}
