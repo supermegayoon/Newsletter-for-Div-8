@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "asOf": "2026-12-03T23:59:09.909Z",
+  "generatedDateKST": "2026-12-04",
+  "schedule": "Mon-Fri 08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "usesCompetitorIntelligence": true,
+  "competitorDateKST": "2026-12-04",
+  "insight": {
+    "headline": {
+      "kr": "사이버 위크 종료 후 연말 Holiday 시즌 진입: 주요 바이어 promotion 경쟁 심화 및 환율 하락세",
+      "en": "Transition to Year-End Holiday Season Post-Cyber Week: Intense Promotional Competition & Weakening KRW"
+    },
+    "summary": {
+      "kr": "2026년 12월 4일 기준, 주요 바이어들의 사이버 위크 후속 할인 공세가 지속되는 가운데 메이시스 등은 소비 심리 위축 영향으로 주가가 하락했습니다. 원·달러 환율은 하락세를 보였으며, 면화 가격은 소폭 상승, 유가는 하락했습니다.",
+      "en": "As of December 4, 2026, buyers continue post-Cyber Week discounting while Macy's shares dipped amid cautious consumer sentiment. USD/KRW trended lower, cotton prices rose slightly, and crude oil declined."
+    },
+    "tags": [
+      "#HolidaySeason",
+      "#CyberWeekFollowUp",
+      "#RetailCompetition",
+      "#USD_KRW"
+    ],
+    "buyerInsights": [
+      {
+        "buyer": "Kohl's",
+        "kr": "메이시스와 타겟 등 경쟁사들의 공격적인 Holiday traffic 유치 및 promotion에 대응하여 디지털 편의성을 강조하고 있습니다.",
+        "en": "Emphasizing digital convenience in response to aggressive holiday traffic and promotional pushes by competitors like Macy's and Target."
+      },
+      {
+        "buyer": "A&F / Hollister",
+        "kr": "실제 커플을 기용한 진정성 있는 Holiday 캠페인과 에어리의 activewear 라인 강화를 통해 젊은 층의 호응을 유도하고 있습니다.",
+        "en": "Driving youth engagement through authentic holiday campaigns featuring real couples and strengthening Aerie's activewear line."
+      },
+      {
+        "buyer": "Macy's",
+        "kr": "Holiday guidance 상향에도 불구하고 자금난을 겪는 소비자의 위축으로 주가가 하락세를 보이며 클리어런스 압박이 가중되고 있습니다.",
+        "en": "Facing increased clearance pressure as shares dipped despite raised guidance due to cash-strapped consumer pullback."
+      }
+    ],
+    "opportunities": [
+      {
+        "kr": "A&F의 성공적인 감성 스토리텔링 및 인플루언서 마케팅 전략을 벤치마킹하여 자사 브랜드 제안에 반영",
+        "en": "Benchmark A&F's successful emotional storytelling and influencer marketing strategies for internal brand proposals."
+      },
+      {
+        "kr": "사이버 위크 이후에도 지속되는 노드스트롬 및 JCPenney의 할인 공세에 맞춘 후속 재고 소진 방안 제안",
+        "en": "Propose follow-up inventory clearance solutions tailored to ongoing discounting by Nordstrom and JCPenney post-Cyber Week."
+      },
+      {
+        "kr": "환율 변동성(원·달러 하락)을 고려한 원가 및 수출 margin 관리 전략 점검",
+        "en": "Review cost and export margin management strategies reflecting USD/KRW exchange rate volatility."
+      }
+    ],
+    "risk": {
+      "level": "MEDIUM",
+      "kr": "소비자 심리 위축으로 인한 메이시스 등 백화점 채널의 실적 부진 우려 및 경쟁사들의 장기 클리어런스 할인 공세",
+      "en": "Concerns over department store sales sluggishness due to cautious consumer sentiment and prolonged competitor clearance discounts."
+    },
+    "actions": [
+      {
+        "owner": "Team 8",
+        "kr": "바이어별 사이버 위크 이후 재고 소진 현황 및 추가 오더 가능성 모니터링",
+        "en": "Monitor post-Cyber Week inventory clearance status and potential re-order trends by buyer."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "경쟁사(Aritzia, Free People 등)의 히트 아이템 및 promotion 구성 분석 보고",
+        "en": "Analyze and report on competitor (Aritzia, Free People, etc.) hit items and promotional assortments."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "환율 하락에 따른 수익성 영향 분석 및 바이어별 단가 협상 대비",
+        "en": "Analyze profitability impact from declining exchange rates and prepare for buyer-specific unit price negotiations."
+      }
+    ]
+  }
+}
