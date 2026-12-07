@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "asOf": "2026-12-06T23:01:04.920Z",
+  "generatedDateKST": "2026-12-07",
+  "schedule": "Mon-Fri 08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "usesCompetitorIntelligence": true,
+  "competitorDateKST": "2026-12-07",
+  "insight": {
+    "headline": {
+      "kr": "콜스·A&F Holiday 턴어라운드 가속, 메이시스 실망스러운 가이드라인 속 재고 전략 보수화",
+      "en": "Kohl's & A&F Accelerate Holiday Turnaround While Macy's Cautious Guidance Tightens Retail Inventory"
+    },
+    "summary": {
+      "kr": "2026년 12월 7일 기준, Kohl's와 A&F는 Holiday 시즌을 맞아 각각 턴어라운드와 대규모 offline 매장 확장을 추진하며 호조를 보이고 있습니다. 반면 Macy's는 Q3 실적 이후 보수적인 가이드라인을 제시하며 하위 소득층 소비 둔화에 대응하고 있습니다. 벤더 영업팀은 경쟁사들의 공격적인 promotion과 날씨 변동성에 맞춘 유연한 물량 조정이 필요합니다.",
+      "en": "As of December 7, 2026, Kohl's and A&F are driving momentum into the holiday season through turnarounds and store expansions. Conversely, Macy's issued cautious guidance following Q3 earnings, reflecting softening lower-income spending. Vendor sales teams must navigate competitor aggression and weather-driven demand shifts with agile inventory management."
+    },
+    "tags": [
+      "#HolidaySeason",
+      "#RetailTurnaround",
+      "#VendorStrategy",
+      "#InventoryManagement"
+    ],
+    "buyerInsights": [
+      {
+        "buyer": "Kohl's",
+        "kr": "Holiday 시즌 진입과 함께 턴어라운드 전략이 가속화되며 매출 성장을 기록했습니다. Target 등 강력한 경쟁사의 실적 공세 속에서 콜스 캐시와 연계된 차별화된 promotion과 상품 sourcing 대응이 요구됩니다.",
+        "en": "Turnaround momentum is gaining traction ahead of the holiday season with reported sales growth. Amid aggressive competition from Target and JCPenney, Kohl's requires differentiated promotional alignment tied to Kohl's Cash and responsive sourcing."
+      },
+      {
+        "buyer": "A&F / Hollister",
+        "kr": "트렌드를 역행하는 50개 신규 offline 매장 출점과 아일랜드 첫 아울렛 오픈 등 채널 확장을 적극 전개 중입니다. 아메리칸 이글의 데님 부진을 틈타 시장 점유율을 확대할 수 있는 기회입니다.",
+        "en": "A&F is defying retail trends with 50 new store openings and international expansion in Ireland. Capitalizing on American Eagle's denim weakness, steady reorders and strong merchandise demand are expected."
+      },
+      {
+        "buyer": "Macy's",
+        "kr": "Q3 호실적에도 불구하고 2026년 실망스러운 가이드라인으로 주가가 급락했습니다. 리모델링 매장 실적 부진 및 하위 소득층 소비 위축으로 인해 향후 retail 채널 전반의 재고 관리가 한층 보수적으로 전환될 전망입니다.",
+        "en": "Despite Q3 comparable sales boosts led by Bloomingdale's, a disappointing 2026 outlook and soft lower-income spending signal tighter, more conservative retail inventory controls ahead."
+      }
+    ],
+    "opportunities": [
+      {
+        "kr": "A&F 및 홀리터의 offline store 및 글로벌 아울렛 확장 가속화에 따른 안정적인 reorder 물량 선점",
+        "en": "Secure stable reorder volume driven by A&F and Hollister's accelerated offline store and global outlet expansions."
+      },
+      {
+        "kr": "Kohl's의 Holiday 카운트다운 마케팅 및 턴어라운드 전략에 맞춘 신속한 category별 머천다이징 대응",
+        "en": "Align category-specific merchandising swiftly with Kohl's holiday countdown marketing and turnaround initiatives."
+      },
+      {
+        "kr": "따뜻한 겨울 날씨로 인한 방한복 부진에 대응하여 실내 레이어드 및 얼리버드 봄 시즌 상품 선제 제안",
+        "en": "Proactively pitch indoor layered items and early-bird spring products to mitigate warm winter weather impacts on heavy outerwear."
+      }
+    ],
+    "risk": {
+      "level": "MEDIUM",
+      "kr": "Macy's의 보수적 가이드라인 및 이상 고온으로 인한 겨울 의류 판매 둔화 우려",
+      "en": "Conservative guidance from Macy's and unseasonably warm weather dampening winter apparel sell-through"
+    },
+    "actions": [
+      {
+        "owner": "Team 8",
+        "kr": "A&F의 신규 매장 출점 및 글로벌 채널 확장에 발맞춘 핵심 스타일 reorder 일정 조기 확정",
+        "en": "Finalize early reorder schedules for core styles aligned with A&F's new store rollouts and global channel expansion."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "Kohl's의 Holiday promotion 수요에 대응한 벤더 sourcing 물량 및 납기 준수 현황 점검",
+        "en": "Audit vendor sourcing volume and delivery compliance to support Kohl's holiday promotional demands."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "Macy's 등 주요 백화점 채널의 보수적 재고 정책에 대비하여 과잉 재고 리스크 모니터링 강화",
+        "en": "Intensify monitoring of excess inventory risks in anticipation of conservative inventory policies across department store channels like Macy's."
+      }
+    ]
+  }
+}
