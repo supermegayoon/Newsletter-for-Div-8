@@ -1,0 +1,83 @@
+{
+  "ok": true,
+  "asOf": "2026-12-06T23:00:36.006Z",
+  "generatedDateKST": "2026-12-07",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 3,
+    "within7d": 5,
+    "total": 5,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "실적 및 턴어라운드",
+      "category_en": "Earnings & Turnaround",
+      "date": "2026.12.06",
+      "title_kr": "Kohl's, Holiday season 앞두고 턴어라운드 가속화하며 실적 개선 흐름 진입",
+      "title_en": "Kohl's Turnaround Gains Traction Into Holiday Season",
+      "body_kr": "Kohl's가 턴어라운드 전략에 힘입어 Holiday season을 앞두고 분기 매출 성장을 기록하며 실적 개선세에 접어들었습니다. 이는 향후 Vender와의 merchandise sourcing 및 reorder 물량 조정에 긍정적인 신호로 작용할 전망입니다.",
+      "body_en": "Kohl's has returned to quarterly sales growth ahead of the Holiday season, boosting turnaround momentum. This recovery signals potential stabilization for vendor merchandise sourcing and reorder planning.",
+      "source": "GuruFocus",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWm55bXVWYTZfcGVmNFpSRjVoT2x4NjZJTVd3d1NLaDVONXgzMS1oS2FzNzVzM1c2c3l2M3B2Y2thTFkxbjVHRDNKcldKRTBJS2FSN1VaMk5tM2pDWHNnV0pNYlhieU40SXc1emlsQ0xRSFFKRVF0anZ6bjdQUU5YWVVZOHByZ2dZTGVNdVdwS3plcVp1VHBtRVdlaTUxeXd2MnVTa0tDNHFpTDY2ZDlBNVo0NGtVN1lJ?oc=5",
+      "ageHours": 10.40958388888889
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "실적 및 가이드라인",
+      "category_en": "Earnings & Guidance",
+      "date": "2026.12.05",
+      "title_kr": "Macy's, Q3 earnings 발표 이후 주가 급락 및 2026년 guidance 실망감 대두",
+      "title_en": "Macy's Stock Plunges 15% After Q3 Earnings as 2026 Guidance Disappoints",
+      "body_kr": "Macy's가 Q3 실적 발표에도 불구하고 2026년 실망스러운 guidance를 제시하면서 주가가 급락했습니다. 럭셔리 부문은 선전했으나 하위 소득층의 소비 둔화로 인해 향후 retail channel 전반의 재고 및 물량 관리가 보수적으로 조정될 수 있습니다.",
+      "body_en": "Macy's stock dropped following Q3 earnings and a disappointing 2026 outlook despite strength in its luxury segments. This divergence highlights weakening lower-income spending, which may tighten future retail inventory management.",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdTdWQlhISU5VVEI4WWdfYlJfb2NKTmgtZ01LV3BRMUw3aXhQM01Ec3RwbEpIM24yaXNEcjM2UnFHQmdMQ2hKWks0REd2NE9Gbm00czdEMmtvd0FrU0ZHbkVfdFRmNlctRldyUFlLbWlRa1R1SHJ2b05sd05vNThqZktrQ3dTRWxrTnlzS2FfU2NnN2c?oc=5",
+      "ageHours": 26.507635555555556
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "실적 및 retail 채널",
+      "category_en": "Earnings & Channel",
+      "date": "2026.12.04",
+      "title_kr": "Bloomingdale's의 선전에 힘입어 Macy's Q3 comparable sales 호조 기록",
+      "title_en": "Macy’s Raises Its Outlook for a Third Time as Bloomingdale’s Drives Q3 Comparable Sales",
+      "body_kr": "Bloomingdale's drove strong Q3 comparable sales growth, lifting Macy's overall performance. High-end retail momentum emphasizes the importance of premium merchandise sell-through for vendor partnerships.",
+      "source": "Oui Speak Fashion (OSF)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uejdob1gtZnpyWm83dTYzckRKUUI1Nzc2NHZMbEtVNlcySFZlNHFVSVg1N1IzUG9pUk1Vekg4dUZJZkpkdVJqTF94MldHZzFSTWRwYUtvZnBSOHJUYlV5cGExNE9PTlI4MDZKNkxzZzItRG8?oc=5",
+      "ageHours": 56.476802222222226
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "offline store 확충",
+      "category_en": "Store Expansion",
+      "date": "2026.12.01",
+      "title_kr": "Abercrombie & Fitch, 트렌드 역행하며 대규모 offline store 신규 출점 가속화",
+      "title_en": "Iconic mall retailer in business 100-plus years bucks trend with 50 new stores",
+      "body_kr": "Abercrombie & Fitch is defying retail trends by opening 50 new offline stores, capitalizing on strong mall traffic. This retail expansion supports healthy reorders and steady merchandise demand.",
+      "source": "TheStreet",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmFFdFdnY0w0ZHBGamVQVXI0a0xIOG5tU3BVblViUGlUQkdTVEhKUEFyd2dFRVg4bm1ORXNCWE9oVnlnMEpsWnhwMVdDUEFCa2NGUEl4VnU5czNsOS1VVmp3Wl9KakdvUW5sX1JTdF80N2JvMS1DSnQ0X0l3QVpmSXN6OFc0NjBPNmNRWlFXdjk0UTc4S2k3UWhRNW9SMEVzQ3Y2VW81WlV2RkpJb1FxQ1h6UWFYTFZURjlRMDFpRQ?oc=5",
+      "ageHours": 132.9581713888889
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "글로벌 채널 확충",
+      "category_en": "Channel Expansion",
+      "date": "2026.12.01",
+      "title_kr": "Hollister, 아일랜드 The Boulevard에 첫 번째 outlet store 오픈",
+      "title_en": "Hollister opens doors to its first outlet store on the island of Ireland at The Boulevard",
+      "body_kr": "Hollister has opened its first outlet store on the island of Ireland at The Boulevard, expanding its geographic retail reach. This channel growth offers new avenues for localized merchandise distribution and inventory alignment.",
+      "source": "Retail Technology Innovation Hub",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbGpQRTU1bDByeUlYb2h1Z1dPSVRfcS1oaDQwOVJhejFKUkNWUEY5eDdTSmxxVktYZnkwZjZKcXMyNUlGejZNYkQySVRocmE4NjBUMkE4WC1PTTFIOVo0X1FNWUgwZ010aWRvV2hoQ09tdGcwdkNPYk1jSm50U3BUYVVUZFpvZHFINDFGOXg1b3NiWWtGTzNJeVFIN00wVWRqSUJxUVViNmY1QU43VXNpYlZxY3YxbWxBeVB5WklHaWN0OHRHRUEzNGJhWWN3RlJPbnlGd3JkVQ?oc=5",
+      "ageHours": 136.88817138888888
+    }
+  ]
+}
