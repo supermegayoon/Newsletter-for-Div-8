@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatedDateKST": "2026-12-10",
-  "asOf": "2026-12-09T23:00:52.719Z",
+  "generatedDateKST": "2026-12-11",
+  "asOf": "2026-12-10T23:00:59.297Z",
   "schedule": "Mon-Fri 08:00 KST",
   "windowDays": 7,
   "analysisMode": "GEMINI",
@@ -10,24 +10,48 @@
       "buyer": "Kohl's",
       "competitionLevel": "HIGH",
       "keyTakeaway": {
-        "kr": "타겟과 월마트를 비롯한 주요 경쟁사들이 홀리데이 시즌을 겨냥해 50달러 미만의 남성복 시장에서 치열한 가격 및 상품 경쟁을 벌이고 있습니다.",
-        "en": "Major competitors including Target and Walmart are waging intense holiday competition in the under-$50 menswear market."
+        "kr": "타겟은 브라보네트워크 컬래버레이션 및 저가 남성복 경쟁으로 홀리데이 시즌 공세를 강화하고 있습니다.",
+        "en": "Target is intensifying holiday season competition through Bravo Network collaborations and under-$50 menswear pushes."
       },
       "competitors": [
         {
           "name": "Target",
           "signal": "PRODUCT",
           "move": {
-            "kr": "50달러 미만 남성복 카테고리를 강화하며 홀리데이 시즌 수요 선점에 나섰습니다.",
-            "en": "Strengthened the under-$50 menswear category to capture holiday season demand."
+            "kr": "브라보(Bravo) 네트워크에서 영감을 받은 패션, 뷰티, 홈 상품 컬렉션을 단독 런칭했습니다.",
+            "en": "Launched an exclusive collection of fashion, beauty, and home products inspired by the Bravosphere."
           },
           "whyItMatters": {
-            "kr": "동일한 고객층을 타겟으로 하는 백화점 및 할인점 간의 가격 경쟁력이 더욱 중요해졌기 때문입니다.",
-            "en": "It heightens price competitiveness among department stores and mass merchants targeting the same customer base."
+            "kr": "엔터테인먼트 IP와의 협업을 통해 트렌드에 민감한 젊은 고객층의 유입을 가속화합니다.",
+            "en": "Drives traffic from trend-conscious younger demographics via entertainment IP collaborations."
           },
           "action": {
-            "kr": "가성비 남성복 라인업을 보강하고 홀리데이 프로모션을 정비해야 합니다.",
-            "en": "Bolster value-driven menswear assortments and refine holiday promotions."
+            "kr": "인기 미디어 프랜차이즈나 인플루언서와의 독점 콜라보레이션 상품군을 확대해야 합니다.",
+            "en": "Expand exclusive collaborative product lines with popular media franchises or influencers."
+          },
+          "sources": [
+            {
+              "source": "People.com",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.09",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNei16Z2JJbzUyVVZUejFVNmhXUS1HM1oxblREVElPbmxCeUZubVZQckhkM3VhMXVncHRpOTlMNjNOY2MyaU5mbFJHRzI1TjY4UkNmTF9tQmdzS2o2UUR3NUc3V1hCaHU4R1p5YlRyd3VkNzNpUmxtRWZ4ZW1STTdlajRNRjBCdkx0aHY5MFVuckE2RFQ1QXVZUk82RjFybktx?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Target",
+          "signal": "PRICE",
+          "move": {
+            "kr": "월마트, 콜스 등과 함께 50달러 미만의 남성복 홀리데이 시즌 경쟁을 주도하고 있습니다.",
+            "en": "Spearheaded under-$50 menswear holiday competition alongside Walmart and Kohl's."
+          },
+          "whyItMatters": {
+            "kr": "가성비가 중요한 홀리데이 시즌에 남성복 시장 점유율을 적극적으로 잠식하고 있습니다.",
+            "en": "Aggressively captures men's apparel market share during a value-driven holiday season."
+          },
+          "action": {
+            "kr": "50달러 이하의 가성비 높은 남성복 기획전과 번들 프로모션을 강화해야 합니다.",
+            "en": "Strengthen under-$50 value-driven menswear collections and bundle promotions."
           },
           "sources": [
             {
@@ -37,6 +61,30 @@
               "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFZKODh4dl9NUFFjNkhSdWVtc2dZYjRCLWRySEtKU2J1QnlsOENyZlNSbzFvUXI1RjF2OG9FLWpzMkpNaXdaVmlhRVIxYVI1SVgwUFhMb2dtUWdTZ0FQQjM0NUNYWjUzOE5fbnp0YUhpUkVPbGVJMVdPOEJSNXdkaTY5LXNFUnhOVHNMbDRkNWZOOV9MLXdIdUYxTWhQcnZlbG5hdDRzblAzN0dXTUE3MElndXFOeTV1VXdv?oc=5"
             }
           ]
+        },
+        {
+          "name": "Target",
+          "signal": "CHANNEL",
+          "move": {
+            "kr": "저스틴 비버의 오디오 컬렉션 'SKYLRK'를 타겟 매장에 런칭했습니다.",
+            "en": "Launched Justin Bieber's 'SKYLRK' audio collection at Target."
+          },
+          "whyItMatters": {
+            "kr": "이종 산업 간의 결합을 통해 매장 방문객의 체류 시간을 늘리고 브랜드 화제성을 높이고 있습니다.",
+            "en": "Increases in-store dwell time and brand buzz through cross-industry partnerships."
+          },
+          "action": {
+            "kr": "패션 외 라이프스타일 및 음향기기 브랜드와의 팝업 제휴를 검토해야 합니다.",
+            "en": "Consider pop-up partnerships with lifestyle and consumer electronics brands beyond apparel."
+          },
+          "sources": [
+            {
+              "source": "Peradaban.id",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.05",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xWS1XZGhDNzFrRlg4el9RalowME5WX3c2aWVrbGl3Z1JyUGRFTXpqVzA1MTVObkRzbUEtT3JiRjNyRDZEalJaXzZvVUViUDBfemNORE5Yd25XQ2N0X2g3dHZBVkRMU1A3?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -44,79 +92,79 @@
       "buyer": "A&F / Hollister",
       "competitionLevel": "HIGH",
       "keyTakeaway": {
-        "kr": "아메리칸 이글의 데님 부진과 실적 우려 속에서도 홀리스터 등 패션 브랜드 중심의 십대 소비재 수요는 견조한 흐름을 보이고 있습니다.",
-        "en": "Despite American Eagle's denim weakness and earnings concerns, teen demand for fashion brands like Hollister remains resilient."
+        "kr": "아메리칸 이글과 아리조 등 주요 경쟁사들이 서브브랜드 확장 및 관세 이슈 대응에 집중하고 있습니다.",
+        "en": "Key competitors like American Eagle and Aritzia are focusing on sub-brand expansion and tariff navigation."
       },
       "competitors": [
         {
           "name": "American Eagle",
           "signal": "PRODUCT",
           "move": {
-            "kr": "데님 카테고리의 약세로 인해 홀리데이 실적 전망에 타격을 입고 주가가 하락했습니다.",
-            "en": "Suffered a blow to its holiday forecast and a stock slide due to weakness in its denim category."
+            "kr": "에어리(Aerie) 등 서브브랜드를 활용해 모객력을 유지하면서 메인 브랜드 정체성을 지키고 있습니다.",
+            "en": "Leveraged sub-brands like Aerie to broaden audience reach while keeping the parent brand visible."
           },
           "whyItMatters": {
-            "kr": "주요 경쟁사의 품목 약화는 시장 점유율을 확대할 수 있는 기회를 제공합니다.",
-            "en": "A key competitor's product weakness presents an opportunity to capture market share."
+            "kr": "다양한 연령층과 세분화된 소비자 취향을 효과적으로 공략하는 성공적인 포트폴리오 전략입니다.",
+            "en": "Serves as a successful portfolio strategy for effectively targeting diverse age groups and segmented consumer preferences."
           },
           "action": {
-            "kr": "데님 외 대체 패션 카테고리의 마케팅을 강화하여 경쟁사 이탈 고객을 흡수해야 합니다.",
-            "en": "Intensify marketing in non-denim fashion categories to absorb migrating competitor customers."
+            "kr": "당사 영 제휴 브랜드 및 서브라인의 독립적인 마케팅 커뮤니케이션을 강화해야 합니다.",
+            "en": "Strengthen independent marketing communications for youth-oriented subsidiary brands and sub-lines."
           },
           "sources": [
             {
-              "source": "Reuters",
-              "sourceTier": "TIER 1",
-              "date": "2026.12.02",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSllTVmRqRzJMS21NNFljVWpDU3Fia0VQT1ZzRFp4VE1CbE1kQmF5V0dhMmF3UTZVaXlrUV8ycHF4TnlJaXo4aWdDd09zbFVKTEpLTXZmT0Znc0I2WXdpcEpfR0JUdS0tcVdtdFFMYzg4TmVZSFYza3lKZTVWV254blNKb1dYZmtNUHUwY21sUmh6bEFqbHE2cHpPYjlIdS1hSmxKd09zU3hFV1ZzMGt0SHFqUnk0MDlFdEt0VnVyYkdET3RsRDJ4dmlPdw?oc=5"
+              "source": "RETAILBOSS | Substack",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.05",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtRGJ0aDEzN19EV3M0SHNfVmc0blVCd0dGZzFaYkFfcnBXcUdQOVZ0QzBEU25RNFJRUjhaVGEzX2VRaW1KSk83QmtFZXZGQlZVX2JJOVVqZVlIWDZfY014U20yejBEVC1wc0xyV2lBSEZYdTR5ZWw5Yg?oc=5"
             }
           ]
         },
         {
           "name": "American Eagle",
-          "signal": "STORE",
+          "signal": "SOURCING",
           "move": {
-            "kr": "에어리(Aerie) 매장 리모델링과 홀리데이 팝업 스토어를 오픈하며 오프라인 접점을 확대했습니다.",
-            "en": "Expanded offline touchpoints by opening a remodeled Aerie store and holiday pop-up."
+            "kr": "업계 전반의 새로운 관세 우려에 대응하기 위한 공급망 및 소싱 전략을 재점검하고 있습니다.",
+            "en": "Navigating new tariff woes affecting the apparel industry, impacting supply chain strategies."
           },
           "whyItMatters": {
-            "kr": "서브 브랜드를 활용한 오프라인 매장 혁신이 영유아 및 십대 고객층 유입에 영향을 미칩니다.",
-            "en": "Sub-brand-driven offline store innovations impact the acquisition of younger and teen demographics."
+            "kr": "수입 원가 상승 압박에 따라 마진율 방어와 가격 정책 수립에 직접적인 영향을 미칩니다.",
+            "en": "Directly impacts margin defense and pricing structures amid rising import cost pressures."
           },
           "action": {
-            "kr": "당사의 오프라인 매장 경험 및 팝업 전략을 점검해야 합니다.",
-            "en": "Review our own in-store experience and pop-up strategies."
+            "kr": "원산지 다변화 및 공급망 효율화를 통한 관세 리스크 최소화 방안을 마련해야 합니다.",
+            "en": "Establish measures to minimize tariff risks through origin diversification and supply chain efficiencies."
           },
           "sources": [
             {
-              "source": "42 Freeway",
-              "sourceTier": "GENERAL",
-              "date": "2026.12.03",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQXzd4MkJvTzdUZW9fWF9sWTRmSXFVZVlxVkNldUZOc0EycEpfVVBqWXJiM0JVRjdrUDRMNHBBVEZ3TGNlYzJQcXZXSFNlOUFPT3dBUlBuM0FHZ1JJR01GdUlDMEQ2aVZpcXlwLWdzbE9EdGl0N1NIT3hrX0pJS2ZhU0ItLTFMbEdxOEI1UWg2SWRkX2R3cnVBTkdvZkVMV2VNR2xzNFNFZllYTF91eURqSXhfckRibm8?oc=5"
+              "source": "Retail Dive",
+              "sourceTier": "INDUSTRY",
+              "date": "2026.12.04",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXN2Ujl3Mmc4TUZDVDI4SVpjanN4U3NCNG1PbEE3cW8zenRRRURZbVNVOG9YUFkwQVZjQW5tZHZRMWgxR01tTFpMNHVwaEVlM0JMZWMxYktQSGQtM3YxQjFqajI1OGcyTEVpN0xJczVHaEU3ekF0ZUx4QzdLYlVjb08zTDlkSUowTW9yS0g0ZWttTGVXcGRWVE1Qcm5wdUlaR2lWR1dZc3RHRTNWSC1GdE9ubw?oc=5"
             }
           ]
         },
         {
-          "name": "Anthropologie",
-          "signal": "PROMOTION",
+          "name": "Free People",
+          "signal": "PRODUCT",
           "move": {
-            "kr": "홀리데이 및 윈터 어패럴 품목에 대해 최대 40% 할인 프로모션을 단행했습니다.",
-            "en": "Launched promotional discounts of up to 40% on holiday and winter apparel items."
+            "kr": "홀리데이 시즌을 겨냥한 유니크한 패션 기프트 아이템 큐레이션을 강화했습니다.",
+            "en": "Curated a specialized collection of unique fashion gifts targeting the holiday season."
           },
           "whyItMatters": {
-            "kr": "연말 쇼핑 시즌 동안 고객의 지갑을 열기 위한 할인 경쟁이 심화되고 있습니다.",
-            "en": "Discount competition is intensifying to capture consumer wallets during the year-end shopping season."
+            "kr": "선물 수요가 집중되는 연말 시즌에 객단가 상승과 브랜드 충성도 제고를 유도합니다.",
+            "en": "Drives higher average order values and enhances brand loyalty during the gift-heavy year-end season."
           },
           "action": {
-            "kr": "겨울 시즌 상품의 가격 경쟁력과 프로모션 효율성을 면밀히 모니터링해야 합니다.",
-            "en": "Closely monitor the pricing competitiveness and promotional efficiency of winter season merchandise."
+            "kr": "연말 홀리데이 기프트 가이드라인과 연계된 단독 패션 소품 기획전을 확대해야 합니다.",
+            "en": "Expand exclusive fashion accessory collections tied to year-end holiday gift guides."
           },
           "sources": [
             {
-              "source": "Forbes",
+              "source": "Refinery29",
               "sourceTier": "GENERAL",
-              "date": "2026.12.07",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlFacnJFb3lZbmp3eXJpVjhTVnQ0STE3RnVDb1MyaXpKVFdxV1pUUDk1TTlIN2tXMVdZXzBwMmJ4M0JkR1AxeW1weDFYQmNKZXdGeElYZWJSZGllcGdRREFHdU1ranhTYTA5OEEtVk1hSk1qSzlEQXgzMElBYVRHV0t6QmFFc0QySTdR?oc=5"
+              "date": "2026.12.08",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzUUdYeThMRjFCMXppODBoRDZBVm1CLVZmRExuV2c1bGk0Z3Q4MURXTW1Gck13OXpQX2w5S2FWd1VIdmdsMmdaRUNCek95MXVydXFQbU9RSTdLWTRRcnpIR1BYYVM5T1p3?oc=5"
             }
           ]
         }
@@ -126,24 +174,24 @@
       "buyer": "Macy's",
       "competitionLevel": "MEDIUM",
       "keyTakeaway": {
-        "kr": "메이시스는 신규 브랜드 도입과 인공지능(AI)을 활용해 젊은 쇼퍼 공략에 집중하고 있으며, 주요 백화점 경쟁사들은 대규모 홀리데이 할인전을 전개하고 있습니다.",
-        "en": "Macy's is focusing on younger shoppers through new brand introductions and AI, while major department store competitors run massive holiday sales."
+        "kr": "메이시스는 AI 도입 및 신규 브랜드 런칭으로 젊은 층을 타겟팅하는 한편, 토미힐피거 등 주요 브랜드 할인 공세에 대응하고 있습니다.",
+        "en": "Macy's is targeting younger shoppers via AI and new brands while countering major brand promotions from competitors."
       },
       "competitors": [
         {
           "name": "Macy's",
           "signal": "DIGITAL",
           "move": {
-            "kr": "신규 브랜드 런칭과 AI 기술 도입을 통해 젊은 소비층을 타겟팅하고 있습니다.",
-            "en": "Targeting younger shoppers through the launch of new brands and the integration of AI technology."
+            "kr": "AI 기술과 신규 브랜드를 도입하여 젊은 쇼퍼층을 적극적으로 공략하고 있습니다.",
+            "en": "Targeted younger shoppers through the deployment of new brands and AI technology."
           },
           "whyItMatters": {
-            "kr": "고객층 다변화와 디지털 역량 강화가 백화점 채널의 생존을 좌우하기 때문입니다.",
-            "en": "Diversifying customer demographics and strengthening digital capabilities are critical for the survival of department store channels."
+            "kr": "디지털 혁신과 세대교체를 통해 차세대 고객 기반을 확보하는 데 기여합니다.",
+            "en": "Aids in securing the next-generation customer base through digital innovation and generational shift."
           },
           "action": {
-            "kr": "AI 기반 개인화 추천 및 신규 브랜드 소싱 전략을 강화해야 합니다.",
-            "en": "Enhance AI-driven personalized recommendations and new brand sourcing strategies."
+            "kr": "개인화 추천 AI 알고리즘을 고도화하고 Z세대 선호 브랜드 라인업을 보강해야 합니다.",
+            "en": "Advance personalized recommendation AI algorithms and bolster Gen Z-preferred brand lineups."
           },
           "sources": [
             {
@@ -155,50 +203,48 @@
           ]
         },
         {
-          "name": "Nordstrom",
+          "name": "Macy's",
           "signal": "PROMOTION",
           "move": {
-            "kr": "어패럴 및 뷰티 품목에 대해 최대 70% 할인하는 쿠폰 및 프로모션을 진행했습니다.",
-            "en": "Executed coupons and promotional offers providing up to 70% off apparel and beauty items."
+            "kr": "토미힐피거, 어그, 스팽스 등 인기 브랜드를 최대 40% 이상 할인하는 대규모 세일을 진행했습니다.",
+            "en": "Offered major promotions starting at 40% off on top brands like Tommy Hilfiger, UGG, and SPANX."
           },
           "whyItMatters": {
-            "kr": "연말 대목을 맞아 경쟁사의 파격적인 할인이 소비자 유입에 직접적인 영향을 미칩니다.",
-            "en": "Aggressive holiday discounts from key competitors directly impact consumer traffic."
+            "kr": "홀리데이 시즌 초기 구매 전환율을 높이고 재고 소진을 가속화하는 핵심 전략입니다.",
+            "en": "Serves as a key strategy to boost early holiday purchase conversion rates and accelerate inventory clearance."
           },
           "action": {
-            "kr": "당사의 홀리데이 시즌 할인율 및 마케팅 베네핏을 재점검해야 합니다.",
-            "en": "Re-evaluate our own holiday season markdown rates and marketing benefits."
+            "kr": "핵심 내셔널 브랜드와 연계한 주말 단독 할인 프로모션을 기획해야 합니다."
           },
           "sources": [
             {
-              "source": "Forbes",
+              "source": "Good Morning America",
               "sourceTier": "GENERAL",
-              "date": "2026.12.03",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcEJwa3loS0RFb1Uwb1JqQlczZE10MXVHUG9GN19UcHBFNmdmYVoySHhUNFl3Yk1tYkVUa3Q3YU5JV042R1dYNEF0emFKZ29MRG53TnpmRVM1SmdOc28xWmVZcEFJNjhLaHd6SS00cE1udHJTaVBVQWVtZE9DcTR3Q0EwWGxFUQ?oc=5"
+              "date": "2026.12.08",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOGhSa0dEazFHVmtiRkdqMVVFTFRfMXM4SzBUN19xOUQ2bnFiWVZvSk1NajExM3ltMWZ1ZllQbC1yemNSWjR4TVlJbGo1RFdhS0hWWHUzRE4wckFscTJBWDFMeVhfYmFpSjNrUnhpbURwc3QyY2hZMmxMZktTVzFvWmhkRUptbUgtUC10OHp3NkNuUDVL0gGaAUFVX3lxTE5zeFgzM1ppeGItVXFScVlESXJPaFR4cW84UnRmFkJnM0tsZnpjbFdOUW5CVERDNUZnSUMxdGtlN3BwcFBwMDYwM0F1d0RXMG9UdDMtVlpLNFgxU0FLeXA5TWFmdXhaR2NJal9pMXppbmhSTC1NSHpRNEJVUXp0UXRYcnJPN2wxMC1qWHhiQTVZVk45X3ZCdUpONFE?oc=5"
             }
           ]
         },
         {
-          "name": "Macy's",
-          "signal": "FINANCIAL",
+          "name": "Nordstrom",
+          "signal": "PROMOTION",
           "move": {
-            "kr": "느리지만 꾸준한 전략을 바탕으로 실적 개선과 사업 안정화를 도모하고 있습니다.",
-            "en": "Pursuing performance improvement and operational stabilization through a slow and steady strategy."
+            "kr": "12월 홀리데이 시즌을 맞아 대규모 쿠폰 코드 및 할인 프로모션을 전개하고 있습니다.",
+            "en": "Rolled out extensive coupon codes and discount promotions for the December holiday season."
           },
           "whyItMatters": {
-            "kr": "수익성 중심의 경영 안정화 기조가 중장기 시장 포지셔닝에 영향을 미칩니다.",
-            "en": "A profitability-focused operational stabilization stance impacts mid-to-long-term market positioning."
+            "kr": "백화점 및 프리미엄 유통 채널 간의 고객 이탈을 방지하고 트래픽을 유도합니다.",
+            "en": "Prevents customer churn and drives traffic amidst intense department and premium retail competition."
           },
           "action": {
-            "kr": "비용 효율성과 재고 관리 현황을 점검하여 안정적인 수익 구조를 유지해야 합니다.",
-            "en": "Monitor cost efficiency and inventory management status to maintain a stable profit structure."
+            "kr": "VIP 고객 대상 단독 할인 혜택 및 무료 배송 프로모션을 강화해야 합니다."
           },
           "sources": [
             {
-              "source": "The Business of Fashion",
-              "sourceTier": "INDUSTRY",
-              "date": "2026.12.03",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDJsMjAtTlpyVUswVGlHM0p2N1FUZ0hiQndnNFJYRVhUWkZ5MEV0eWljemU2empkUWl5NDA2b3Bqd09JR05ndk94ZkRaZjNjSldiQzU2UTFFYUs2VmRETVJrbDd2NUxkelM4UFNFLW12eFBXV0k5OTEzY213Mm1HYXRTVQ?oc=5"
+              "source": "StyleCaster",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.10",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUHhTSFA4cHR5VmZuVXkxd1FTWHFfQkVQQkhtN1lTblBzbVlmdFY0TFpvcnZTYm9BaGdtUWUxYndkMUpMc3A0Mkpvck5QUEthMWZFYTFiWFVkcjNBdzlkT3dKcDJkS2hrYk84MkM3d3lZbG9LQkgwUkgzMjRUWTBiY3lxV2M5T0ZfUUp1NEt5b1BDMnlBakhSUEpCRXZwaHd4dm9TekVycDE5QQ?oc=5"
             }
           ]
         }
@@ -208,72 +254,46 @@
       "buyer": "Ann Taylor",
       "competitionLevel": "MEDIUM",
       "keyTakeaway": {
-        "kr": "따뜻한 겨울 날씨로 인해 어패럴 매출 둔화 우려가 제기되는 가운데, 바나나 리퍼블릭 등 경쟁사들은 AI 쇼핑 도입과 남성복 할인 프로모션을 전개하고 있습니다.",
-        "en": "Amid concerns over slower apparel sales due to warm winter weather, competitors like Banana Republic are deploying AI shopping and menswear promo deals."
+        "kr": "바나나 리퍼블릭 등 경쟁사들이 따뜻한 겨울 날씨로 인한 매출 부진에 대응하며 상품력 테스트를 진행하고 있습니다.",
+        "en": "Competitors like Banana Republic are testing product fits while navigating weaker sales from a warm winter."
       },
       "competitors": [
         {
           "name": "Banana Republic",
-          "signal": "DIGITAL",
-          "move": {
-            "kr": "블랙 프라이데이 기간 동안 AI 기반 쇼핑 도입 확대를 통해 고객 참여를 높였습니다.",
-            "en": "Increased customer adoption through the expansion of AI-powered shopping during the Black Friday weekend."
-          },
-          "whyItMatters": {
-            "kr": "디지털 쇼핑 경험 혁신이 고객 전환율과 매출 증대에 기여하기 때문입니다.",
-            "en": "Digital shopping experience innovation contributes to higher customer conversion rates and sales growth."
-          },
-          "action": {
-            "kr": "자사몰 내 AI 추천 기능 및 디지털 편의성을 점검해야 합니다.",
-            "en": "Review AI recommendation features and digital convenience on our e-commerce platform."
-          },
-          "sources": [
-            {
-              "source": "Gap Inc.",
-              "sourceTier": "GENERAL",
-              "date": "2026.12.03",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdlA0UXBoU0V0dTdZa0QxcE9UV0V0Z0NLZGVYSzZmSFlRb0VkRnJBSVRtb1BtWFpwbE55aVFDSGxqTjgxWUNJV2d2eTI2bjdSNXJNcThqdy1WZjRvSkJLV2JZNkt3ejNyZVRqczQxV2JzUHVnbVd0QnROYi03cXRvb1U1T1pfcDJBVWlxTnp5WWhsTy1acjRZcjJSb28?oc=5"
-            }
-          ]
-        },
-        {
-          "name": "Banana Republic",
-          "signal": "PROMOTION",
-          "move": {
-            "kr": "주간 남성복 할인 딜을 통해 홀리데이 시즌 고객 유치에 주력하고 있습니다.",
-            "en": "Focused on attracting holiday season customers through weekly menswear discount deals."
-          },
-          "whyItMatters": {
-            "kr": "남성복 및 겨울 의류 시장에서 경쟁사의 공격적인 가격 정책이 수요를 분산시킬 수 있습니다.",
-            "en": "Competitors' aggressive pricing policies in the menswear and winter apparel market can divert demand."
-          },
-          "action": {
-            "kr": "남성 카테고리의 가격 경쟁력과 번들 프로모션을 기획해야 합니다.",
-            "en": "Plan price competitiveness and bundle promotions for the menswear category."
-          },
-          "sources": [
-            {
-              "source": "GQ",
-              "sourceTier": "GENERAL",
-              "date": "2026.12.03",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oNUdITDhzM1B1ZE80dG9HRTBFM0tpb0hsQW9aczFiUXVVOElRTEc4SGtZV1QwMjhMb1Izdzk3eWE0T2ZwVElOYzNfaGJXYUljNHBlQ2Y0aUxiYXc0SThyUw?oc=5"
-            }
-          ]
-        },
-        {
-          "name": "Banana Republic",
           "signal": "PRODUCT",
           "move": {
-            "kr": "따뜻한 겨울 날씨로 인해 업계 전반의 겨울 의류 판매 둔화 압박을 받고 있습니다.",
-            "en": "Facing industry-wide pressure from slower winter apparel sales driven by warm winter weather."
+            "kr": "롱스리브 셔츠 등 오피스 및 캐주얼 웨어의 핏과 착용감을 엄격하게 테스트하며 상품력을 강화하고 있습니다.",
+            "en": "Rigorously tested fit, comfort, and wrinkles on long-sleeve shirts for office and casual wear."
           },
           "whyItMatters": {
-            "kr": "계절적 날씨 변동이 방한 의류 재고 소진에 직접적인 부담으로 작용합니다.",
-            "en": "Seasonal weather fluctuations pose a direct burden on clearing cold-weather apparel inventory."
+            "kr": "오피스룩 카테고리에서 충성 고객의 구매 만족도를 높이고 브랜드 경쟁우위를 점합니다.",
+            "en": "Enhances purchase satisfaction for loyal customers in the office-wear category and secures competitive advantages."
           },
           "action": {
-            "kr": "계절에 구애받지 않는 간절기 상품 비중을 조절하고 재고 리스크를 관리해야 합니다.",
-            "en": "Adjust the proportion of trans-seasonal items and manage inventory risks."
+            "kr": "베이직 오피스 셔츠 라인의 소재 개선 및 기능성 디테일을 보완해야 합니다."
+          },
+          "sources": [
+            {
+              "source": "Yahoo",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.08",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOazJNdmxxWUZ5Tll5SmFkTDlPaHpLVzNhVHBjTm1PN1RWclZBSHJJdzQxRlp6bThfLTdlLWo1YlVkNUd3Vkl1MUFBcnY1by00b3VXT0tSdlBKc08yTnVGak9CdFNrdVl2bV9FazlWRXdBLS1JSFJuV055VkdRc2Zzd0FHQ3NSNEZqVFd4Nmk3ZEtId045amxJcHdn?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Banana Republic",
+          "signal": "FINANCIAL",
+          "move": {
+            "kr": "따뜻한 겨울 날씨로 인한 의류 수요 감소로 업계 전반의 매출 부진 우려가 제기되고 있습니다.",
+            "en": "Faced broader industry concerns regarding weaker sales driven by an unseasonably warm winter."
+          },
+          "whyItMatters": {
+            "kr": "겨울 아우터 및 방한 의류 판매 실적에 직접적인 타격을 주어 재고 관리 압박이 커집니다.",
+            "en": "Directly impacts winter outerwear and cold-weather apparel sales, increasing inventory management pressures."
+          },
+          "action": {
+            "kr": "겨울 재고 조기 소진을 위한 프로모션 유연성을 확보하고 간절기 상품을 조기 투입해야 합니다."
           },
           "sources": [
             {
@@ -283,6 +303,29 @@
               "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWVI4SURPNkFmeDBrMnI1SEZBc0hIXzlBYW1yOV85c1pKeExBS3VoLTljOHB0akwzSmZSbnNMQ0UwR2szdjI5ZWV6Y2dfcWllU3ljb1pPOERQSFloeWxhNFY4dk9PSi11anRubmZIQmkyZlU0TUNsSXh1Y0ZqREJFZVRUS3lCT1lxTHJKclpfa29oRHRhVHpjSDY0TGZmdw?oc=5"
             }
           ]
+        },
+        {
+          "name": "White House Black Market",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "블랙프라이데이를 능가하는 공격적인 가격 인하 및 할인 프로모션을 전개하고 있습니다.",
+            "en": "Rolled out aggressive markdown promotions surpassing traditional Black Friday deals."
+          },
+          "whyItMatters": {
+            "kr": "연말 쇼핑 시즌 고객 유치를 위한 경쟁 심화로 단기 마진 방어에 부담으로 작용합니다.",
+            "en": "Intifies competition for year-end shoppers, putting short-term pressure on margin defense."
+          },
+          "action": {
+            "kr": "무차별적 가격 할인 대신 세트 구매 할인 등 객단가 중심의 프로모션을 설계해야 합니다."
+          },
+          "sources": [
+            {
+              "source": "News.com.au",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.10",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUHdSZnJRZ2NkczkxS0o3RHc2Rng3a2traWh6WUc4NnoxRC1CaWs3a3ExR3kzb2FuVEF1YkhYSllZb21pWjF6SkQ5VEpDOGd5OG9BbURWRUpRZlNKM3E2dGlnVVBvam4zUmZlZFVueGE1TFBjWXhFS1BHbGdwcjhRX2dvQUVneFFZZE5BYUhIVUl3YlVvb3JVelZ6YnoyRjE1MGx1Y082NjY2emE4ZUJsRVFCUmxkYXJfZVpMLU1PTkQ1OWZObk9zUTRxMHlsYmVWYTJIWmF2UVRrUXdYWl9SdUlESHnSAeoBQVVfeXFMTWlucGFTLUE1dm5JNjRUdVpSWnRnQ2FxdnM4TkFQeFlaZVdwOXNQS2M0YkM3YktROXNmcTFLTDk5ek8zOEd2N2VSdE8zVklvU3k0SGplOFJnQnp1TzdkdFVEZGhsTWFVVFBJd2k5Vmo5Njh2M1NSNGY3ZGhPYTN4VEdtbmI3UDBhREJMMU1sVS1KdDZtWnpteFBPV05xeE0zbzBlQ3FHdllfOF92R2U0bmdwUmRMTXh5V29JUHBpMlVhN0dJRGFtOU9iM0lXaFZDekJSdDZvTHktTzRlQVhoZmt5a3h6ZUN6QWFB?oc=5"
+            }
+          ]
         }
       ]
     },
@@ -290,72 +333,75 @@
       "buyer": "Talbot's",
       "competitionLevel": "MEDIUM",
       "keyTakeaway": {
-        "kr": "제이질(J.Jill)이 매장 확장 계획을 축소하는 등 오프라인 전략을 재조정하고 있으며, 포근한 겨울 날씨가 방한 의류 판매에 전반적인 영향을 미치고 있습니다.",
-        "en": "J.Jill is scaling back store plans and readjusting its offline strategy, while warm winter weather broadly impacts winter apparel sales."
+        "kr": "제이질(J.Jill) 등 주요 경쟁사들의 실적 발표 및 겨울 시즌 할인 공세가 이어지고 있습니다.",
+        "en": "Key competitors like J.Jill are reporting earnings while broader winter promotional pushes continue."
       },
       "competitors": [
         {
           "name": "J.Jill",
-          "signal": "STORE",
-          "move": {
-            "kr": "신규 매장 출점 계획을 축소하며 오프라인 전략에 속도 조절에 나섰습니다.",
-            "en": "Scaled back new store opening plans, pacing its offline strategy."
-          },
-          "whyItMatters": {
-            "kr": "오프라인 채널 확장보다는 효율성 중심의 운영 기조로 전환하고 있음을 시사합니다.",
-            "en": "It indicates a shift toward efficiency-focused operational stances rather than physical channel expansion."
-          },
-          "action": {
-            "kr": "당사의 오프라인 매장 효율성과 수익성을 점검해야 합니다.",
-            "en": "Review our own offline store efficiency and profitability."
-          },
-          "sources": [
-            {
-              "source": "Retail Dive",
-              "sourceTier": "INDUSTRY",
-              "date": "2026.12.09",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVmdxZ0ZsTzRHVmIzaVVndTFuTzl3cjNXRGRiRTYzS05zaEYyQmlPWktwdHpEYy1hY3R3ZXNvQ2cyV1lKd21EWjBXRXplZDJwOFZxbG9FOFVYdHBhTU94QjFfYmRPd1MtOWpwSWRHeVByQTgydmd0RTR3WDk4Mk10Rlh6aTl5ODFLdlRKT25UMUVGZ28?oc=5"
-            }
-          ]
-        },
-        {
-          "name": "J.Jill",
           "signal": "FINANCIAL",
           "move": {
-            "kr": "3분기 실적 발표를 통해 재무 현황과 향후 홀리데이 가이던스를 공유했습니다.",
-            "en": "Shared financial status and future holiday guidance through its Q3 earnings call."
+            "kr": "Q3 실적 발표를 통해 장기 투자자를 위한 핵심 비즈니스 성장 전략과 재무 지표를 공유했습니다.",
+            "en": "Shared key business growth strategies and financial metrics for long-term investors via Q3 earnings."
           },
           "whyItMatters": {
-            "kr": "경쟁사의 수익성 및 실적 추이를 통해 시장의 소비 심리 회복 수준을 가늠할 수 있습니다.",
-            "en": "Competitor profitability and earnings trends gauge the level of market consumer sentiment recovery."
+            "kr": "수익성 중심의 경영 성과를 입증하며 시니어 여성복 시장에서의 입지를 공고히 하고 있습니다.",
+            "en": "Demonstrates profitability-driven management performance, solidifying its standing in the mature women's apparel market."
           },
           "action": {
-            "kr": "실적 발표 기반의 재무 건전성 벤치마킹을 실시해야 합니다.",
-            "en": "Conduct financial health benchmarking based on earnings announcements."
+            "kr": "수익성 개선을 위한 재고 효율화 및 충성 고객 리텐션 전략을 점검해야 합니다."
           },
           "sources": [
             {
-              "source": "MarketBeat",
+              "source": "TradingView",
               "sourceTier": "GENERAL",
               "date": "2026.12.09",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONkRPcE5BTFBHcWlSaEVpUGo5S215MlFIRU13M1h6VUF3dWhrN1pPT1J2SEI2Mk1jYTI2QUo2Tzd2Sm4xcDNvU3lsQ3ZETHY2TUl6a1dfOFlDdTRPZVJ2cGtEQVFVZWd5MURFbDNfcXB3Ym5mUGxpY2FhZW00YTBvNERjOTBvVEtsT0hidnh0dzFqLU5tVl9wQnFGajYydnF6Tmg0eERNYVNiTWpIU3c?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGdMSU93SlNkUm9jdGJ6NlpqZ2loTVhEOF9Rdlc3eEFPcFRFWWVxRzlkMHRyaldCeHJzVWltbjVWMVRjODhkSldHc1VtQUxiZkpIUTJHTVc1RTc5ZU1OamlEWUpBeXprT2JkQVBWdU1UcjlkVF9RVHVseElwWFZmU0ZZYmhPMm50b3Rtb081QXBMcG9DZmFaOV9Pekp3ZXlMaVRuTWZNOGE?oc=5"
+            },
+            {
+              "source": "Nasdaq",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.10",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tbU10X2NCeGZPWGI1NUFsaHRSNi03cV9ULWtsRk92Z1VyTEh2bzhOd2E2eUF3MURabm90TF9jUm5YS1E0VlFiNUZIRklIZXVGU180Q3FXX1JTckZrczNXVjRtOEtyVGlNSS03bnN4SUJHRUEwVE96WnZUbnVaUQ?oc=5"
             }
           ]
         },
         {
           "name": "Lands' End",
-          "signal": "PRODUCT",
+          "signal": "PROMOTION",
           "move": {
-            "kr": "온화한 겨울 날씨로 인해 방한용 의류 판매 부진에 직면해 있습니다.",
-            "en": "Facing sluggish sales in cold-weather apparel due to mild winter weather."
+            "kr": "겨울 시즌오프 할인 행사를 통해 고객 유치 및 재고 소진에 돌입했습니다.",
+            "en": "Launched winter season-off discount events to attract shoppers and clear inventory."
           },
           "whyItMatters": {
-            "kr": "방한복 중심 카테고리 구성 브랜드들의 계절적 재고 부담이 가중되기 때문입니다.",
-            "en": "It increases seasonal inventory burdens for brands heavily weighted in winter-wear categories."
+            "kr": "연말 방한 의류 시장에서의 가격 경쟁을 심화시키는 요인으로 작용합니다.",
+            "en": "Acts as a factor intensifying price competition in the year-end cold-weather apparel market."
           },
           "action": {
-            "kr": "재고 소진을 위한 프로모션 계획을 선제적으로 수립해야 합니다.",
-            "en": "Proactively establish promotional plans for inventory clearance."
+            "kr": "시즌 방한 아우터 제품군의 가격 경쟁력을 분석하고 차별화된 프로모션을 실행해야 합니다."
+          },
+          "sources": [
+            {
+              "source": "Good Morning America",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.09",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92QU5wYTVNbjlLRVJaNTFndzFhb0JRSUMydmU3Qk9Jb3dBMzYtSG5TeFBaMnc0QW5rbkxrSFpvQm5YWFFvcFRrZU1zVkxORVBleGxFdURTZ0pfVXY1ejZvQzR2bjd5cWtpSGp6RXhWSGswWTZuWktz0gF8QVVfeXFMT3RjN2k4Xy1QTmNyX3pUamVSeHVKMUE3amFFZllrQTdDRGtSeW1xQ29vWmZQM29QdTBndTQzdk52T0VXYzlGRDhVS0pGbTJfVFVHV1dIdURGazlFcTlzWHFtWTJ2REFkaGdtMS05cXJzZ3BYR2xrTVVBOHNOUg?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Lands' End",
+          "signal": "FINANCIAL",
+          "move": {
+            "kr": "이상 고온 현상에 따른 겨울 의류 매출 부진으로 업계 전반의 실적 압박이 가중되고 있습니다.",
+            "en": "Faced broader industry sales pressures driven by weaker winter apparel demand amid unseasonably warm weather."
+          },
+          "whyItMatters": {
+            "kr": "방한복 판매 부진에 따른 마진 하락 리스크를 높입니다.",
+            "en": "Elevates the risk of margin decline resulting from sluggish cold-weather garment sales."
+          },
+          "action": {
+            "kr": "실내용 이지웨어 및 사계절 활용 가능한 베이직 아이템으로 매출 비중을 분산해야 합니다."
           },
           "sources": [
             {
@@ -371,9 +417,9 @@
   ],
   "socialPulse": {
     "ok": true,
-    "generatedDateKST": "2026-12-10",
+    "generatedDateKST": "2026-12-11",
     "windowDays": 14,
-    "analysisMode": "SOURCE_ONLY",
+    "analysisMode": "GEMINI",
     "brands": [
       "Kohl's",
       "A&F / Hollister",
@@ -388,24 +434,23 @@
         "date": "2026-12-02",
         "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUTh4RG42azFWRG56MEd0dng0Z2REeWlMQUNjdUVhNG5XTFFfMGswVjFDMUxHajNxcjljdE9Ia2JRdk00ZkMyZEtFM1pxd3ljT0ZFYlZMZFdJTGR3WFlsZDY3WG5HeDVZaWpnUVJTWlBXc0Nzc1YtLW1RelVvcGQ1Q0hFb2VzdnJDM0ZJLUtjS2FwWlVHamVGZUdJSks3ejkyeTZfSVdwZkhZQXZaZ0xyZF9QZXF3VFZkVDhrc09NdTdNMHMxRjVxSlp0WWFZY0U?oc=5",
         "publisher": "Kohl's Corporate",
-        "signal": "UPDATE",
+        "signal": "STRATEGY",
         "headline": {
-          "kr": "콜스에서 시작되는 홀리데이 카운트다운: 12월의 절약 혜택, 단독 경품 및 편리한 쇼핑 방법 - 콜스 기업",
-          "en": "The Holiday Countdown Is On at Kohl’s: December Savings, Exclusive Giveaways, and Convenient Ways to Shop - Kohl's Corporate"
+          "kr": "콜스, 연말 쇼핑 시즌 맞아 할인 및 단독 경품 혜택 제공",
+          "en": "Kohl's Launches Holiday Savings and Exclusive Giveaways for December"
         },
         "summary": {
-          "kr": "",
-          "en": ""
+          "kr": "콜스 기업은 12월 홀리데이 시즌을 맞아 다양한 할인 혜택과 단독 경품, 편리한 쇼핑 방안을 발표했다.",
+          "en": "Kohl's Corporate announced December savings, exclusive giveaways, and convenient shopping options for the holiday season."
         },
         "whyItMatters": {
-          "kr": "",
-          "en": ""
+          "kr": "연말 쇼핑 성수기 고객 유치를 위한 프로모션 강화는 단기 매출 증대에 직접적인 영향을 준다.",
+          "en": "Strengthening promotions to attract customers during the peak holiday shopping season directly impacts short-term revenue growth."
         },
         "action": {
-          "kr": "",
-          "en": ""
-        },
-        "sourceOnly": true
+          "kr": "국내 연말 시즌 마케팅에 참고하여 당사만의 차별화된 할인 및 경품 이벤트를 기획하자.",
+          "en": "Plan differentiated domestic discount and giveaway events referencing this year-end holiday marketing approach."
+        }
       },
       {
         "brand": "A&F / Hollister",
@@ -413,35 +458,34 @@
         "date": "2026-12-09",
         "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc3RhcmhhNDJSY0JMdjBjNUhoaF9GekRPVmRfdnBKaWpFSzN4VmF6dUtsWEhDYmREd1pOVWx6d1hRMV9GQmtNWnF1U3BkZ3dtWW1qZmczZHVQazJpVTI3RVBXQzk1VEE0dGw1ejhuMVBpQWhZTjdUeWRrU3VDa1lENk1Pbw?oc=5",
         "publisher": "KSBW",
-        "signal": "UPDATE",
+        "signal": "CAMPAIGN",
         "headline": {
-          "kr": "홀리스터 경찰, 판다 익스프레스 밖에서 벌어진 다툼 이후 흉기 난동 사건 수사 중 - KSBW",
-          "en": "Hollister police investigate stabbing outside Panda Express after altercation - KSBW"
+          "kr": "아버크롬비앤피치, 홀리데이 캠페인에 실제 캠퍼스 커플 기용",
+          "en": "Abercrombie & Fitch Casts Real-Life Couple for Holiday Campaign"
         },
         "summary": {
-          "kr": "",
-          "en": ""
+          "kr": "아버크롬비앤피치는 홀리데이 캠페인을 위해 실제 '오프 캠퍼스' 커플을 모델로 캐스팅했다.",
+          "en": "Abercrombie & Fitch cast a real-life 'Off Campus' couple for their holiday campaign."
         },
         "whyItMatters": {
-          "kr": "",
-          "en": ""
+          "kr": "실제 커플을 활용한 마케팅은 브랜드에 진정성을 부여하고 젊은 소비자층의 공감을 높인다.",
+          "en": "Using real-life couples in marketing adds authenticity to the brand and enhances resonance with younger consumers."
         },
         "action": {
-          "kr": "",
-          "en": ""
-        },
-        "sourceOnly": true
+          "kr": "당사의 다가오는 시즌 캠페인에서도 진정성 있는 인물이나 실제 커플을 활용한 스토리텔링 방안을 검토하자.",
+          "en": "Consider storytelling methods utilizing authentic figures or real-life couples for our upcoming seasonal campaigns."
+        }
       },
       {
         "brand": "Macy's",
         "platform": "News",
-        "date": "2026-12-03",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjJpeXVrcEhMbDN2aVB5MGc4Zm5lZjVpdWYzMDZHbG1PUGcxa2d5UGV2cGhITTVfb2VqUnZ2dlktVjFjWHVBbDZiWFZreERsMmtnSkJiM25lVTVwOUZwRTF2cGVaY3hWeEItbTJGdGhsZjRHRWxHMTJjTlBpWl96X296SUY3ZmJyNzlCQkFBQkJ0aWthX2tKaUloZUFFV0ItSF9wM21MN3RpT2Vq?oc=5",
-        "publisher": "CX Dive",
+        "date": "2026-12-09",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QX2djS1A0RmFRc0luSzRGWThQWFhIWHdycm92N2ItNmlYZ05iVGtRWFNQOXdzWjRxOEdqZTMxeVIySjZGT21jVWRRRk9CR1Q4aHZxUG4zbGFpQ3N0SWoyeUtrdnozeFBfTWZRRy15NjBRa2RkZUE?oc=5",
+        "publisher": "TODAY.com",
         "signal": "UPDATE",
         "headline": {
-          "kr": "메이시스의 순추천고객지수(NPS)는 계속 상승하고 있으나 동일점포 매출은 부진함 - CX 다이브",
-          "en": "Macy’s NPS keeps rising, but comparable store sales falter - CX Dive"
+          "kr": "럭스 니트 블랭킷, 쌤소나이트 위켄더 및 전문가가 추천하는 메이시스 선물",
+          "en": "Luxe Knit Throws, a Samsonite Weekender and More Expert-Approved Macy’s Gifts - TODAY.com"
         },
         "summary": {
           "kr": "",
@@ -465,7 +509,7 @@
         "publisher": "USA Today",
         "signal": "UPDATE",
         "headline": {
-          "kr": "탈봇츠 쿠폰: 전 상품 25% 할인 | 2026년 12월 - USA 투데이",
+          "kr": "탈보트 쿠폰: 전 상품 25% 할인 | 2026년 12월",
           "en": "Talbots Coupon: 25% Off Your Entire Purchase | December 2026 - USA Today"
         },
         "summary": {
