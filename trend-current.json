@@ -1,45 +1,57 @@
 {
   "ok": true,
-  "asOf": "2026-12-09T23:45:44.832Z",
-  "generatedDateKST": "2026-12-10",
+  "asOf": "2026-12-10T23:29:37.362Z",
+  "generatedDateKST": "2026-12-11",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "items": [
     {
       "level": "HIGH",
-      "title_kr": "USTR, 14개 경제권 대상 Section 301 제조 과잉생산 관세 제안",
-      "title_en": "USTR Proposes Section 301 Manufacturing Overcapacity Tariffs on 14 Economies",
-      "body_kr": "미국 무역대표부(USTR)가 구조적 과잉생산 조사의 일환으로 14개 경제권에 대한 새로운 Section 301 관세 조치를 제안하였으며, 현재 최종 조치 전 공개 의견 수렴 및 공청회 절차가 진행 중입니다.",
-      "body_en": "The USTR has proposed new Section 301 tariffs on goods from 14 economies following structural excess capacity investigations, with public comment periods and hearings preceding any final action.",
-      "action_kr": "영향을 받는 소싱 국가별 목록을 검토하고, 잠재적 관세 비용 인상에 대비해 우회 생산 기지 확보 및 costing 시뮬레이션을 재조정하세요.",
-      "action_en": "Review sourcing country allocations against the targeted economies and remodel costing and alternative sourcing options ahead of potential tariff impacts.",
-      "source": "Foley & Lardner LLP",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVJEZm01ZGdLTTJxbmZPM2ZlYmhvYU5SU0pPR0tYQUxYcGpMdVoxM0pXY09ldlZ0UEdMQkdibEpGMktWZ2RvbUFaeUplRW4tMXFoNUVOYlMwZG1mZy1makQ5d0NJUFBFdGM0QUdBeVd3OTNfVkFTU3N2bW1BWDFlMzVPZnBFc2E5MkY4TGNqcDlMTS1lOHhBek1pZE1tQUZmdDN4R0w0UjR2UU45QmxMTjhmTXpLYk5SaDBVLU96ZGRkcUhmOXRrRVBwZGdqOGcwZEQ0?oc=5",
-      "date": "2026.11.30"
+      "title_kr": "미국 신규 관세안 발표로 인도·방글라데시 섬유 수출 타격 가시화",
+      "title_en": "US Tariff Proposal Exposes Indian and Bangladeshi Textiles to New Duties",
+      "body_kr": "미국이 주요 국가를 대상으로 새로운 관세안을 제안함에 따라 인도와 방글라데시 등 주요 의류 소싱국의 섬유·어패럴 수출 부담이 커지고 있습니다.",
+      "body_en": "The U.S. proposal for new tariffs on key economies leaves textile and apparel exporters in sourcing hubs like India and Bangladesh heavily exposed.",
+      "action_kr": "인도 및 방글라데시 소싱 물량에 대한 관세 비용 변동성을 시뮬레이션하고 베트남, 인도네시아 등 대체 생산 거점의 capacity를 재점검하세요.",
+      "action_en": "Simulate tariff cost impacts on sourcing from India and Bangladesh while reviewing capacity in alternative production hubs like Vietnam and Indonesia.",
+      "source": "The Siasat Daily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWldHRlJMOVptRG1sOUdwTmg5X3BwbWFEeUJDZWZkaFNSQjhfeUpFUWRQXzkxdDFNbTRQdmFxUVlFTGx4bFFlVE9IRnlacHVQeHAtNHJ0VWdOV2t5Y21wZnpRQ19CS2gxaGhFcF9nQnlIMWtYVnFlRl85eWVGUDJtMkZjMlVCV29HTEVBNW9GeGM5bWlhNjZwNVNzUTXSAaIBQVVfeXFMTndGdC1aaTk0NjRucHFGRWRlM3d5VExkS1lHNG95RkhTbUJPSFNRMzZDMVdxRF9rNlRtWkUyX0JKb1pWajdQYnJTTC0wS2NyeVZaQ0tHVnBaQUtoTGQ1UVFoM29aWGItRUxYSnNmSWdMVWtGOFJOay1QbjdrZ3lfXzlSZ2JDRjlBUFFHSEdZNDl2QXByeWNRaERKanFpYXBrMHpB",
+      "date": "2026.11.26"
     },
     {
       "level": "MEDIUM",
-      "title_kr": "글로벌 방직·의류 산업, 원가 압박 및 수요 부진 직면",
-      "title_en": "Global Textile Industry Squeezed by Costs and Weak Demand",
-      "body_kr": "ITMF 보고서에 따르면 글로벌 방직 및 의류 산업이 지속되는 비용 압박과 취약한 소비자 수요로 인해 수익성 압박을 받고 있습니다.",
-      "body_en": "According to the ITMF, the global textile and apparel industry is squeezed by rising operating costs and weak consumer demand, dampening market sentiment.",
-      "action_kr": "바이어들의 가격 인하 압박에 대응하기 위해 고효율 원단 소싱 및 생산 공정 최적화로 마진을 방어하세요.",
-      "action_en": "Defend margins against buyer price pressures by optimizing material sourcing efficiency and streamlining manufacturing operations.",
-      "source": "Fibre2Fashion",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOclNVVXhqazc3eVpHN1hoU3NONEdDWHZwczIwc3ZPbkppbzdwNmpsSUw3NjE5bmpING1nWnJmNmUzMmxWc05OSmRxY2V6UE40VjJGNDFtQnVuRWxuUHNadkdKakM3WUVvaVNoNU9Sb2daQTFwdTQ2V28zT19OZVV5TXY5UU16dE9yV0tIYTBIbFVUcVJQblhJNVdDOFRQZ1g2cWZGRmpfaUE3TjdJVGdxSllVM3B1UVAyRnNyRWp0TE9hd2lTaE40WUhzZ3Z2c2UxOGRwVk9Ick5ISmt4WUZWVk9B?oc=5",
-      "date": "2026.12.06"
+      "title_kr": "콜스(Kohl's), 3분기 실적 발표 통해 홀리데이 시즌 비용 및 실적 전망 공개",
+      "title_en": "Kohl's Details Q3 Outlook and Higher Holiday Costs",
+      "body_kr": "콜스가 3분기 실적 컨퍼런스콜에서 상향된 아웃룩과 함께 홀리데이 시즌 운영 비용 증가 요인을 상세히 언급했습니다.",
+      "body_en": "Kohl's highlighted an improved sales outlook alongside rising holiday operational costs during its Q3 earnings call.",
+      "action_kr": "콜스향 납품 영업 담당자는 홀리데이 시즌 추가 발주 가능성과 마진 방어를 위한 costing 구조를 바이어와 선제적으로 협의하세요.",
+      "action_en": "Sales teams managing Kohl's accounts should proactively discuss replenishment potential and margin protection costing structures with the buyer.",
+      "source": "TradingView",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZXhRUnh4WjRjaU5IX1FrQVZ4bDAtS21DdjlPYnBTdEdrWmxhNmZScDEwLXduSEFkTWZzS0VSTjRsM0hTVS1UVmRQUG9fZjJVSGFpOFUyNTV2enlYQkJLWVh0WnQ4aGRCR2pRZUpLbE5DQ0Q5bjYxR1pYV0ZNelV0QV9rdTBwUVVpdkZVelNkNk1OZUpEUGl5X2Jkd3k3eVktNktWTWFYYVJheUxqSDdVZlZpcGwtYXZWX2tGRg",
+      "date": "2026.11.25"
     },
     {
       "level": "MEDIUM",
-      "title_kr": "스틱픽스, GLP-1 다이어트 복용 쇼퍼 타겟팅 학습",
-      "title_en": "Stitch Fix Insights on Serving Shoppers on GLP-1s",
-      "body_kr": "체중 감량 약물(GLP-1) 복용 확산에 따라 체형 변화를 겪는 소비자를 위한 맞춤형 의류 서비스 수요가 유통업계의 핵심 관심사로 부상하고 있습니다.",
-      "body_en": "Stitch Fix highlights evolving consumer sizing needs driven by the adoption of GLP-1 weight-loss drugs, shifting apparel fit requirements.",
-      "action_kr": "체형 변화가 잦은 소비자군을 겨냥해 신축성과 핏 조절이 용이한 스타일의 상품 기획 및 핏 스펙 조정을 검토하세요.",
-      "action_en": "Consider expanding stretch-fabric options and flexible sizing specifications tailored to customers experiencing rapid weight and shape fluctuations.",
-      "source": "The Business of Fashion",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdTRZXzdhckQ3QjEzRlN1OXp6SlpOeXR5d3dEdm55aEp2M3pWYlV3Vnl4ZXZnNE5GWFpuRjZDdHZRQ2FnS0x3VEVaVFpadnNtekZSYnBTX1JMMDJRMmJKYnZNdzBzUHJfYjc5OFFIcGN5eUdEU2NpX3Nmay02cFByb21FZHRYTzBaVW4wRlVEdXZGTGhaT3c5NU5rWFJiVlBQQzBOZHpUQk94NVdJRjBtajJYMmU?oc=5",
-      "date": "2026.12.09"
+      "title_kr": "아메리칸 이글, 데님 수요 약세로 홀리데이 실적 전망 하향",
+      "title_en": "American Eagle Cites Denim Weakness, Clouds Holiday Forecast",
+      "body_kr": "아메리칸 이글이 데님 카테고리의 수요 부진을 이유로 홀리데이 시즌 전망에 경고를 제기하며 주가가 하락했습니다.",
+      "body_en": "American Eagle clouded its holiday forecast and saw shares slide due to reported weakness in denim demand.",
+      "action_kr": "데님 중심의 스타일 제안 비중을 조절하고, 현재 소비 트렌드인 액티브웨어 및 우븐 소재로 스타일 다변화를 제안하세요.",
+      "action_en": "Adjust the share of denim-heavy style proposals and pivot toward trending categories like activewear and woven fabrics.",
+      "source": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSllTVmRqRzJMS21NNFljVWpDU3Fia0VQT1ZzRFp4VE1CbE1kQmF5V0dhMmF3UTZVaXlrUV8ycHF4TnlJaXo4aWdDd09zbFVKTEpLTXZmT0Znc0I2WXdpcEpfR0JUdS0tcVdtdFFMYzg4TmVZSFYza3lKZTVWV254blNKb1dYZmtNUHUwY21sUmh6bEFqbHE2cHpPYjlIdS1hSmxKd09zU3hFV1ZzMGt0SHFqUnk0MDlFdEt0VnVyYkdET3RsRDJ4dmlPdw",
+      "date": "2026.12.02"
+    },
+    {
+      "level": "MEDIUM",
+      "title_kr": "칼레스(Caleres), 스니커즈 수요 감소로 연내 파머스풋웨어 매장 50개 폐쇄 결정",
+      "title_en": "Caleres to Close 50 Famous Footwear Stores Amid Soft Sneaker Demand",
+      "body_kr": "스니커즈 수요 둔화의 여파로 칼레스가 연말까지 파머스풋웨어 매장 50곳을 폐쇄할 계획이라고 밝혔습니다.",
+      "body_en": "Caleres announced plans to close 50 Famous Footwear stores by year-end as consumer demand for sneakers softens.",
+      "action_kr": "신발 및 액세서리 연계 상품군을 운영하는 머천다이징 팀은 소매 유통망의 오프라인 효율화 움직임에 맞춰 재고 및 출고 일정을 재점검하세요.",
+      "action_en": "Merchandising teams managing footwear and accessory lines should review inventory and shipment schedules in line with retail footprint rationalization.",
+      "source": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT2FLem9aYTgzRUtOa0Vwc2w2QnJkT0JUalVob1hUREZ1cHB0Q0daQ0Y3ekFxZFpnaktBTkVMeGliOUxLWDA4eGNBOHVXWUt5clZtczVlNk9pSnZBeVpkbUZCYlZMSkFINXN1TDY3REc0Yzd1Zm84aVF5WWE4R0wwWERCZjlpalFLSEpkNGw2STZscnFfYXlsaWtsTURVYVBUdkMteHhrcFdpejFj",
+      "date": "2026.12.07"
     }
   ]
 }
