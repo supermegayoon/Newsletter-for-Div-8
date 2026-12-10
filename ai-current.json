@@ -1,81 +1,80 @@
 {
   "ok": true,
-  "asOf": "2026-12-09T23:00:55.890Z",
+  "asOf": "2026-12-10T02:35:25.376Z",
   "generatedDateKST": "2026-12-10",
   "schedule": "Mon-Fri 08:00 KST",
-  "refreshStatus": "RULE_FALLBACK",
+  "refreshStatus": "VERIFIED",
   "stale": false,
-  "provider": "Rule Fallback",
-  "model": null,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
   "usesCompetitorIntelligence": true,
   "competitorDateKST": "2026-12-10",
-  "fallbackReason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "insight": {
     "headline": {
-      "kr": "Walmart, Target과 Kohl's, Holiday season 50불 이하 menswear category 경쟁 심화",
-      "en": "Walmart, Target and Kohl's Battle for the Under-$50 Menswear Holiday Dollar"
+      "kr": "Holiday 시즌 50불 이하 가성비 경쟁 및 틴에이저 패션 수요 집중 조명",
+      "en": "Holiday Season Sub-$50 Value Competition & Teen Fashion Demand Take Center Stage"
     },
     "summary": {
-      "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
-      "en": "Today's brief combines buyer news and competitor intelligence across Kohl's, A&F/Hollister and Macy's. Team 8 should prioritize actionable signals in product, pricing, promotion and sourcing."
+      "kr": "Walmart, Target, Kohl's 등 주요 유통업체들이 50불 미만의 남성복을 중심으로 Holiday traffic 유치 경쟁에 돌입했습니다. 한편 A&F와 Hollister는 스포츠웨어에서 패션 의류로 이동하는 틴에이저 소비 트렌드에 힘입어 호조세를 보이는 반면, Macy's는 Bloomingdale's의 선전과 AI 도입을 통한 젊은 층 공략을 추진하고 있습니다.",
+      "en": "Major retailers like Walmart, Target, and Kohl's are intensifying competition for holiday traffic with sub-$50 menswear. Meanwhile, A&F and Hollister are thriving as teen preferences shift from activewear to lifestyle fashion, while Macy's relies on Bloomingdale's and AI initiatives to engage younger shoppers."
     },
     "tags": [
-      "#BuyerNews",
-      "#Competitor",
-      "#Team8",
-      "#DailyBrief"
+      "#HolidaySeason",
+      "#Menswear",
+      "#TeenFashion",
+      "#RetailCompetition"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "타겟과 월마트를 비롯한 주요 경쟁사들이 Holiday 시즌을 겨냥해 50달러 미만의 남성복 시장에서 치열한 가격 및 상품 경쟁을 벌이고 있습니다.",
-        "en": "Major competitors including Target and Walmart are waging intense holiday competition in the under-$50 menswear market."
+        "kr": "Target 및 Walmart와의 50불 미만 가성비 남성복 가격 경쟁이 심화되고 있습니다. 당사 영업팀은 엔트리 레벨 가격 구조와 빠른 reorder 대응력을 점검해야 합니다.",
+        "en": "Intensifying sub-$50 menswear price competition with Target and Walmart. Sourcing teams must verify entry-level pricing structures and reorder agility."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "아메리칸 이글의 데님 부진과 실적 우려 속에서도 홀리스터 등 패션 브랜드 중심의 십대 소비재 수요는 견조한 흐름을 보이고 있습니다.",
-        "en": "Despite American Eagle's denim weakness and earnings concerns, teen demand for fashion brands like Hollister remains resilient."
+        "kr": "Teen 소비자 선호도가 activewear에서 트렌디 패션으로 이동하며 호조세를 보이고 있습니다. 경쟁사(American Eagle)의 데님 부진 기회를 활용해 비데님 패션 라인업 확대를 제안합니다.",
+        "en": "Strong performance driven by teen preference shifts from activewear to lifestyle fashion. Capitalize on competitor American Eagle's denim weakness by expanding non-denim fashion lines."
       },
       {
         "buyer": "Macy's",
-        "kr": "메이시스는 신규 브랜드 도입과 인공지능(AI)을 활용해 젊은 쇼퍼 공략에 집중하고 있으며, 주요 백화점 경쟁사들은 대규모 Holiday 할인전을 전개하고 있습니다.",
-        "en": "Macy's is focusing on younger shoppers through new brand introductions and AI, while major department store competitors run massive holiday sales."
+        "kr": "Bloomingdale's의 선전과 AI 쇼핑 도입 등 젊은 층 타겟 전략이 진행 중입니다. 다만 동일점포 매출 부진과 파격적 경쟁사 할인에 대응해 Holiday sell-through 모니터링이 필수적입니다.",
+        "en": "Advancing youth-targeted strategies via Bloomingdale's strength and AI shopping. Closely monitor holiday sell-through amid soft comparable store sales and aggressive competitor markdowns."
       }
     ],
     "opportunities": [
       {
-        "kr": "가성비 남성복 라인업을 보강하고 Holiday promotion을 정비해야 합니다.",
-        "en": "Bolster value-driven menswear assortments and refine holiday promotions."
+        "kr": "경쟁사들의 50불 이하 남성복 promotion 확장에 발맞추어 가성비 높은 밸류 라인업 및 번들 상품 제안",
+        "en": "Align with competitors' sub-$50 menswear promotional expansions by proposing high-value assortments and bundle deals."
       },
       {
-        "kr": "데님 외 대체 패션 category의 마케팅을 강화하여 경쟁사 이탈 고객을 흡수해야 합니다.",
-        "en": "Intensify marketing in non-denim fashion categories to absorb migrating competitor customers."
+        "kr": "A&F/Hollister 계열의 패션 의류 수요 증가 트렌드에 맞춰 activewear 외 캐주얼 패션 sourcing 비중 강화",
+        "en": "Strengthen casual fashion sourcing beyond activewear to capture rising demand aligned with A&F/Hollister trends."
       },
       {
-        "kr": "AI 기반 개인화 추천 및 신규 브랜드 sourcing 전략을 강화해야 합니다.",
-        "en": "Enhance AI-driven personalized recommendations and new brand sourcing strategies."
+        "kr": "백화점 채널의 연말 Holiday sell-through 데이터 추적을 통한 긴급 chase order 및 reorder 선제 대응",
+        "en": "Proactively prepare for urgent chase orders by closely tracking year-end holiday sell-through data across department store channels."
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "일부 signal은 빠르게 변할 수 있으므로 source 원문 및 buyer 반응을 함께 확인해야 합니다.",
-      "en": "Some signals can change quickly, so validate source articles and buyer reactions before decisions."
+      "kr": "온화한 겨울 날씨로 인한 방한 의류 판매 둔화 우려 및 유통사 간의 과도한 가격 할인 경쟁 리스크",
+      "en": "Risk of sluggish cold-weather apparel sales due to mild winter weather and intense retail price discounting."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "오늘자 Buyer News와 competitor source 중 영업 제안으로 연결 가능한 1~2개 signal을 팀별로 선정합니다.",
-        "en": "Select 1-2 actionable buyer/competitor signals for each sales team."
+        "kr": "Kohl's 및 Target의 가성비 남성복 가격대별 라인업 및 Holiday promotion 조건 비교 분석",
+        "en": "Analyze and compare price tier line-ups and holiday promotion terms for budget menswear across Kohl's and Target."
       },
       {
         "owner": "Team 8",
-        "kr": "가격, product, promotion 관점에서 buyer별 차별화 제안 가능성을 검토합니다.",
-        "en": "Review differentiated proposals by buyer across pricing, product and promotion."
+        "kr": "A&F와 Hollister의 패션 category 수요 전환에 따른 당사 영유아/틴 라인 재고 및 공급 여력 점검",
+        "en": "Review inventory and supply capacity for teen/youth lines in response to shifting fashion demand at A&F and Hollister."
       },
       {
         "owner": "Team 8",
-        "kr": "중요 signal은 다음 개발 및 costing 논의에 반영할 수 있도록 source와 함께 공유합니다.",
-        "en": "Share important signals with sources for upcoming development and costing discussions."
+        "kr": "Macy's 등 주요 백화점의 연말 Holiday 판매 추이 파악 및 긴급 reorder 대비 생산 라인 모니터링",
+        "en": "Track holiday sales performance at Macy's and other major department stores while monitoring production lines for potential chase orders."
       }
     ]
   }
