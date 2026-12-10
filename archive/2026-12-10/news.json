@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "asOf": "2026-12-09T23:00:31.664Z",
+  "generatedDateKST": "2026-12-10",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 1,
+    "within7d": 2,
+    "total": 3,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Menswear & Holiday Promotion",
+      "category_en": "Menswear & Holiday Promotion",
+      "date": "2026.12.09",
+      "title_kr": "Walmart, Target과 Kohl's, Holiday season 50불 이하 menswear category 경쟁 심화",
+      "title_en": "Walmart, Target and Kohl's Battle for the Under-$50 Menswear Holiday Dollar",
+      "body_kr": "Walmart, Target, Kohl's 등이 Holiday season을 맞아 50불 미만의 가성비 menswear merchandise 물량을 확대하며 고객 traffic 유치 경쟁에 돌입했습니다. 당사 vendor 영업팀은 주요 retail channel의 가격 저항선에 맞춘 밸류 라인업 및 reorder 대응력을 점검해야 합니다.",
+      "body_en": "Major mass and department retailers are intensifying promotions on sub-$50 menswear merchandise to capture holiday traffic. Sourcing teams should monitor entry-level pricing structures and reorder agility.",
+      "source": "Daily Front Row",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFZKODh4dl9NUFFjNkhSdWVtc2dZYjRCLWRySEtKU2J1QnlsOENyZlNSbzFvUXI1RjF2OG9FLWpzMkpNaXdaVmlhRVIxYVI1SVgwUFhMb2dtUWdTZ0FQQjM0NUNYWjUzOE5fbnp0YUhpUkVPbGVJMVdPOEJSNXdkaTY5LXNFUnhOVHNMbDRkNWZOOV9MLXdIdUYxTWhQcnZlbG5hdDRzblAzN0dXTUE3MElndXFOeTV1VXdv?oc=5",
+      "ageHours": 3.96
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Consumer Trend & Sales",
+      "category_en": "Consumer Demand & Performance",
+      "date": "2026.12.05",
+      "title_kr": "Teen 소비자들이 sportswear에서 fashion brand로 이동하며 Hollister 모회사 실적 견인",
+      "title_en": "Teens Ditch Sportwear for Fashion Brands, Driving Sales at Hollister Parent",
+      "body_kr": "Teen 소비자들의 선호도가 athletic activewear에서 트렌디한 패션 의류로 이동하면서 Abercrombie & Fitch 등 주요 몰 브랜드가 호조세를 보이고 있습니다. 벤더사는 category별 consumer demand 변화에 맞춰 activewear와 패션 라인 간의 sourcing 비중을 재조정해야 합니다.",
+      "body_en": "Shifting teen preferences from activewear to lifestyle fashion are boosting mall brands like Abercrombie & Fitch. Vendors must recalibrate category sourcing balances to match evolving consumer demand.",
+      "source": "머니투데이",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZ1dDZ194aUpMWXFCdXZQekNkUmVaaUs4Ukp1ZFVZYWgwanJOc2dvVDB6MlNGVFpTQkVnS05fX0drQ3pqV3lIUTZsU243M3o3bm15d0pLY2VwZHVFN2ZWTTZKcG1TUUlTdU44Yg?oc=5",
+      "ageHours": 96.01
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Earnings & Outlook",
+      "category_en": "Earnings & Guidance",
+      "date": "2026.12.02",
+      "title_kr": "Macy's, Q3 실적 둔화에도 Bloomingdale's 선전에 힘입어 2026년 가이드라인 상향 조정",
+      "title_en": "Macy's Inc. Posts Modest Q3 Gains, but Raises Outlook as Bloomingdale’s Shines Again",
+      "body_kr": "Macy's는 백화점 부문의 보수적인 소비 흐름 속에서도 Bloomingdale's의 호실적을 바탕으로 연간 실적 outlook을 상향 조정했습니다. 벤더사는 연말 Holiday season sell-through 추이를 모니터링하며 긴급 reorder 물량 확보를 준비해야 합니다.",
+      "body_en": "Macy's raised its full-year guidance driven by strong performance at Bloomingdale's despite a cautious macro backdrop. Sales teams should closely track holiday sell-through to prepare for potential chase orders.",
+      "source": "WWD",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbm1mQVp1ZDJGZE5HY2JlMDVoZVlxbGh4WTluQ0JfYmxlY1RoQ0pHZ3F2X0xNXzY2Rkt0dVFkZmota2JjRDBvWGplVUFMc0hMT2hISkFLWmJjdU1tbjFhY3VhS0V4djh5dTNKaWZUdzlvV1lseUpCT0wyWmJhOGF6Xzk1OHV0NGE4ay16c2NpWm5vQ1p4Z0FyNVhKcmgwaWVydEE?oc=5",
+      "ageHours": 168.5
+    }
+  ]
+}
