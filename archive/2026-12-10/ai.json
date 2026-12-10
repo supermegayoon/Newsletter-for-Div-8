@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "asOf": "2026-12-10T02:35:25.376Z",
+  "generatedDateKST": "2026-12-10",
+  "schedule": "Mon-Fri 08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "usesCompetitorIntelligence": true,
+  "competitorDateKST": "2026-12-10",
+  "insight": {
+    "headline": {
+      "kr": "Holiday 시즌 50불 이하 가성비 경쟁 및 틴에이저 패션 수요 집중 조명",
+      "en": "Holiday Season Sub-$50 Value Competition & Teen Fashion Demand Take Center Stage"
+    },
+    "summary": {
+      "kr": "Walmart, Target, Kohl's 등 주요 유통업체들이 50불 미만의 남성복을 중심으로 Holiday traffic 유치 경쟁에 돌입했습니다. 한편 A&F와 Hollister는 스포츠웨어에서 패션 의류로 이동하는 틴에이저 소비 트렌드에 힘입어 호조세를 보이는 반면, Macy's는 Bloomingdale's의 선전과 AI 도입을 통한 젊은 층 공략을 추진하고 있습니다.",
+      "en": "Major retailers like Walmart, Target, and Kohl's are intensifying competition for holiday traffic with sub-$50 menswear. Meanwhile, A&F and Hollister are thriving as teen preferences shift from activewear to lifestyle fashion, while Macy's relies on Bloomingdale's and AI initiatives to engage younger shoppers."
+    },
+    "tags": [
+      "#HolidaySeason",
+      "#Menswear",
+      "#TeenFashion",
+      "#RetailCompetition"
+    ],
+    "buyerInsights": [
+      {
+        "buyer": "Kohl's",
+        "kr": "Target 및 Walmart와의 50불 미만 가성비 남성복 가격 경쟁이 심화되고 있습니다. 당사 영업팀은 엔트리 레벨 가격 구조와 빠른 reorder 대응력을 점검해야 합니다.",
+        "en": "Intensifying sub-$50 menswear price competition with Target and Walmart. Sourcing teams must verify entry-level pricing structures and reorder agility."
+      },
+      {
+        "buyer": "A&F / Hollister",
+        "kr": "Teen 소비자 선호도가 activewear에서 트렌디 패션으로 이동하며 호조세를 보이고 있습니다. 경쟁사(American Eagle)의 데님 부진 기회를 활용해 비데님 패션 라인업 확대를 제안합니다.",
+        "en": "Strong performance driven by teen preference shifts from activewear to lifestyle fashion. Capitalize on competitor American Eagle's denim weakness by expanding non-denim fashion lines."
+      },
+      {
+        "buyer": "Macy's",
+        "kr": "Bloomingdale's의 선전과 AI 쇼핑 도입 등 젊은 층 타겟 전략이 진행 중입니다. 다만 동일점포 매출 부진과 파격적 경쟁사 할인에 대응해 Holiday sell-through 모니터링이 필수적입니다.",
+        "en": "Advancing youth-targeted strategies via Bloomingdale's strength and AI shopping. Closely monitor holiday sell-through amid soft comparable store sales and aggressive competitor markdowns."
+      }
+    ],
+    "opportunities": [
+      {
+        "kr": "경쟁사들의 50불 이하 남성복 promotion 확장에 발맞추어 가성비 높은 밸류 라인업 및 번들 상품 제안",
+        "en": "Align with competitors' sub-$50 menswear promotional expansions by proposing high-value assortments and bundle deals."
+      },
+      {
+        "kr": "A&F/Hollister 계열의 패션 의류 수요 증가 트렌드에 맞춰 activewear 외 캐주얼 패션 sourcing 비중 강화",
+        "en": "Strengthen casual fashion sourcing beyond activewear to capture rising demand aligned with A&F/Hollister trends."
+      },
+      {
+        "kr": "백화점 채널의 연말 Holiday sell-through 데이터 추적을 통한 긴급 chase order 및 reorder 선제 대응",
+        "en": "Proactively prepare for urgent chase orders by closely tracking year-end holiday sell-through data across department store channels."
+      }
+    ],
+    "risk": {
+      "level": "MEDIUM",
+      "kr": "온화한 겨울 날씨로 인한 방한 의류 판매 둔화 우려 및 유통사 간의 과도한 가격 할인 경쟁 리스크",
+      "en": "Risk of sluggish cold-weather apparel sales due to mild winter weather and intense retail price discounting."
+    },
+    "actions": [
+      {
+        "owner": "Team 8",
+        "kr": "Kohl's 및 Target의 가성비 남성복 가격대별 라인업 및 Holiday promotion 조건 비교 분석",
+        "en": "Analyze and compare price tier line-ups and holiday promotion terms for budget menswear across Kohl's and Target."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "A&F와 Hollister의 패션 category 수요 전환에 따른 당사 영유아/틴 라인 재고 및 공급 여력 점검",
+        "en": "Review inventory and supply capacity for teen/youth lines in response to shifting fashion demand at A&F and Hollister."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "Macy's 등 주요 백화점의 연말 Holiday 판매 추이 파악 및 긴급 reorder 대비 생산 라인 모니터링",
+        "en": "Track holiday sales performance at Macy's and other major department stores while monitoring production lines for potential chase orders."
+      }
+    ]
+  }
+}
