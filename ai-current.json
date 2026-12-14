@@ -1,81 +1,80 @@
 {
   "ok": true,
-  "asOf": "2026-12-13T23:00:52.820Z",
-  "generatedDateKST": "2026-12-14",
+  "asOf": "2026-12-14T23:01:03.032Z",
+  "generatedDateKST": "2026-12-15",
   "schedule": "Mon-Fri 08:00 KST",
-  "refreshStatus": "RULE_FALLBACK",
+  "refreshStatus": "VERIFIED",
   "stale": false,
-  "provider": "Rule Fallback",
-  "model": null,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
   "usesCompetitorIntelligence": true,
-  "competitorDateKST": "2026-12-14",
-  "fallbackReason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "competitorDateKST": "2026-12-15",
   "insight": {
     "headline": {
-      "kr": "Kohl's, Black Friday 직전 quarterly sales growth 반등 성공",
-      "en": "Kohl's Returns to Quarterly Sales Growth Before Black Friday"
+      "kr": "[8담당] 2026년 12월 15일 데일리 마켓 브리프: Holiday 시즌 경쟁 심화 속 벤더 대응 전략",
+      "en": "[Team 8] Daily Market Brief - Dec 15, 2026: Vendor Strategies Amid Intensifying Holiday Competition"
     },
     "summary": {
-      "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
-      "en": "Today's brief combines buyer news and competitor intelligence across Kohl's, A&F/Hollister and Macy's. Team 8 should prioritize actionable signals in product, pricing, promotion and sourcing."
+      "kr": "주요 바이어들이 연말 Holiday 시즌 매출 극대화를 위해 매장 재정비, 물류 효율화 및 promotion을 강화하고 있습니다. 경쟁사들의 공격적인 할인 공세와 신규 마케팅 전략에 맞서 철저한 재고 및 margin 방어 전략이 요구됩니다.",
+      "en": "Major buyers are enhancing store setups, logistics efficiency, and promotions to maximize year-end holiday sales. Rigorous inventory and margin defense strategies are required against competitors' aggressive discounts and new marketing pushes."
     },
     "tags": [
-      "#BuyerNews",
-      "#Competitor",
-      "#Team8",
-      "#DailyBrief"
+      "#Team8Daily",
+      "#HolidaySeason",
+      "#RetailStrategy",
+      "#VendorBrief"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "Target, Target, Target 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
-        "en": "Recent signals were found for Target, Target, Target. Review the implications by buyer using the cited sources."
+        "kr": "매장 운영 및 진열의 클러터를 정리하고 고객 쇼핑 편의성을 개선하여 offline traffic 회복을 도모하고 있습니다. 경쟁사 Target이 디지털 제휴 전략을 모색하는 만큼, 당사는 Kohl's의 재고 효율화 및 상품 공급 안정성에 집중해야 합니다.",
+        "en": "Kohl's is clearing clutter in store operations and displays to enhance shopping convenience and drive offline traffic recovery. As competitor Target explores digital affiliate strategies, we must focus on supporting Kohl's inventory efficiency and stable product fulfillment."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "American Eagle, Urban Outfitters, Urban Outfitters 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
-        "en": "Recent signals were found for American Eagle, Urban Outfitters, Urban Outfitters. Review the implications by buyer using the cited sources."
+        "kr": "offline 매장 축소 트렌드와 달리 50개 신규 매장을 출점하며 강한 브랜드 모멘텀을 이어가고 있습니다. 경쟁사인 Urban Outfitters와 Anthropologie 등이 공격적인 Holiday promotion과 파티룩 마케팅을 펼치고 있어 지속적인 오더 대응이 필요합니다.",
+        "en": "Bucking the retail downsizing trend, A&F is opening 50 new stores with solid brand momentum. Competitors like Urban Outfitters and Anthropologie are pushing aggressive holiday promotions and party-look marketing, calling for steady order execution."
       },
       {
         "buyer": "Macy's",
-        "kr": "Nordstrom, Nordstrom, Dillard's 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
-        "en": "Recent signals were found for Nordstrom, Nordstrom, Dillard's. Review the implications by buyer using the cited sources."
+        "kr": "배송 네트워크 재설계로 물류 효율성을 높이고 뉴욕 플래그십의 Holiday 윈도우로 집객력을 극대화하고 있습니다. Nordstrom 등의 대규모 할인 공세에 대응해 Holiday 시즌 풀필먼트와 margin 방어에 주력해야 합니다.",
+        "en": "Macy's is enhancing logistics efficiency through a redesigned delivery network and maximizing customer traffic via NYC flagship holiday windows. In response to massive discount offensives by competitors like Nordstrom, we must focus on holiday fulfillment and margin defense."
       }
     ],
     "opportunities": [
       {
-        "kr": "Target의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
-        "en": "Use this Target signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+        "kr": "연말 파티룩 및 드레스업 category(Anthropologie 등 경쟁사 동향 연계) 수요에 맞춘 상품 구성 제안",
+        "en": "Proposing product assortments tailored to year-end party-look and dress-up category demand (aligned with competitor trends like Anthropologie)"
       },
       {
-        "kr": "American Eagle의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
-        "en": "Use this American Eagle signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+        "kr": "Macy's와 Kohl's의 물류 및 매장 정비 기조에 맞춘 원활한 reorder 및 납기 준수",
+        "en": "Ensuring smooth reorders and punctual delivery aligned with Macy's and Kohl's logistics and store reorganization initiatives"
       },
       {
-        "kr": "Nordstrom의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
-        "en": "Use this Nordstrom signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+        "kr": "지속 가능성 및 친환경 소재(Free People 트렌드 연계) 관련 상품 sourcing 경쟁력 강화",
+        "en": "Strengthening product sourcing competitiveness in sustainability and eco-friendly materials (aligned with Free People trends)"
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "일부 signal은 빠르게 변할 수 있으므로 source 원문 및 buyer 반응을 함께 확인해야 합니다.",
-      "en": "Some signals can change quickly, so validate source articles and buyer reactions before decisions."
+      "kr": "경쟁사들의 최대 80%에 달하는 파격적인 Holiday 할인 및 promotion 공세로 인한 바이어사의 margin 압박 및 추가 가격 인하 요구 리스크 존재",
+      "en": "Risk of buyer-side margin pressure and requests for additional price cuts due to aggressive holiday discount offensives of up to 80% by competitors."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "오늘자 Buyer News와 competitor source 중 영업 제안으로 연결 가능한 1~2개 signal을 팀별로 선정합니다.",
-        "en": "Select 1-2 actionable buyer/competitor signals for each sales team."
+        "kr": "주요 바이어별 연말 Holiday promotion 진행 상황 및 재고 소진율 모니터링 강화",
+        "en": "Intensify monitoring of year-end holiday promotion progress and inventory sell-through rates for key buyers."
       },
       {
         "owner": "Team 8",
-        "kr": "가격, product, promotion 관점에서 buyer별 차별화 제안 가능성을 검토합니다.",
-        "en": "Review differentiated proposals by buyer across pricing, product and promotion."
+        "kr": "경쟁사(Nordstrom, Urban Outfitters 등)의 할인율 및 마케팅 전략 분석을 통한 자사 대응안 수립",
+        "en": "Formulate internal response plans by analyzing discount rates and marketing strategies of competitors (Nordstrom, Urban Outfitters, etc.)."
       },
       {
         "owner": "Team 8",
-        "kr": "중요 signal은 다음 개발 및 costing 논의에 반영할 수 있도록 source와 함께 공유합니다.",
-        "en": "Share important signals with sources for upcoming development and costing discussions."
+        "kr": "오더 납기 일정 점검 및 배송 네트워크 효율화 요구에 맞춘 물류 대응 철저",
+        "en": "Conduct thorough logistics checks aligned with order delivery schedules and demands for delivery network efficiency."
       }
     ]
   }
