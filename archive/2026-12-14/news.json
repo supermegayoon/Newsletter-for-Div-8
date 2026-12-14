@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "asOf": "2026-12-13T23:00:35.811Z",
+  "generatedDateKST": "2026-12-14",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 0,
+    "within7d": 1,
+    "total": 4,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Logistics & Delivery",
+      "category_en": "Delivery Network",
+      "date": "2026.12.07",
+      "title_kr": "Macy's, 재설계된 delivery network를 통해 fuel cost 절감 효과 거둬",
+      "title_en": "Macy’s Redesigned Delivery Network Is Blunting Fuel Costs",
+      "body_kr": "Macy's가 최근 재편한 delivery network 덕분에 치솟는 fuel cost 압박을 성공적으로 방어하고 있습니다. 효율적인 inventory 배치와 물류 최적화는 향후 margin 개선에 긍정적인 신호로 작용합니다.",
+      "body_en": "Macy's redesigned delivery network is successfully mitigating fuel cost pressures. This logistics optimization supports stronger retail margin performance ahead.",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOHp6NzAyUjZsYTBGQ3pxeXVHckp0LW5nVjAzc2lUT3VKcUVPWFBDa0M4NTlfQ1ZveUhvMVJFS29JWHNtZXNGQjUzeFIzMllrTmp0UjE3bGt6alF0QjB3S3JWRHUwQ2gyWm5UZ0ZkN0tPQ3k0U245c0JsUjhGbzVnZ204V3pDNDZmNEd3WkNfSXdBSHg3aS0zN2FIQXdTa21oU29CbGdXenI0UQ?oc=5",
+      "ageHours": 151.08
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Financial Performance",
+      "category_en": "Sales Growth",
+      "date": "2026.12.06",
+      "title_kr": "Kohl's, Black Friday 직전 quarterly sales growth 반등 성공",
+      "title_en": "Kohl's Returns to Quarterly Sales Growth Before Black Friday",
+      "body_kr": "Kohl's returned to quarterly sales growth just ahead of Black Friday following strategic merchandising cleanups. This momentum signals healthier inventory sell-through for vendor partners.",
+      "source": "Wisevoter",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0dGMWgtNjBRU0c1YzdObXlNN0ljRVhSeGFwVjJfTmRVMTdEaWdkM0tHNE1XTnlrb044eUlITTNXYU1WZlBHSUkxNC1yVUpjS2FzOHZlZS1KZGJBc09IRGJwMUVRZ1dwWldkaEl2STBiOGtiVC1pZHNvZ2E4djNTbmgtY2d5SGJx?oc=5",
+      "ageHours": 180.64
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Retail Strategy",
+      "category_en": "Merchandising",
+      "date": "2026.12.06",
+      "title_kr": "Kohl's, 지난 4년간의 부진 딛고 store inventory 및 merchandise 정비 가속화",
+      "title_en": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
+      "body_kr": "Kohl's is actively clearing store clutter and streamlining merchandise assortments after years of messy operations. This simplification is helping rebuild customer traffic and conversion rates.",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckl0cnBZZ1RYbHdYY2VNMTRGdlpEeVVpTER1Y1JnQThHeXMzOVU4THVNcGlEWVZKRVRHajc1UGZSN2tHT3VDNVdkMHV6VS1yNTlzQ01NQkt3NTZxcGJQbHZDNHR1b2xOVE1scU85b2lLYjY1M2duR1hJamh0amZVWndyekNLZzVyanJUT00zT0o?oc=5",
+      "ageHours": 180.99
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Store Expansion",
+      "category_en": "Retail Expansion",
+      "date": "2026.12.01",
+      "title_kr": "A&F, 업계 트렌드 역행하며 올해 50개 new store 오픈 추진",
+      "title_en": "Iconic mall retailer in business 100-plus years bucks trend with 50 new stores",
+      "body_kr": "Bucking industry contraction trends, Abercrombie & Fitch is pushing ahead with 50 new store openings this year. Strong brand momentum and solid demand across key categories continue to fuel expansion.",
+      "source": "TheStreet",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSmFFdFdnY0w0ZHBGamVQVXI0a0xIOG5tU3BVblViUGlUQkdTVEhKUEFyd2dFRVg4bm1ORXNCWE9oVnlnMEpsWnhwMVdDUEFCa2NGUEl4VnU5czNsOS1VVmp3Wl9KakdvUW5sX1JTdF80N2JvMS1DSnQ0X0l3QVpmSXN6OFc0NjBPNmNRWlFXdjk0UTc4S2k3UWhRNW9SMEVzQ3Y2VW81WlV2RkpJb1FxQ1h6UWFYTFZURjlRMDFpRQ?oc=5",
+      "ageHours": 300.96
+    }
+  ]
+}
