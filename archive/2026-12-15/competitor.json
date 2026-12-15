@@ -1,0 +1,487 @@
+{
+  "ok": true,
+  "generatedDateKST": "2026-12-15",
+  "asOf": "2026-12-14T23:00:56.200Z",
+  "schedule": "Mon-Fri 08:00 KST",
+  "windowDays": 7,
+  "analysisMode": "GEMINI",
+  "buyers": [
+    {
+      "buyer": "Kohl's",
+      "competitionLevel": "LOW",
+      "keyTakeaway": {
+        "kr": "콜스(Kohl's)에 대한 직접적이고 유의미한 경쟁사 동향 뉴스가 부족하여 모니터링 수준을 낮게 유지합니다.",
+        "en": "There is a lack of direct and meaningful competitor activity news for Kohl's, keeping the monitoring level low."
+      },
+      "competitors": [
+        {
+          "name": "Target",
+          "signal": "CHANNEL",
+          "move": {
+            "kr": "타겟은 Shopify 플랫폼 내에서 프린트온수요(Print-on-Demand) 및 리테일 어필리에이트 프로그램 가이드 뉴스를 노출했습니다.",
+            "en": "Target exposed print-on-demand and retail affiliate program guide news within the Shopify platform."
+          },
+          "whyItMatters": {
+            "kr": "직접적인 콜스 실적에 미치는 영향은 낮으나 이커머스 채널 전략의 변화를 시사합니다.",
+            "en": "The direct impact on Kohl's performance is low, but it suggests changes in e-commerce channel strategies."
+          },
+          "action": {
+            "kr": "디지털 제휴 및 파트너십 채널 다각화 방안을 점검해야 합니다.",
+            "en": "We must review ways to diversify digital affiliate and partnership channels."
+          },
+          "sources": [
+            {
+              "source": "Shopify",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.10",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qQzFGc0g0b1JGeXRBcDdEUnZLZnFwQkhiNU5MeUswNV9YQl83dm1jNTh1VWN1RjN1MDdVNU40dlB3S3Z5a04zUlFYUHYwTmc1MzlfU08zUDhWRlV5WHoySFlrejdmeGs?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "A&F / Hollister",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "어반 아웃피터스와 프리피플 등 주요 경쟁사들이 연말 홀리데이 시즌을 겨냥한 프로모션과 에코·비건 의류 마케팅을 강화하고 있습니다.",
+        "en": "Key competitors like Urban Outfitters and Free People are stepping up holiday season promotions and eco-friendly/vegan apparel marketing."
+      },
+      "competitors": [
+        {
+          "name": "Urban Outfitters",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "어반 아웃피터스는 12월 주말 세일 및 패션 기프트 프로모션을 대거 전개했습니다.",
+            "en": "Urban Outfitters rolled out extensive December weekend sales and fashion gift promotions."
+          },
+          "whyItMatters": {
+            "kr": "연말 쇼핑 성수기 트래픽을 선점하기 위한 공격적인 가격/프로모션 경쟁 심화를 보여줍니다.",
+            "en": "It shows intensifying price and promotion competition to capture peak holiday shopping traffic."
+          },
+          "action": {
+            "kr": "홀리데이 시즌 타겟 프로모션 할인율과 쿠폰 전략을 재점검해야 합니다.",
+            "en": "We need to re-examine holiday season target promotion discount rates and coupon strategies."
+          },
+          "sources": [
+            {
+              "source": "USA Today",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.11",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTOV9ZNDlneFI4ekpCMHBCRFdwUUxDLVhZd01zNUcyZ1lDc1Etdnhtd2NJZmYzWnZYVmJDWTBraEVTNE9sVnNIN0FINDZ2Zmx4NHJUcm1kWU9NWm8?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Free People",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "프리피플은 PETA 등을 통해 에코 친환경 및 비건 의류 브랜드로서의 포지셔닝을 강화했습니다.",
+            "en": "Free People strengthened its positioning as an eco-friendly and vegan apparel brand through PETA and other channels."
+          },
+          "whyItMatters": {
+            "kr": "MZ 세대 중심의 가치 소비 트렌드에 부합하여 브랜드 로열티를 높이고 있습니다.",
+            "en": "It enhances brand loyalty by aligning with value-consumption trends centered on Gen Z."
+          },
+          "action": {
+            "kr": "친환경 소재 및 지속 가능성 관련 상품 소싱 및 마케팅 메시지를 보완해야 합니다.",
+            "en": "We must supplement eco-friendly materials and sustainability-related product sourcing and marketing messages."
+          },
+          "sources": [
+            {
+              "source": "People for the Ethical Treatment of Animals (PETA)",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.11",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTG1VYk9YRXR1OVA1cDlNOTFsRnlkM3NrVHVpS2JRdld1b0k2YUVBS1RwYzNqX1dkSEVCT19FUFRUcEo5X3Q3Smg3dXdNOVhWT3Nqb3JxUjlQdWZ1ZHl1QUdWOWJjUi04MGlYU0N3TnJpRml1SlIyUkNQc3liZDhzQW03ckJWdzc2dHFxY3JrNExMd3ZZa1FqLUNFQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Anthropologie",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "앤트로폴리지는 웨딩 및 홀리데이 드레스 등 특별한 드레스 컬렉션과 주말 프로모션을 선보였습니다.",
+            "en": "Anthropologie showcased special dress collections such as wedding and holiday dresses alongside weekend promotions."
+          },
+          "whyItMatters": {
+            "kr": "연말 파티 및 드레스업 수요를 직접 타겟팅하여 객단가 상승을 유도하고 있습니다.",
+            "en": "It directly targets year-end party and dress-up demand to drive higher average order values."
+          },
+          "action": {
+            "kr": "연말 드레스 및 파티룩 카테고리의 상품 구성과 시각적 머천다이징을 강화해야 합니다.",
+            "en": "We should strengthen the product assortment and visual merchandising of year-end dresses and party looks."
+          },
+          "sources": [
+            {
+              "source": "Refinery29",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.11",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85OURreHlQM1czeTZkcE90WXZsQjZUUG1qNmpfZ05MZXVpX1FTT21ZT1FMLUJ5MUt5c1hUc0JzVGliVjlZcUVMamI3ekYzZC1JWHFxWjNqNVFVUTZrQTZ6WU1IemRQc1gwVWlLX0VHUVlyLW8?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Macy's",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "메이시스는 노드스트롬 및 주요 유통 경쟁사들과 함께 윈터 세일 및 파격적인 할인 쿠폰 프로모션을 진행하고 있습니다.",
+        "en": "Macy's, along with Nordstrom and key retail competitors, is running winter sales and aggressive discount coupon promotions."
+      },
+      "competitors": [
+        {
+          "name": "Nordstrom",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "노드스트롬은 디자이너 패션 및 홀리데이 기프트 상품에 대해 최대 80% 할인 쿠폰 프로모션을 전개했습니다.",
+            "en": "Nordstrom rolled out discount coupon promotions of up to 80% off designer fashion and holiday gift items."
+          },
+          "whyItMatters": {
+            "kr": "프리미엄 및 백화점 고객층을 대상으로 대규모 할인을 제공해 시장 점유율을 압박하고 있습니다.",
+            "en": "It applies pressure on market share by offering massive discounts targeting premium and department store customer segments."
+          },
+          "action": {
+            "kr": "고가 브랜드 및 디자이너 라인업의 프로모션 경쟁력과 재고 소진 전략을 검토해야 합니다.",
+            "en": "We must review the promotion competitiveness and inventory clearance strategies of high-end brands and designer lines."
+          },
+          "sources": [
+            {
+              "source": "Forbes",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.10",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcEJwa3loS0RFb1Uwb1JqQlczZE10MXVHUG9GN19UcHBFNmdmYVoySHhUNFl3Yk1tYkVUa3Q3YU5JV042R1dYNEF0emFKZ29MRG53TnpmRVM1SmdOc28xWmVZcEFJNjhLaHd6SS00cE1udHJTaVBVQWVtZE9DcTR3Q0EwWGxFUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Dillard's",
+          "signal": "STORE",
+          "move": {
+            "kr": "딜러스는 피닉스 쇼핑 가이드 등을 통해 주요 거점 쇼핑몰 내 입지와 쇼핑 명소로서의 노출을 확대했습니다.",
+            "en": "Dillard's expanded its presence and exposure as a shopping destination within key regional malls via shopping guides."
+          },
+          "whyItMatters": {
+            "kr": "오프라인 매장 중심의 집객력을 유지하며 백화점 채널 경쟁에서 우위를 점하려 하고 있습니다.",
+            "en": "It aims to maintain offline store-centric customer attraction and gain an edge in department store channel competition."
+          },
+          "action": {
+            "kr": "오프라인 백화점 매장의 연말 이벤트 및 고객 경험 요소를 점검해야 합니다.",
+            "en": "We need to check year-end events and customer experience elements in offline department store locations."
+          },
+          "sources": [
+            {
+              "source": "phoenixmag.com",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.11",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZG5GZGlXUUNJMHFpWmxKeWdOaWx4U0JOZzRwUUszS3hLT3RfallUU251U2l6djRHWjM0U0syelQzWEdsMzJLUEhKWFZuNTV5SXF4VEppQ0JxdkhsX3ZMQklIb255dFFPaEl6Q2J3eUZuV3BGbDZQcGpDQXphVjlZTUdXQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Ann Taylor",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "앤테일러의 주요 경쟁사인 바나나 리퍼블릭은 AI 기반 쇼핑 도입 성과를 발표하며 리테일 테크 혁신을 가속화하고 있습니다.",
+        "en": "Ann Taylor's main competitor, Banana Republic, is accelerating retail tech innovation by announcing AI-powered shopping adoption results."
+      },
+      "competitors": [
+        {
+          "name": "Banana Republic",
+          "signal": "DIGITAL",
+          "move": {
+            "kr": "모기업 갭(Gap Inc.)을 통해 블랙프라이데이 주말 동안 AI 기반 쇼핑 기능의 채택이 크게 증가했다고 발표했습니다.",
+            "en": "Through parent company Gap Inc., it announced a significant increase in the adoption of AI-powered shopping features over the Black Friday weekend."
+          },
+          "whyItMatters": {
+            "kr": "디지털 고객 경험 혁신을 통해 연말 쇼핑객의 전환율을 높이고 있음을 보여줍니다.",
+            "en": "It shows that they are increasing conversion rates for holiday shoppers through digital customer experience innovation."
+          },
+          "action": {
+            "kr": "자사 쇼핑 플랫폼 내 AI 추천 및 개인화 쇼핑 기능을 점검하고 개선해야 합니다.",
+            "en": "We must review and improve AI recommendation and personalized shopping features within our shopping platform."
+          },
+          "sources": [
+            {
+              "source": "Gap Inc.",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.13",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcmxUeldwcnhseUk1ZkgzTGU0N0F3b1FMdVBYMXhlV0pUMDJPcGN5RVc2eXlBTU50RV9weUtVWV8wU1Q2LTJSY3JQOG9JMGJiaWc5aXoxWGlodFFyNDl1ODRVNzhpdHo2Vk5LcUgydVZUYkVWM2RuQklZaUdDRmVHb0M3djJWWVBFX3NpdmFJc2RKeThQRndaNm9oNTI?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Banana Republic",
+          "signal": "FINANCIAL",
+          "move": {
+            "kr": "애슬레타 브랜드 등 주요 계열사의 신임 대표(CEO) 임용 소식을 발표했습니다.",
+            "en": "It announced the appointment of a new Brand President and CEO for key affiliates like Athleta."
+          },
+          "whyItMatters": {
+            "kr": "경영진 개편을 통한 브랜드 전략 재정비와 시장 공세가 강화될 수 있습니다.",
+            "en": "Brand strategy reorganization and market offensives through executive restructuring may intensify."
+          },
+          "action": {
+            "kr": "경쟁사의 리더십 변화에 따른 마케팅 및 브랜드 포지셔닝 변화를 주시해야 합니다.",
+            "en": "We should monitor marketing and brand positioning changes resulting from competitor leadership shifts."
+          },
+          "sources": [
+            {
+              "source": "Gap Inc.",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.13",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHlDNGJPYmxuTEt6XzBxWVFrNkh3TVVaSEt0OHJLZXZvWlpBOHBXVFVJU2JpYWV2U2M1MW9qVlhjbFREUUJKNEtEWFBYUmo2SmVScFFCVzR0UkJ2djg0VnF3U0hSTDdIM0NvejQ5WlNSNHJKOHB1LXBrV2c1bVpwVnNrTENLUlJadFg0NjZwcVkzTUZxVlRUZ0cyb1g?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "J.Crew",
+          "signal": "STORE",
+          "move": {
+            "kr": "동종 여성 전문 의류 경쟁사인 J.질(J. Jill)의 오프라인 매장 계획 축소 소식과 맞물려 매장 효율성 조정 작업을 벌이고 있습니다.",
+            "en": "It is adjusting store efficiency in line with news of store plan reductions by peer women's specialty apparel competitor J. Jill."
+          },
+          "whyItMatters": {
+            "kr": "전문 여성복 시장에서 오프라인 매장 네트워크의 수익성 확보가 공통의 과제로 대두되었습니다.",
+            "en": "Securing profitability of the offline store network has emerged as a common task in the women's specialty apparel market."
+          },
+          "action": {
+            "kr": "오프라인 매장 생산성을 분석하고 효율성 중심의 운영 전략을 수립해야 합니다.",
+            "en": "We must analyze offline store productivity and establish an efficiency-driven operational strategy."
+          },
+          "sources": [
+            {
+              "source": "Retail Dive",
+              "sourceTier": "INDUSTRY",
+              "date": "2026.12.09",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVmdxZ0ZsTzRHVmIzaVVndTFuTzl3cjNXRGRiRTYzS05zaEYyQmlPWktwdHpEYy1hY3R3ZXNvQ2cyV1lKd21EWjBXRXplZDJwOFZxbG9FOFVYdHBhTU94QjFfYmRPd1MtOWpwSWRHeVByQTgydmd0RTR3WDk4Mk10Rlh6aTl5ODFLdlRKT25UMUVGZ28?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Talbot's",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "탈보트의 핵심 경쟁사인 J.질(J. Jill)이 Q3 실적 발표와 함께 오프라인 매장 전략을 수정하는 등 구조적 변화를 겪고 있습니다.",
+        "en": "Talbot's core competitor, J. Jill, is undergoing structural changes, including updating its offline store strategy alongside its Q3 earnings release."
+      },
+      "competitors": [
+        {
+          "name": "J.Jill",
+          "signal": "STORE",
+          "move": {
+            "kr": "J.질은 향후 오프라인 매장 확장 계획을 축소하고 효율화에 집중하겠다고 발표했습니다.",
+            "en": "J. Jill announced plans to scale back future offline store expansion plans and focus on efficiency."
+          },
+          "whyItMatters": {
+            "kr": "동일 타겟층(시니어 여성복)을 공유하는 경쟁사가 점포망 최적화로 전환함에 따라 채널 전략에 영향이 있습니다.",
+            "en": "As a competitor sharing the same target demographic (senior women's apparel) shifts to store network optimization, channel strategy is impacted."
+          },
+          "action": {
+            "kr": "자사의 오프라인 점포 투자 대비 효율성을 재검토하고 옴니채널 성과를 분석해야 합니다.",
+            "en": "We must re-evaluate our offline store return on investment and analyze omni-channel performance."
+          },
+          "sources": [
+            {
+              "source": "Retail Dive",
+              "sourceTier": "INDUSTRY",
+              "date": "2026.12.09",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVmdxZ0ZsTzRHVmIzaVVndTFuTzl3cjNXRGRiRTYzS05zaEYyQmlPWktwdHpEYy1hY3R3ZXNvQ2cyV1lKd21EWjBXRXplZDJwOFZxbG9FOFVYdHBhTU94QjFfYmRPd1MtOWpwSWRHeVByQTgydmd0RTR3WDk4Mk10Rlh6aTl5ODFLdlRKT25UMUVGZ28?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "J.Jill",
+          "signal": "FINANCIAL",
+          "move": {
+            "kr": "Q3 실적 컨퍼런스콜을 개최하고 장기 투자자를 위한 핵심 실적 지표와 가이던스를 공유했습니다.",
+            "en": "It held its Q3 earnings conference call and shared key performance metrics and guidance for long-term investors."
+          },
+          "whyItMatters": {
+            "kr": "동종 시니어 여성복 시장의 재무 건전성과 수익성 트렌드를 가늠할 수 있는 기준을 제공합니다.",
+            "en": "It provides a benchmark to gauge the financial health and profitability trends in the peer senior women's apparel market."
+          },
+          "action": {
+            "kr": "경쟁사의 Q3 실적 지표를 자사 재무 목표 및 수익성 지표와 비교 분석해야 합니다.",
+            "en": "We should compare and analyze competitor Q3 financial metrics against our financial goals and profitability indicators."
+          },
+          "sources": [
+            {
+              "source": "Nasdaq",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.10",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tbU10X2NCeGZPWGI1NUFsaHRSNi03cV9ULWtsRk92Z1VyTEh2bzhOd2E2eUF3MURabm90TF9jUm5YS1E0VlFiNUZIRklIZXVGU180Q3FXX1JTckZrczNXVjRtOEtyVGlNSS03bnN4SUJHRUEwVE96WnZUbnVaUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Lands' End",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "랜즈엔드는 연말 홀리데이 시즌을 맞아 주요 겨울 상품 할인 프로모션을 대대적으로 전개했습니다.",
+            "en": "Lands' End extensively rolled out major winter apparel discount promotions for the year-end holiday season."
+          },
+          "whyItMatters": {
+            "kr": "클래식 의류 및 겨울 아우터 수요층을 대상으로 한 가격 경쟁이 치열해지고 있습니다.",
+            "en": "Price competition targeting classic apparel and winter outerwear customer segments is intensifying."
+          },
+          "action": {
+            "kr": "겨울 아우터 및 방한 의류 카테고리의 가격 경쟁력과 프로모션 대응안을 마련해야 합니다.",
+            "en": "We must prepare price competitiveness and promotion response plans for winter outerwear and cold-weather clothing categories."
+          },
+          "sources": [
+            {
+              "source": "Good Morning America",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.09",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92QU5wYTVNbjlLRVJaNTFndzFhb0JRSUMydmU3Qk9Jb3dBMzYtSG5TeFBaMnc0QW5rbkxrSFpvQm5YWFFvcFRrZU1zVkxORVBleGxFdURTZ0pfVXY1ejZvQzR2bjd5cWtpSGp6RXhWSGswWTZuWktz0gF8QVVfeXFMT3RjN2k4Xy1QTmNyX3pUamVSeHVKMUE3amFFZllrQTdDRGtSeW1xQ29vWmZQM29QdTBndTQzdk52T0VXYzlGRDhVS0pGbTJfVFVHV1dIdURGazlFcTlzWHFtWTJ2REFkaGdtMS05cXJzZ3BYR2xrTVVBOHNOUg?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "socialPulse": {
+    "ok": true,
+    "generatedDateKST": "2026-12-15",
+    "windowDays": 14,
+    "analysisMode": "GEMINI",
+    "brands": [
+      "Kohl's",
+      "A&F / Hollister",
+      "Macy's",
+      "Ann Taylor",
+      "Talbot's"
+    ],
+    "items": [
+      {
+        "brand": "Kohl's",
+        "platform": "Official",
+        "date": "2026-12-02",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUTh4RG42azFWRG56MEd0dng0Z2REeWlMQUNjdUVhNG5XTFFfMGswVjFDMUxHajNxcjljdE9Ia2JRdk00ZkMyZEtFM1pxd3ljT0ZFYlZMZFdJTGR3WFlsZDY3WG5HeDVZaWpnUVJTWlBXc0Nzc1YtLW1RelVvcGQ1Q0hFb2VzdnJDM0ZJLUtjS2FwWlVHamVGZUdJSks3ejkyeTZfSVdwZkhZQXZaZ0xyZF9QZXF3VFZkVDhrc09NdTdNMHMxRjVxSlp0WWFZY0U?oc=5",
+        "publisher": "Kohl's Corporate",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "콜스(Kohl's), 홀리데이 카운트다운 돌입: 12월 할인, 단독 경품 및 편리한 쇼핑 방식 제공",
+          "en": "The Holiday Countdown Is On at Kohl’s: December Savings, Exclusive Giveaways, and Convenient Ways to Shop - Kohl's Corporate"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "A&F / Hollister",
+        "platform": "News",
+        "date": "2026-12-13",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclA0T1dvdGMzQlRuRWJhSDNLMENMbXJUcS1wU19wNXBObXlKeXVpU3Z5dkEzeUZVekRHaDNxRFZ3WlJZMjEtMVZrdDRwbTF3dG1LRU9EbXlyQkJMQUR6Ym9hS0szWnFJZ1JrNE1GYkd5VEVXNDE4VnVsYWhUX3QwS3MzcE92RUtD?oc=5",
+        "publisher": "Fortune",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "애버크롬비, 17년 전에 폐기했던 브랜드를 다시 부활시키며 소비자들이 최대 550달러를 지불할 수도 있음",
+          "en": "Abercrombie is bringing back a brand it shut down 17 years ago, and shoppers could pay up to $550 - Fortune"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Macy's",
+        "platform": "News",
+        "date": "2026-12-09",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QX2djS1A0RmFRc0luSzRGWThQWFhIWHdycm92N2ItNmlYZ05iVGtRWFNQOXdzWjRxOEdqZTMxeVIySjZGT21jVWRRRk9CR1Q4aHZxUG4zbGFpQ3N0SWoyeUtrdnozeFBfTWZRRy15NjBRa2RkZUE?oc=5",
+        "publisher": "TODAY.com",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "럭셔리 니트 담요, 쌤소나이트 위켄더 등 전문가가 추천하는 메이시스 선물",
+          "en": "Luxe Knit Throws, a Samsonite Weekender and More Expert-Approved Macy’s Gifts - TODAY.com"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Ann Taylor",
+        "platform": "News",
+        "date": "2026-12-14",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLXM2MElCcWZNUkc4WDdyQ3lzWF90Q2pYWWJsb0ZPWXVmTk1vcEFFMXVyNllkRF9IeV9TQ0R3SlJDNEZBdEIyaTItUFZkTXJmNlQtbXN1MUVFLVBPOUk4NXQ5ZXpLTlF2Q0F1dXFWZ25mamJhLWFadzFJSFNkQ1h4azBxaS1qVlBPelo4SGx3cVZGQlhCSERyS0lZV0RzeGJZcEExQ1k1V0XSAa4BQVVfeXFMUHZHX3NLSGRjMlJNY0s2Q2dZcXdPSFdJcTJYU3hsQk95OVBEUi1DaGNHZ2JWMFFKbC1WOWVhVGdJS0xCckthX1ZaNjFxX3ozT05lMzJBMm9NdkFiSXVXZi1BZDVhUXpqeXRGWFlqdE8zZTJieDlJUVVLNTdYUUJEZVk1ZXpYQmo4SVpyZjd5UnU1aHdnRVV2dFBCY0NwYVBlbWVVR2ZvcW00bFlPS2lB?oc=5",
+        "publisher": "WKBN.com",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "재클린 앤 테일러, 펜실베이니아주 샤론",
+          "en": "Jacqueline Ann Taylor, Sharon, PA - WKBN.com"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Talbot's",
+        "platform": "News",
+        "date": "2026-12-04",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sWUJtSDRzR19KNVVabGtCaHBUQjB4eXpCNS1VNUk4bHVfN3pIbENiQXZGckpsdU9tejNtcjNDcTJFT3JHRXprOHFnbWp0eVM4NTFJY2x3aXpPY0gwTE54bHhXLUs?oc=5",
+        "publisher": "People.com",
+        "signal": "STRATEGY",
+        "headline": {
+          "kr": "탈보트, 주말 맞아 최대 76% 할인 행사 진행",
+          "en": "Talbot's Launches Weekend Sale with Up to 76% Off"
+        },
+        "summary": {
+          "kr": "피플 매거진에 따르면 탈보트는 이번 주말 최대 76% 할인하는 대규모 세일을 진행한다.",
+          "en": "According to People.com, Talbot's is hosting a major weekend sale offering up to 76% off."
+        },
+        "whyItMatters": {
+          "kr": "이러한 파격적인 할인 행사는 주말 동안 가격에 민감한 소비자의 유입을 급증시킬 수 있다.",
+          "en": "Such steep discounts can drive a sudden surge of price-sensitive consumer traffic over the weekend."
+        },
+        "action": {
+          "kr": "영업팀은 자사 주말 프로모션의 가격 경쟁력을 점검하고 대응 전략을 수립해야 한다.",
+          "en": "The sales team must review the price competitiveness of our weekend promotions and formulate a counter-strategy."
+        }
+      }
+    ]
+  }
+}
