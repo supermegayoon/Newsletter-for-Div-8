@@ -1,45 +1,57 @@
 {
   "ok": true,
-  "asOf": "2026-12-14T23:30:43.549Z",
-  "generatedDateKST": "2026-12-15",
+  "asOf": "2026-12-15T23:34:05.286Z",
+  "generatedDateKST": "2026-12-16",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "items": [
     {
       "level": "HIGH",
-      "title_kr": "USTR Section 301 제조 과잉설비 관세 제안 발표",
-      "title_en": "USTR Proposes Section 301 Manufacturing Overcapacity Tariffs",
-      "body_kr": "USTR이 주요 경제국들을 대상으로 광범위한 Section 301 과잉설비 관세를 제안함에 따라 향후 대미 의류 및 섬유 소싱 비용 구조에 중대한 변화가 예상됩니다.",
-      "body_en": "The USTR has proposed wide-ranging Section 301 overcapacity tariffs targeting several economies, which could materially alter sourcing costs and supply chain strategies.",
-      "action_kr": "영향권 내 국가(베트남, 인도 등)의 소싱 비중을 재검토하고 잠재적인 관세 인상분을 반영한 코스팅 시나리오를 선제적으로 수립할 것.",
-      "action_en": "Review sourcing allocation in affected countries and prepare preliminary costing scenarios factoring in potential tariff adjustments.",
-      "source": "Legal 500",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb1VMWnhLcUtDbF9HNmFkbUR5YUxJbU5wc2tZRzlKaFNCWEZ0dm0tQkltcU82Vld3Q3NMWnA5NnFxZlhVakVaeUs2VG9EYVkzbHYzN1lod0h6TmpxWDFlMGxyM0ExRks5Ty1WUVhpOEFSdXVkZGFCb0VzUE5MT3h4VmFFSGhhWTlLQnl6ZVR3aGtqcThfZ1pLOGc3VTUxa004RVA4NUhHTmUyWEVuOW9CblJtLXY2Nl9PMHo5czhpeEZEMEREVl94MFA4RVYyQUI0SHg4c0NSdnpHclQzN284Sg?oc=5",
-      "date": "2026.12.01"
-    },
-    {
-      "level": "HIGH",
-      "title_kr": "홀리데이 시즌 소비재 가치 소비 심화 및 프로모션 급증",
-      "title_en": "Retailers Resorting to More Promotions as Consumers Demand Value",
-      "body_kr": "이번 홀리데이 시즌 소비자의 가치 중시 성향이 뚜렷해지며 주요 리테일러들이 대규모 프로모션을 단행하고 있어 벤더 마진 압박이 가중되고 있습니다.",
-      "body_en": "Intense consumer demand for value this holiday season has forced retailers to ramp up promotions, increasing margin pressure across vendor supply chains.",
-      "action_kr": "바이어의 마진 방어 요구에 대응하여 원단 단가 절감 및 생산 효율화 방안을 선제적으로 제안할 것.",
-      "action_en": "Proactively propose fabric cost-reduction and production efficiency options to support buyer margin-defense strategies.",
-      "source": "WWD",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV25CeVRsM3FkNHFpaVAyU1pNdDFxUFJQb0pIc2tsaDFjUEdzMmdiOTVhN2p5cWxvOVNRVWpQaVZYNUdxVWZ0Ri1kM1FVVnpfVS1LSk14QWFqLU5nZzZrd3ZsWTZ3SHNUQk5Ld2tHM3h4a2dVR2w3UlN3bHZrNVgzcmZIbHBBOU5qN0VpVHJQMFJrNUJTd3l2T0RpUTBiLU9xOUJBX21aZ3U2MkEwaWxUYmRDWVVoems?oc=5",
-      "date": "2026.12.14"
+      "title_kr": "USTR의 14개국 대상 Section 301 제조 과잉생산 관세 제안 공표",
+      "title_en": "USTR Proposes Section 301 Overcapacity Tariffs on 14 Economies",
+      "body_kr": "미국무역대표부(USTR)가 제조업 과잉생산 대응을 위해 14개국을 대상으로 15%~40% 수준의 Section 301 추가 관세를 제안했습니다. 최종 조치 전까지 공청회와 공론화 절차가 진행될 예정입니다.",
+      "body_en": "The USTR has proposed Section 301 overcapacity tariffs ranging from 15% to 40% on 14 trading partners, pending public comments and hearings before final action.",
+      "action_kr": "소싱 팀은 대상 국가들의 섬유·의류 수출 타격 가능성을 분석하고, 관세 변동 리스크에 대비해 한국 본사의 벤더 다변화 및 쿼터 대안 전략을 수립하십시오.",
+      "action_en": "Sourcing teams must analyze potential tariff impacts on affected apparel-exporting nations and diversify manufacturing footprints to mitigate costing risks.",
+      "source": "Foley & Lardner LLP",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYVJEZm01ZGdLTTJxbmZPM2ZlYmhvYU5SU0pPR0tYQUxYcGpMdVoxM0pXY09ldlZ0UEdMQkdibEpGMktWZ2RvbUFaeUplRW4tMXFoNUVOYlMwZG1mZy1makQ5d0NJUFBFdGM0QUdBeVd3OTNfVkFTU3N2bW1BWDFlMzVPZnBFc2E5MkY4TGNqcDlMTS1lOHhBek1pZE1tQUZmdDN4R0w0UjR2UU45QmxMTjhmTXpLYk5SaDBVLU96ZGRkcUhmOXRrRVBwZGdqOGcwZEQ0?oc=5",
+      "date": "2026.11.30"
     },
     {
       "level": "MEDIUM",
-      "title_kr": "데님 수요 약세로 아메리칸이글 홀리데이 전망 하향",
+      "title_kr": "아메리칸 이글, 데님 부진으로 홀리데이 전망 악화 및 주가 하락",
       "title_en": "American Eagle's Denim Weakness Clouds Holiday Forecast",
-      "body_kr": "아메리칸이글의 주력 데님 카테고리 실적 부진으로 홀리데이 시즌 전망이 어두워지며 관련 의류 벤더들의 오더 조정 가능성이 제기되었습니다.",
-      "body_en": "Weakness in American Eagle's core denim category has clouded its holiday forecast, signaling potential order adjustments for connected apparel vendors.",
-      "action_kr": "데님 및 우븐 카테고리 오더 추이를 모니터링하고 가벼운 니트 및 애슬레저 등 대체 품목으로 포트폴리오 다변화를 준비할 것.",
-      "action_en": "Monitor denim and woven category order flows while preparing product diversification into alternative categories like knits and athleisure.",
+      "body_kr": "아메리칸 이글이 핵심 카테고리인 데님 부진의 여파로 홀리데이 시즌 가이던스에 타격을 입으며 주가가 10% 급락했습니다. 주요 바이어들의 주력 카테고리 수요 둔화 조짐입니다.",
+      "body_en": "American Eagle's shares slid 10% as weakness in its core denim category clouded its holiday forecast, signaling softer discretionary apparel demand.",
+      "action_kr": "머천다이징 및 영업 팀은 데님 및 주요 캐주얼 품목의 재고 위험을 점검하고, 바이어의 발주 조정 가능성에 대비해 유연한 생산 캐파를 확보하십시오.",
+      "action_en": "Merchandising and sales teams should audit denim and casualwear inventory exposure, preparing for potential order adjustments by key retail buyers.",
       "source": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSllTVmRqRzJMS21NNFljVWpDU3Fia0VQT1ZzRFp4VE1CbE1kQmF5V0dhMmF3UTZVaXlrUV8ycHF4NnlJaXo4aWdDd09zbFVKTEpLTXZmT0Znc0I2WXdpcEpfR0JUdS0tcVdtdFFMYzg4NmVZSFYza3lKZTVWV254blNKb1dYZmtNUHUwY21sUmh6bEFqbHE2cHpPYjlIdS1hSmxKd09zU3hFV1ZzMGt0SHFqUnk0MDlFdEt0VnVyYkdET3RsRDJ4dmlPdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSllTVmRqRzJMS21NNFljVWpDU3Fia0VQT1ZzRFp4VE1CbE1kQmF5V0dhMmF3UTZVaXlrUV8ycHF4TnlJaXo4aWdDd09zbFVKTEpLTXZmT0Znc0I2WXdpcEpfR0JUdS0tcVdtdFFMYzg4TmVZSFYza3lKZTVWV254blNKb1dYZmtNUHUwY21sUmh6bEFqbHE2cHpPYjlIdS1hSmxKd09zU3hFV1ZzMGt0SHFqUnk0MDlFdEt0VnVyYkdET3RsRDJ4dmlPdw?oc=5",
       "date": "2026.12.02"
+    },
+    {
+      "level": "MEDIUM",
+      "title_kr": "콜스(Kohl's), 3분기 실적 반등 성공하며 턴어라운드 가속",
+      "title_en": "Kohl’s Turns a Corner in Q3, Signaling Retail Resilience",
+      "body_kr": "콜스가 3분기 실적 개선을 이뤄내며 리테일 역풍 속에서도 턴어라운드의 발판을 마련했습니다. 백화점 채널 내 가성비와 효율적 바잉 전략이 성장을 견인했습니다.",
+      "body_en": "Kohl's reported a positive Q3 financial turn, demonstrating resilient performance in department store apparel and private label segments.",
+      "action_kr": "영업 팀은 콜스의 PB 및 실적 개선 카테고리를 중심으로 내년 봄/여름 시즌 추가 오더 확대를 위한 제안 영업을 강화하십시오.",
+      "action_en": "Sales teams should target Kohl's recovering private label and department store categories to pitch expanded spring/summer order programs.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQTlESnFSUkppOW9YQTNjT2FLdXZleHJwSGR2V3ZDQUZINnEwRUdvRlVSMGFtWlV0VTNZclZseko0bWF6NUs5SW9kMndOM18zb3BqYUl6WThIdndkUmF4LTA4Q2o0d1ZHSHUzbjFBcjh4NVRvUm1CLUgxLXVNQ2ttSw?oc=5",
+      "date": "2026.11.24"
+    },
+    {
+      "level": "MEDIUM",
+      "title_kr": "아베크롬비앤피치(A&F), 리테일 역풍 속 지속 성장세 입증",
+      "title_en": "Abercrombie & Fitch Defies Retail Headwinds with Strong Momentum",
+      "body_kr": "아베크롬비앤피치가 브랜드 리포지셔닝과 트렌디한 어패럴 라인업으로 지속적인 리테일 역풍을 이겨내며 견고한 실적 모멘텀을 유지하고 있습니다.",
+      "body_en": "Abercrombie & Fitch continues to defy broader retail headwinds through strong brand positioning and high-demand lifestyle apparel assortments.",
+      "action_kr": "소싱 및 디자인 벤더는 A&F의 트렌드 주도형 캐주얼 라인에 맞춘 신속한 샘플링과 원단 소싱 대응 체계를 유지하십시오.",
+      "action_en": "Vendor sourcing and design teams must maintain agile sampling and fabric procurement loops tailored to A&F's fast-moving lifestyle lines.",
+      "source": "TradingView",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ2lkaU8ydVVtQUxqYTVjOXlvODNSYU9JNnY5NGtTYWUtZ2FRTks4YkdDbDZvU204M0xhbFB2Z3J3TFk2d21talNiTWZpV240M05OVXRRNlMyaDFTSVdZbkp3eEZVYVNuMmtZei1nb1hhMGtxNTBzazZINW5vYlZvNDZ0WG5XMDE3U2xxYldnLVJyaTZ5QXJsbDdDZnBEN2pFSk1fMV8wQzd3S2RXdXFTWHdjT1RMOWlzLThDc3lIVk9McUJWakFmdzdR?oc=5",
+      "date": "2026.11.25"
     }
   ]
 }
