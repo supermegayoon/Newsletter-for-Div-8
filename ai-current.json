@@ -1,76 +1,81 @@
 {
   "ok": true,
-  "asOf": "2026-12-15T23:00:46.176Z",
-  "generatedDateKST": "2026-12-16",
+  "asOf": "2026-12-16T23:00:48.212Z",
+  "generatedDateKST": "2026-12-17",
   "schedule": "Mon-Fri 08:00 KST",
-  "refreshStatus": "VERIFIED",
+  "refreshStatus": "RULE_FALLBACK",
   "stale": false,
-  "provider": "Google Gemini",
-  "model": "gemini-3.5-flash-lite",
+  "provider": "Rule Fallback",
+  "model": null,
   "usesCompetitorIntelligence": true,
-  "competitorDateKST": "2026-12-16",
+  "competitorDateKST": "2026-12-17",
+  "fallbackReason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "insight": {
     "headline": {
-      "kr": "아베크롬비 프리미엄 라인 부활 및 주요 유통사 Holiday 마감 전략 강화",
-      "en": "Abercrombie Revives Premium Line as Major Retailers Ramp Up Holiday Closing Strategies"
+      "kr": "Kohl's, 수년간의 혼란 끝에 매장 운영 및 merchandise 재정비 돌입",
+      "en": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter"
     },
     "summary": {
-      "kr": "아베크롬비가 17년 만에 'Ruehl' online 고가 라인을 부활시키며 프리미엄 sourcing 확대를 시사했고, 콜스와 메이시스는 연말 Holiday 시즌 traffic 확보 및 매장 네트워크 효율화에 집중하고 있습니다.",
-      "en": "Abercrombie's revival of its high-end 'Ruehl' line points to premium sourcing shifts, while Kohl's and Macy's focus on final holiday traffic and logistics efficiencies."
+      "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
+      "en": "Today's brief combines buyer news and competitor intelligence across Kohl's, A&F/Hollister and Macy's. Team 8 should prioritize actionable signals in product, pricing, promotion and sourcing."
     },
     "tags": [
-      "#HolidayRush",
-      "#PremiumSourcing",
-      "#RetailLogistics",
-      "#CompetitorWatch"
+      "#BuyerNews",
+      "#Competitor",
+      "#Team8",
+      "#DailyBrief"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "연장 영업 및 promotion을 통해 Holiday 마지막 쇼핑 수요를 적극 공략 중이며, 타겟(Target) 등의 경쟁 구도를 고려한 매장별 sell-through 모니터링이 필수적입니다.",
-        "en": "Ramping up final holiday shopping traffic through extended hours and promotions; closely monitor store-level sell-through against competitors like Target."
+        "kr": "Target, Target, Target 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Target, Target, Target. Review the implications by buyer using the cited sources."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "단종되었던 'Ruehl' 브랜드를 최대 $550 가격대로 online 부활시키며 프리미엄 category 확장을 추진하므로 고단가 소재 대응력이 요구됩니다.",
-        "en": "Reviving the defunct 'Ruehl' brand online with pricing up to $550, signaling a push into higher-tier merchandise requiring premium material sourcing."
+        "kr": "Aritzia, Free People, Urban Outfitters 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Aritzia, Free People, Urban Outfitters. Review the implications by buyer using the cited sources."
       },
       {
         "buyer": "Macy's",
-        "kr": "효율적인 풀필먼트 및 배송 네트워크 재설계로 물류 비용을 방어하고 있으며, 매장 공간 최적화 등 연말 유통 환경 변화에 발맞춘 대응이 필요합니다.",
-        "en": "Successfully mitigating fuel and logistics costs via streamlined fulfillment networks, while adjusting physical footprint and space integration."
+        "kr": "Nordstrom, Nordstrom, Nordstrom 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Nordstrom, Nordstrom, Nordstrom. Review the implications by buyer using the cited sources."
       }
     ],
     "opportunities": [
       {
-        "kr": "아베크롬비의 프리미엄 라인 재출시에 맞춘 고부가가치 원단 및 고급 봉제 사양 제안 기회 발굴",
-        "en": "Identify opportunities to pitch high-value fabrics and premium construction details aligned with Abercrombie's upscale line relaunch."
+        "kr": "Target의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+        "en": "Use this Target signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
       },
       {
-        "kr": "콜스의 Holiday 연장 영업 및 최종 promotion 확대를 지원하기 위한 빠른 reorder 및 단기 납기 대응",
-        "en": "Support Kohl's final holiday promotions and extended store hours with agile reorders and fast-turn delivery capabilities."
+        "kr": "Aritzia의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+        "en": "Use this Aritzia signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+      },
+      {
+        "kr": "Nordstrom의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+        "en": "Use this Nordstrom signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "환율 상승(USD/KRW 1,340원 대) 및 유가·면화 가격 변동성에 따른 원가 압박 심화",
-      "en": "Escalating cost pressures driven by higher USD/KRW exchange rates and volatility in oil and cotton prices."
+      "kr": "일부 signal은 빠르게 변할 수 있으므로 source 원문 및 buyer 반응을 함께 확인해야 합니다.",
+      "en": "Some signals can change quickly, so validate source articles and buyer reactions before decisions."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "아베크롬비의 프리미엄 브랜드 'Ruehl' 론칭에 발맞춘 고단가 상품 sourcing 방안 및 샘플 제안 준비",
-        "en": "Prepare high-priced merchandise sourcing strategies and sample proposals responding to Abercrombie's 'Ruehl' launch."
+        "kr": "오늘자 Buyer News와 competitor source 중 영업 제안으로 연결 가능한 1~2개 signal을 팀별로 선정합니다.",
+        "en": "Select 1-2 actionable buyer/competitor signals for each sales team."
       },
       {
         "owner": "Team 8",
-        "kr": "콜스 및 메이시스의 Holiday 시즌 말 실적 대응을 위한 재고 현황 및 긴급 선적 스케줄 점검",
-        "en": "Review current inventory levels and urgent shipping schedules to support Kohl's and Macy's late-holiday execution."
+        "kr": "가격, product, promotion 관점에서 buyer별 차별화 제안 가능성을 검토합니다.",
+        "en": "Review differentiated proposals by buyer across pricing, product and promotion."
       },
       {
         "owner": "Team 8",
-        "kr": "원/달러 환율 상승세 지속에 따른 환율 변동 리스크 관리 및 벤더 margin 방어 대책 수립",
-        "en": "Monitor persistent USD/KRW currency appreciation and formulate risk mitigation plans to protect vendor margins."
+        "kr": "중요 signal은 다음 개발 및 costing 논의에 반영할 수 있도록 source와 함께 공유합니다.",
+        "en": "Share important signals with sources for upcoming development and costing discussions."
       }
     ]
   }
