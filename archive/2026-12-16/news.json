@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "asOf": "2026-12-15T23:00:30.625Z",
+  "generatedDateKST": "2026-12-16",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 1,
+    "within7d": 2,
+    "total": 3,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Abercrombie & Fitch",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Brand Revitalization",
+      "category_en": "Brand Revitalization",
+      "date": "2026.12.13",
+      "title_kr": "Abercrombie & Fitch, 17년 만에 'Ruehl' online 부활... 고가 라인업 전개",
+      "title_en": "Abercrombie is bringing back a brand it shut down 17 years ago, and shoppers could pay up to $550",
+      "body_kr": "Abercrombie & Fitch가 17년 전에 단종되었던 프리미엄 브랜드 'Ruehl'을 online으로 부활시키며 최고 $550에 달하는 고가 merchandise를 선보입니다. 프리미엄 category 확장 전략에 따른 벤더사들의 고단가 sourcing 및 고급 소재 대응 모니터링이 필요합니다.",
+      "body_en": "Abercrombie & Fitch is reviving its defunct brand 'Ruehl' online with premium pricing up to $550. Vendors should monitor shifts toward higher-priced merchandise and premium sourcing strategies.",
+      "source": "Fortune",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV1FIcENlNjVTYUFEQVN5Y1lBQTVlXzZMeURhOEFxT0JRdTFMR2dWYmJUZ2IyWjVFVC1EQko3WVV4S1doZWhzdjBDV1IzU216R21sX3FJRzVGT0NWeDJGOE04Q1BzSnRVeFFNdUlrUUlnR1FYU25ON2ZrbUd5RUNDdEI3Y0dzSllfaHc?oc=5",
+      "ageHours": 56.7072275
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Retail Logistics",
+      "category_en": "Retail Logistics",
+      "date": "2026.12.07",
+      "title_kr": "Macy's, 배송 네트워크 재설계로 fuel cost 절감 효과 달성",
+      "title_en": "Macy’s Redesigned Delivery Network Is Blunting Fuel Costs",
+      "body_kr": "Macy's가 E-commerce fulfillment 중심의 배송 네트워크를 개편하여 물류 비용 압박을 성공적으로 방어하고 있습니다. 효율적인 공급망 관리가 margin 개선으로 이어지는 retail 트렌드로 벤더사의 물류 연동성 점검이 요구됩니다.",
+      "body_en": "Macy's redesigned delivery network is successfully mitigating fuel and logistics costs. Efficient supply chain integration remains critical for retail margin stability.",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOHp6NzAyUjZsYTBGQ3pxeXVHckp0LW5nVjAzc2lUT3VKcUVPWFBDa0M4NTlfQ1ZveUhvMVJFS29JWHNtZXNGQjUzeFIzMllrTmp0UjE3bGt6alF0QjB3S3JWRHUwQ2gyWm5UZ0ZkN0tPQ3k0U245c0JsUjhGbzVnZ204V3pDNDZmNEd3WkNfSXdBSHg3aS0zN2FIQXdTa21oU29CbGdXenI0UQ?oc=5",
+      "ageHours": 199.08142583333333
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Customer Experience",
+      "category_en": "Customer Experience",
+      "date": "2026.12.10",
+      "title_kr": "Kohl's, 주요 customer pain point 해결하며 쇼핑 편의성 개선",
+      "title_en": "Kohl's solves a major customer pain point",
+      "body_kr": "Kohl's가 매장 내 고객 불편 사항을 적극적으로 해소하며 Holiday season offline store traffic 개선에 집중하고 있습니다. 유통가의 고객 경험 혁신이 sell-through와 직결되는 만큼 파트너사의 현장 merchandise 반응 모니터링이 중요합니다.",
+      "body_en": "Kohl's is addressing key customer pain points to drive offline store traffic during the Holiday season. Vendors should closely monitor store-level sell-through performance.",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxObldpRGNlbnJnTGtqX0J6Nldpb1kwNU9ua1ZsbjhGVVg2OHVaVGdVaXNnM0otVy1EWWp3ZDM3WFRtREt4ZEFsZ2NXSm52aDZZWUJ5amhITFdpWWNIRzhOWHVxWnZyczZGVmJ3d0VMdmY2NWs1cVNqZnlqN05kc0tpSVp3M09seWlZanlpNXU3Y0pha2dRc1k5NHF3djh3UQ?oc=5",
+      "ageHours": 141.39059555555556
+    }
+  ]
+}
