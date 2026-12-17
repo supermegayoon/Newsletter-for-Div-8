@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "asOf": "2026-12-16T23:00:34.949Z",
+  "generatedDateKST": "2026-12-17",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 1,
+    "within7d": 1,
+    "total": 2,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Brand Expansion",
+      "category_en": "Brand Expansion",
+      "date": "2026.12.16",
+      "title_kr": "Abercrombie & Fitch, 과거 인기 브랜드 Ruehl online 부활 발표",
+      "title_en": "Abercrombie & Fitch brings back Ruehl",
+      "body_kr": "Abercrombie & Fitch가 과거 헤리티지 브랜드였던 Ruehl을 online을 통해 재출시하며 포트폴리오 다각화에 나섰습니다. 신규 online merchandise 런칭을 통한 타겟 고객층 확장이 기대됩니다.",
+      "body_en": "Abercrombie & Fitch is bringing back its legacy brand Ruehl online, signaling potential portfolio diversification. This digital rollout aims to capture targeted consumer demand through nostalgic merchandise.",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnBIMENPMWVFdGp6RDRManZGdTRUTFFlSVU5V1lsSGZwaXJXQ3k4eXlXMWdsU2haS1ctZjUxcGdHTUFubmM3NzYtOHBxQ1lVVVZwc0tua1lTQktCWHNzVGNDNXpuR052bG9lNUduYjV4ZWVUT0xJbkhRY1RmSW96cUZJYm4zVkJiZWpiR2lLRVdGZFZUdzlkNUlUd2hzRUpQLUE?oc=5",
+      "ageHours": 6.8240725
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Retail Strategy",
+      "category_en": "Retail Strategy",
+      "date": "2026.12.06",
+      "title_kr": "Kohl's, 수년간의 혼란 끝에 매장 운영 및 merchandise 재정비 돌입",
+      "title_en": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
+      "body_kr": "Kohl's가 복잡했던 운영 구조를 단순화하고 merchandise 구성을 최적화하는 매장 효율화 작업을 본격화했습니다. 향후 Partnership 및 wholesale 채널 전반의 재고 및 margin 개선 효과가 주목됩니다.",
+      "body_en": "Kohl's is streamlining its operations and cleaning up its merchandise assortment after a challenging four-year period. This strategic cleanup is expected to positively impact inventory management and retail margins.",
+      "source": "The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckl0cnBZZ1RYbHdYY2VNMTRGdlpEeVVpTER1Y1JnQThHeXMzOVU4THVNcGlEWVZKRVRHajc1UGZSN2tHT3VDNVdkMHV6VS1yNTlzQ01NQkt3NTZxcGJQbHZDNHR1b2xOVE1scU85b2lLYjY1M2duR1hJamh0amZVWndyekNLZzVyanJUT00zT0o?oc=5",
+      "ageHours": 255.00741833333333
+    }
+  ]
+}
