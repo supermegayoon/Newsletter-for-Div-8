@@ -1,81 +1,80 @@
 {
   "ok": true,
-  "asOf": "2026-12-16T23:00:48.212Z",
-  "generatedDateKST": "2026-12-17",
+  "asOf": "2026-12-17T23:00:59.357Z",
+  "generatedDateKST": "2026-12-18",
   "schedule": "Mon-Fri 08:00 KST",
-  "refreshStatus": "RULE_FALLBACK",
+  "refreshStatus": "VERIFIED",
   "stale": false,
-  "provider": "Rule Fallback",
-  "model": null,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
   "usesCompetitorIntelligence": true,
-  "competitorDateKST": "2026-12-17",
-  "fallbackReason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "competitorDateKST": "2026-12-18",
   "insight": {
     "headline": {
-      "kr": "Kohl's, 수년간의 혼란 끝에 매장 운영 및 merchandise 재정비 돌입",
-      "en": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter"
+      "kr": "2026년 12월 18일 8담당 데일리 마켓 브리프: Holiday 시즌 막바지 대응 및 브랜드 포트폴리오 다변화 전략",
+      "en": "December 18, 2026 Team 8 Daily Market Brief: Late Holiday Season Strategy & Brand Portfolio Diversification"
     },
     "summary": {
-      "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
-      "en": "Today's brief combines buyer news and competitor intelligence across Kohl's, A&F/Hollister and Macy's. Team 8 should prioritize actionable signals in product, pricing, promotion and sourcing."
+      "kr": "콜스와 메이시스가 Holiday 시즌 막바지 promotion과 매장 리뉴얼에 집중하는 가운데, 어베크롬비의 루엘(Ruehl) 부활 및 백화점 내 F&B 입점 등 브랜드 확장 움직임이 활발합니다. 벤더 영업 팀은 주요 바이어의 재고 소진 및 신규 category 기회를 모니터링해야 합니다.",
+      "en": "As Kohl's and Macy's focus on last-minute holiday promotions and store makeovers, brand expansion moves such as A&F's revival of Ruehl and department store F&B integration are active. Vendor sales teams should monitor key buyers' inventory clearance and new category opportunities."
     },
     "tags": [
-      "#BuyerNews",
-      "#Competitor",
-      "#Team8",
-      "#DailyBrief"
+      "#HolidaySeason",
+      "#KohlsStoreMakeover",
+      "#AFRuehl",
+      "#RetailStrategy"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "Target, Target, Target 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
-        "en": "Recent signals were found for Target, Target, Target. Review the implications by buyer using the cited sources."
+        "kr": "콜스는 연말 막바지 쇼핑객을 유치하기 위해 영업시간 연장 및 promotion을 강화하고 있으며, CEO는 4년간의 매출 감소를 극복하기 위해 매장 리뉴얼(Store Makeover)에 주력하고 있습니다.",
+        "en": "Kohl's is extending operating hours and stepping up promotions to capture last-minute shoppers, with its CEO focusing on store makeovers to overcome four years of sales declines."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "Aritzia, Free People, Urban Outfitters 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
-        "en": "Recent signals were found for Aritzia, Free People, Urban Outfitters. Review the implications by buyer using the cited sources."
+        "kr": "아베크롬비 앤 피치는 과거 헤리티지 브랜드였던 'Ruehl'의 공식 재출시를 발표하며 프리미엄 category 및 브랜드 포트폴리오 확장에 본격적으로 나섰습니다.",
+        "en": "Abercrombie & Fitch officially announced the revival of its heritage brand 'Ruehl', initiating an active expansion of its premium category and brand portfolio."
       },
       {
         "buyer": "Macy's",
-        "kr": "Nordstrom, Nordstrom, Nordstrom 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
-        "en": "Recent signals were found for Nordstrom, Nordstrom, Nordstrom. Review the implications by buyer using the cited sources."
+        "kr": "메이시스는 12월 Holiday 시즌 할인 행사를 전개하는 동시에, 공차(Gong cha) 등의 미국 백화점 최초 입점을 성사시키며 offline 매장 고객 유입 다변화를 꾀하고 있습니다.",
+        "en": "Macy's is running December holiday discount events while driving offline traffic diversification by debuting brands like Gong cha in US department stores."
       }
     ],
     "opportunities": [
       {
-        "kr": "Target의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
-        "en": "Use this Target signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+        "kr": "콜스의 Holiday 막바지 promotion 및 매장 리뉴얼에 발맞춘 긴급 재고 보충 및 reorder 기회 발굴",
+        "en": "Identify urgent inventory replenishment and reorder opportunities aligned with Kohl's last-minute holiday promotions and store makeovers."
       },
       {
-        "kr": "Aritzia의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
-        "en": "Use this Aritzia signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+        "kr": "아베크롬비의 룰(Ruehl) 브랜드 부활에 따른 프리미엄 캐주얼 및 신규 sourcing category 선제 제안",
+        "en": "Proactively propose premium casual and new sourcing categories in line with A&F's revival of the Ruehl brand."
       },
       {
-        "kr": "Nordstrom의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
-        "en": "Use this Nordstrom signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+        "kr": "주요 백화점 채널의 offline traffic 전환율 제고를 위한 VM 차별화 및 시즌 상품 제안 강화",
+        "en": "Strengthen VM differentiation and seasonal product proposals to enhance offline traffic conversion rates in major department store channels."
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "일부 signal은 빠르게 변할 수 있으므로 source 원문 및 buyer 반응을 함께 확인해야 합니다.",
-      "en": "Some signals can change quickly, so validate source articles and buyer reactions before decisions."
+      "kr": "경쟁사들의 공격적인 Holiday 시즌 할인 공세와 백화점 채널 내 가격 경쟁 심화로 인한 margin 압박 존재",
+      "en": "Margin pressure exists due to aggressive holiday discount offensives by competitors and intensifying price competition within department store channels."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "오늘자 Buyer News와 competitor source 중 영업 제안으로 연결 가능한 1~2개 signal을 팀별로 선정합니다.",
-        "en": "Select 1-2 actionable buyer/competitor signals for each sales team."
+        "kr": "콜스의 연말 영업 연장 및 reorder 수요에 대응하여 실시간 재고 및 납기 일정을 점검하시오.",
+        "en": "Check real-time inventory and delivery schedules to respond to Kohl's extended holiday operations and reorder demand."
       },
       {
         "owner": "Team 8",
-        "kr": "가격, product, promotion 관점에서 buyer별 차별화 제안 가능성을 검토합니다.",
-        "en": "Review differentiated proposals by buyer across pricing, product and promotion."
+        "kr": "아베크롬비의 신규 브랜드 포트폴리오 확장과 연계한 프리미엄 의류 sourcing 가능성을 검토하시오.",
+        "en": "Review premium apparel sourcing opportunities tied to A&F's new brand portfolio expansion."
       },
       {
         "owner": "Team 8",
-        "kr": "중요 signal은 다음 개발 및 costing 논의에 반영할 수 있도록 source와 함께 공유합니다.",
-        "en": "Share important signals with sources for upcoming development and costing discussions."
+        "kr": "offline 매장 방문객의 단순 browsing 비중 증가에 대응하여 매장 진열(VM) 및 상품 셀링 포인트 가이드를 보완하시오.",
+        "en": "Supplement store display (VM) and product selling point guides to address the increasing proportion of simple browsing store visitors."
       }
     ]
   }
