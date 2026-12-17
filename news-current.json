@@ -1,44 +1,58 @@
 {
   "ok": true,
-  "asOf": "2026-12-16T23:00:34.949Z",
-  "generatedDateKST": "2026-12-17",
+  "asOf": "2026-12-17T23:00:30.875Z",
+  "generatedDateKST": "2026-12-18",
   "schedule": "08:00 KST",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "freshness": {
-    "within72h": 1,
-    "within7d": 1,
-    "total": 2,
+    "within72h": 3,
+    "within7d": 3,
+    "total": 3,
     "windowDays": 30
   },
   "items": [
     {
-      "brand": "A&F / Hollister",
-      "brandLabel": "A&F / Hollister",
-      "category_kr": "Brand Expansion",
-      "category_en": "Brand Expansion",
-      "date": "2026.12.16",
-      "title_kr": "Abercrombie & Fitch, 과거 인기 브랜드 Ruehl online 부활 발표",
-      "title_en": "Abercrombie & Fitch brings back Ruehl",
-      "body_kr": "Abercrombie & Fitch가 과거 헤리티지 브랜드였던 Ruehl을 online을 통해 재출시하며 포트폴리오 다각화에 나섰습니다. 신규 online merchandise 런칭을 통한 타겟 고객층 확장이 기대됩니다.",
-      "body_en": "Abercrombie & Fitch is bringing back its legacy brand Ruehl online, signaling potential portfolio diversification. This digital rollout aims to capture targeted consumer demand through nostalgic merchandise.",
-      "source": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnBIMENPMWVFdGp6RDRManZGdTRUTFFlSVU5V1lsSGZwaXJXQ3k4eXlXMWdsU2haS1ctZjUxcGdHTUFubmM3NzYtOHBxQ1lVVVZwc0tua1lTQktCWHNzVGNDNXpuR052bG9lNUduYjV4ZWVUT0xJbkhRY1RmSW96cUZJYm4zVkJiZWpiR2lLRVdGZFZUdzlkNUlUd2hzRUpQLUE?oc=5",
-      "ageHours": 6.8240725
-    },
-    {
       "brand": "Kohl's",
       "brandLabel": "Kohl's",
-      "category_kr": "Retail Strategy",
-      "category_en": "Retail Strategy",
-      "date": "2026.12.06",
-      "title_kr": "Kohl's, 수년간의 혼란 끝에 매장 운영 및 merchandise 재정비 돌입",
-      "title_en": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
-      "body_kr": "Kohl's가 복잡했던 운영 구조를 단순화하고 merchandise 구성을 최적화하는 매장 효율화 작업을 본격화했습니다. 향후 Partnership 및 wholesale 채널 전반의 재고 및 margin 개선 효과가 주목됩니다.",
-      "body_en": "Kohl's is streamlining its operations and cleaning up its merchandise assortment after a challenging four-year period. This strategic cleanup is expected to positively impact inventory management and retail margins.",
-      "source": "The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckl0cnBZZ1RYbHdYY2VNMTRGdlpEeVVpTER1Y1JnQThHeXMzOVU4THVNcGlEWVZKRVRHajc1UGZSN2tHT3VDNVdkMHV6VS1yNTlzQ01NQkt3NTZxcGJQbHZDNHR1b2xOVE1scU85b2lLYjY1M2duR1hJamh0amZVWndyekNLZzVyanJUT00zT0o?oc=5",
-      "ageHours": 255.00741833333333
+      "category_kr": "Holiday promotion",
+      "category_en": "Holiday promotion",
+      "date": "2026.12.17",
+      "title_kr": "Kohl's, Holiday season 막바지 shopper 공략을 위한 last-minute bid 강화",
+      "title_en": "Kohl’s makes bid for last-minute holiday shoppers",
+      "body_kr": "Kohl's가 Holiday season 마지막 대목을 앞두고 쇼핑객들을 유인하기 위한 promotion과 merchandise 전략을 강화하고 있습니다. 이는 vendor들의 실시간 inventory 소진과 추가 reorder 타이밍에 직접적인 영향을 줄 수 있습니다.",
+      "body_en": "Kohl's is stepping up promotions and merchandise strategies to capture last-minute shoppers ahead of the end of the holiday season. This can directly impact vendor inventory clearance and reorder timing.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0g1NUZOR21WWjNsSENyMUowZmlFMU4tdmU2cndpTTFoZkh6ZjFZMnRmdXl6ZDNZU2l4MkRFaUZqRlgxbDJHaVFlM2lmV3p5bGxicnJFc3BTd3ZPc1lkdjdaRlpxRWYzUHdSSjJzY1hYcXU4eVdHR25UcDYzYWxhLURUMjdXZ1JnNktSVjFhNkZuMXY0djRtRGVLcw?oc=5",
+      "ageHours": 6.369941666666667
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Brand revival",
+      "category_en": "Brand revival",
+      "date": "2026.12.16",
+      "title_kr": "Abercrombie & Fitch, 과거 heritage 브랜드 Ruehl 재출시 발표",
+      "title_en": "Abercrombie & Fitch brings back Ruehl",
+      "body_kr": "Abercrombie & Fitch가 과거 헤리티지 브랜드였던 Ruehl을 공식 부활시키며 새로운 brand portfolio 확장에 나섰습니다. 이는 향후 premium apparel category에서의 새로운 sourcing과 merchandise 기회를 창출할 수 있습니다.",
+      "body_en": "Abercrombie & Fitch is officially reviving its heritage brand Ruehl to expand its brand portfolio. This could create new sourcing and merchandise opportunities in the premium apparel category.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGNzaEFtLUVXUWY0SlkxWnlWMklWNXRPd0djemp5NkJ4a0dyTWhiV2xUV3g2N2hmb0MxcTRCeDY5SnRRT3hhVWRhQTRMcHdTVXhpV3Y0VkhaNTB4TmkxOTd6WE1IakRmZG9oRlZJZmpRY25rWHppY2p2bFJzV0ZDenlSUWdSSjJWOTdoZw?oc=5",
+      "ageHours": 30.724920833333332
+    },
+    {
+      "brand": "Industry",
+      "brandLabel": "Industry Trend",
+      "category_kr": "Store operations",
+      "category_en": "Store operations",
+      "date": "2026.12.17",
+      "title_kr": "매장 방문객 중 40%가 단순 browsing 고객, offline store 인력 배치 점검 필요",
+      "title_en": "Two In Five Buyers Came In Just Browsing. Are Your Stores Staffed For Them?",
+      "body_kr": "최근 retail 조사에 따르면 전체 구매 고객 중 40% 이상이 단순 구경 목적으로 매장을 방문하는 것으로 나타났습니다. 이는 offline store 내 traffic 전환율을 높이기 위한 merchandise 진열과 store staff의 역할 중요성을 시사합니다.",
+      "body_en": "Recent retail research shows over 40% of store visitors come in just to browse. This highlights the importance of merchandise placement and store staff roles in driving conversion from in-store traffic.",
+      "source": "Retail TouchPoints",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcG1aaXM1ZFpoVVk2N3B3N1N4MlVrb1FPYnVuaWJnLUdpT01veVVZbWhCbXJudjRrQUxPMUtKRjFmVHZIQ3VGX2ZZekptNGdZSmNsMTkzOHNtWUdzWDhJOVdhalluN1JxQUFhbWxfVFhjX0FFNThOVm40RDNBZUhwSkZNcWlOZUZWNldxZ1BNQWdsVmN4RFFESlhOWGtkT09vbGNldmRhZDE0cHZLUUJpQnNqZ2tEdGVnTXZlS28zQmw3SUFfMW0wRndRcFFTWVJnU1E?oc=5",
+      "ageHours": 5.974139722222223
     }
   ]
 }
