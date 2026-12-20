@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "asOf": "2026-12-18T06:21:20.421Z",
+  "generatedDateKST": "2026-12-18",
+  "schedule": "Mon-Fri 08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "usesCompetitorIntelligence": true,
+  "competitorDateKST": "2026-12-18",
+  "insight": {
+    "headline": {
+      "kr": "콜스 및 메이시스 Holiday 막바지 promotion 강화 속, A&F의 룰(Ruehl) 부활 등 브랜드 포트폴리오 다변화 주력",
+      "en": "Kohl's and Macy's Step Up Last-Minute Holiday Promos as A&F Revives Ruehl to Diversify Brand Portfolios"
+    },
+    "summary": {
+      "kr": "2026년 12월 18일 기준, 주요 바이어들은 Holiday 시즌 막바지 매출 극대화를 위해 연장 영업 및 promotion을 강화하고 있습니다. 콜스는 매장 리뉴얼과 라스트 미닛 쇼핑객 유치에 집중하고 있으며, A&F는 헤리티지 브랜드 룰(Ruehl)을 재출시하며 프리미엄 category 확장에 나섰습니다. 벤더 영업팀은 연말 재고 소진 및 reorder 타이밍에 맞춘 기민한 대응이 필요합니다.",
+      "en": "As of December 18, 2026, key buyers are ramping up extended hours and promotions to maximize end-of-season holiday sales. Kohl's is focusing on store makeovers and capturing last-minute shoppers, while A&F is expanding its premium category by reviving its heritage brand Ruehl. The vendor sales team must respond swiftly to year-end inventory clearance and reorder timelines."
+    },
+    "tags": [
+      "#HolidaySeason",
+      "#Kohls",
+      "#AbercrombieFitch",
+      "#Macys"
+    ],
+    "buyerInsights": [
+      {
+        "buyer": "Kohl's",
+        "kr": "연말 쇼핑객을 겨냥한 영업시간 연장 및 라스트 미닛 promotion을 강화하고 있으며, 4년간의 매출 감소를 타개하기 위한 대규모 매장 리뉴얼을 추진 중입니다.",
+        "en": "Stepping up extended operating hours and last-minute promotions targeting holiday shoppers, alongside aggressive store makeovers to combat four years of sales declines."
+      },
+      {
+        "buyer": "A&F / Hollister",
+        "kr": "과거 헤리티지 브랜드인 룰(Ruehl)을 공식 부활시키며 프리미엄 apparel category의 brand portfolio 확장에 돌입했습니다.",
+        "en": "Officially reviving its heritage brand Ruehl to expand its brand portfolio within the premium apparel category."
+      },
+      {
+        "buyer": "Macy's",
+        "kr": "12월 Holiday 시즌을 맞아 공격적인 할인 쿠폰 발행과 함께 매장 내 공차 입점 등 traffic 유입 다변화를 꾀하고 있습니다.",
+        "en": "Rolling out aggressive coupon codes for the December holiday season while diversifying traffic drivers, such as introducing Gong cha into department stores."
+      }
+    ],
+    "opportunities": [
+      {
+        "kr": "콜스와 메이시스의 Holiday 막바지 promotion에 연동된 긴급 reorder 및 inventory 재고 소진 물량 확보",
+        "en": "Secure urgent reorders and inventory clearance volume tied to Kohl's and Macy's last-minute holiday promotions."
+      },
+      {
+        "kr": "A&F의 룰(Ruehl) 브랜드 재출시에 발맞춘 프리미엄 컨템포러리 category 신규 sourcing 제안 기회 모색",
+        "en": "Explore new sourcing opportunities in the premium contemporary category aligned with A&F's Ruehl brand relaunch."
+      }
+    ],
+    "risk": {
+      "level": "MEDIUM",
+      "kr": "백화점 및 영캐주얼 채널 내 경쟁사들의 공격적인 할인 공세와 traffic 분산 우려",
+      "en": "Aggressive discount offensives and traffic dispersion risks from competitors within department store and young casual channels."
+    },
+    "actions": [
+      {
+        "owner": "Team 8",
+        "kr": "콜스 및 메이시스의 연말 마지막 주간 promotion에 따른 실시간 inventory 소진 현황 및 추가 reorder 수요 점검",
+        "en": "Monitor real-time inventory sell-through status and additional reorder demand following Kohl's and Macy's final week holiday promotions."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "A&F의 프리미엄 브랜드 확장 전략에 발맞춘 신규 category 제안 준비",
+        "en": "Prepare new category proposals aligned with A&F's premium brand expansion strategy."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "offline 매장 브라우징 트렌드(40% 단순 구경객)에 대응하기 위한 주요 바이어별 VM 및 매장 진열 전략 분석",
+        "en": "Analyze VM and store merchandising strategies by key buyer to address in-store browsing trends (over 40% simple visitors)."
+      }
+    ]
+  }
+}
