@@ -1,0 +1,98 @@
+{
+  "ok": true,
+  "source": "Yahoo Finance daily snapshot",
+  "schedule": "08:00 KST",
+  "snapshotDateKST": "2026-12-18",
+  "marketDataDate": "2026-12-17",
+  "updatedAt": "2026-12-17T23:00:21.614Z",
+  "status": "success",
+  "data": {
+    "KSS": {
+      "symbol": "KSS",
+      "price": 22.450000762939453,
+      "previousClose": 21.68000030517578,
+      "changePct": 3.5516625780666873,
+      "dataDate": "2026-12-17",
+      "currency": "USD",
+      "exchangeName": "NYQ",
+      "marketState": null,
+      "regularMarketTime": 1797541376,
+      "shortName": "Kohl's Corporation"
+    },
+    "ANF": {
+      "symbol": "ANF",
+      "price": 182.2899932861328,
+      "previousClose": 181.77000427246094,
+      "changePct": 0.2860697592835211,
+      "dataDate": "2026-12-17",
+      "currency": "USD",
+      "exchangeName": "NYQ",
+      "marketState": null,
+      "regularMarketTime": 1797541390,
+      "shortName": "Abercrombie & Fitch Company"
+    },
+    "M": {
+      "symbol": "M",
+      "price": 18.329999923706055,
+      "previousClose": 17.75,
+      "changePct": 3.2676052039777725,
+      "dataDate": "2026-12-17",
+      "currency": "USD",
+      "exchangeName": "NYQ",
+      "marketState": null,
+      "regularMarketTime": 1797541202,
+      "shortName": "Macy's Inc"
+    },
+    "KRW=X": {
+      "symbol": "KRW=X",
+      "price": 1339.9000244140625,
+      "previousClose": 1340.8900146484375,
+      "changePct": -0.0738308305349385,
+      "dataDate": "2026-12-16",
+      "currency": "KRW",
+      "exchangeName": "CCY",
+      "marketState": null,
+      "regularMarketTime": 1797548418,
+      "shortName": "USD/KRW"
+    },
+    "CTZ26.NYB": {
+      "symbol": "CTZ26.NYB",
+      "price": 87.70999908447266,
+      "previousClose": 87.7300033569336,
+      "changePct": -0.022802087878133537,
+      "dataDate": "2026-12-08",
+      "currency": "USX",
+      "exchangeName": "NYB",
+      "marketState": null,
+      "regularMarketTime": 1796665240,
+      "shortName": "Cotton Dec 26"
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "price": 80.63999938964844,
+      "previousClose": 78.33999633789062,
+      "changePct": 2.9359243799777563,
+      "dataDate": "2026-12-17",
+      "currency": "USD",
+      "exchangeName": "NYM",
+      "marketState": null,
+      "regularMarketTime": 1797544798,
+      "shortName": "Crude Oil Jan 27"
+    },
+    "BZ=F": {
+      "symbol": "BZ=F",
+      "price": 87.45999908447266,
+      "previousClose": 86.18000030517578,
+      "changePct": 1.4852619804643945,
+      "dataDate": "2026-12-17",
+      "currency": "USD",
+      "exchangeName": "NYM",
+      "marketState": null,
+      "regularMarketTime": 1797544798,
+      "shortName": "Brent Crude Oil Last Day Financ"
+    }
+  },
+  "errors": {
+    "CTZ26.NYB": "Yahoo 404 for CTZ26.NYB; retained previous snapshot"
+  }
+}
