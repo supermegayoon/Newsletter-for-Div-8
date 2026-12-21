@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "asOf": "2026-12-20T23:00:53.027Z",
+  "generatedDateKST": "2026-12-21",
+  "schedule": "Mon-Fri 08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
+  "usesCompetitorIntelligence": true,
+  "competitorDateKST": "2026-12-21",
+  "insight": {
+    "headline": {
+      "kr": "2026년 12월 21일 8담당 데일리 마켓 브리프: Holiday 막바지 traffic 집중 및 경쟁사 promotion 공세",
+      "en": "December 21, 2026 Team 8 Daily Market Brief: Peak Last-Minute Holiday Traffic & Intensive Competitor Promos"
+    },
+    "summary": {
+      "kr": "메이시스와 콜스는 뉴욕 offline traffic 급증과 연장 영업을 통해 막판 Holiday 수요를 적극 흡수하고 있습니다. 아베크롬비는 포트폴리오 확장 모색 중이며, 타겟과 노드스트롬 등 주요 경쟁사는 디지털 보안 강화 및 공격적인 연말 쿠폰 공세를 펼치고 있어 세일즈 전략 점검이 필요합니다.",
+      "en": "Macy's and Kohl's are aggressively capturing late holiday demand via surging NYC store traffic and extended hours. A&F explores portfolio expansion, while key competitors like Target and Nordstrom push digital security and deep discounts, requiring strategic sales alignment."
+    },
+    "tags": [
+      "#Team8Daily",
+      "#HolidaySelling",
+      "#RetailTraffic",
+      "#CompetitorIntel"
+    ],
+    "buyerInsights": [
+      {
+        "buyer": "Kohl's",
+        "kr": "영업시간 연장 및 콜스 캐시 혜택을 통해 막판 쇼핑객 유인 극대화. 타겟의 디지털 사기 이슈 대응 및 3040 여성 타겟 확장 움직임에 맞서 자사몰 결제 보안 및 타겟 큐레이션 강화 필요.",
+        "en": "Maximizing last-minute shopper acquisition via extended hours and Kohl's cash rewards. Facing Target's digital security measures and 3040 female demographic expansion, Kohl's vendor partners must ensure robust e-commerce reliability and targeted curation."
+      },
+      {
+        "buyer": "A&F / Hollister",
+        "kr": "과거 프리미엄 라인 'Ruehl' 부활 검토 등 브랜드 및 사유 브랜드 확장 신호 포착. 아메리칸 이글 및 아리치아의 틱톡 트렌드 활용과 공격적인 Holiday 할인 공세 속 유스 세대 트렌드 상품 적기 공급 중요.",
+        "en": "Signaling private brand and portfolio expansion by reviewing the revival of 'Ruehl'. Amid aggressive TikTok-driven holiday promos from American Eagle and Aritzia, timely delivery of youth-targeted trend items remains critical."
+      },
+      {
+        "buyer": "Macy's",
+        "kr": "NYC offline store 방문객 급증으로 Holiday sell-through 호조 지속 및 물류 네트워크 개편으로 비용 절감 달성. 노드스트롬과 JCPenney의 최대 80% 할인 및 큐레이션 공세에 대응해 가성비 기프트 품목 지원 강화 필요.",
+        "en": "Enjoying strong holiday sell-through from surging NYC offline traffic alongside supply chain cost savings. With Nordstrom and JCPenney pushing up to 80% off promos, vendor support for cost-effective gifting assortments must be reinforced."
+      }
+    ],
+    "opportunities": [
+      {
+        "kr": "막판 Holiday 쇼핑객을 겨냥한 단기 타겟 promotion 및 긴급 reorder 대응 체계 가동",
+        "en": "Launch short-term targeted promotions and activate emergency reorder workflows for last-minute holiday shoppers."
+      },
+      {
+        "kr": "경쟁사의 공격적인 할인 코드 발행에 대응하여 가성비 기프트 및 윈터 아이템 제안 확대",
+        "en": "Expand value-driven gifting and winter apparel proposals to counter competitors' aggressive discount code campaigns."
+      },
+      {
+        "kr": "메이시스의 물류 효율화 및 offline traffic 증가에 맞춘 안정적인 풀필먼트 서비스 제공",
+        "en": "Deliver stable fulfillment services aligned with Macy's logistics optimization and increasing store traffic."
+      }
+    ],
+    "risk": {
+      "level": "MEDIUM",
+      "kr": "연말 시즌 마감 직전 경쟁사들의 극단적인 할인 공세(최대 80% 등)로 인한 margin 압박 및 재고 소진 지연 리스크 존재",
+      "en": "Margin compression and inventory clearance delay risks due to extreme competitor discounting (up to 80% off) heading into year-end."
+    },
+    "actions": [
+      {
+        "owner": "Team 8",
+        "kr": "콜스 및 메이시스의 연장 영업 및 마감 세일 기간에 맞춘 단기 타겟 상품 출고 일정 점검",
+        "en": "Review short-term targeted product shipment schedules aligned with Kohl's and Macy's extended hours and closing sales."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "아베크롬비 및 경쟁사들의 브랜드 확장 및 promotion 동향 모니터링 후 대응 제안서 마련",
+        "en": "Monitor brand expansion and promotional trends of A&F and competitors to prepare proactive response proposals."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "환율 변동성(USD/KRW 1,342원 대)에 따른 공급망 margin 구조 및 원가 정산 현황 재점검",
+        "en": "Re-verify supply chain margin structures and cost settlement statuses amid foreign exchange volatility (USD/KRW ~1,342)."
+      }
+    ]
+  }
+}
