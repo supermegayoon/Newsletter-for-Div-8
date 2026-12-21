@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "status": "PUBLISHED",
+  "issueDateKST": "2026-12-21",
+  "issueNumber": 84,
+  "issueLabel": "제84호",
+  "schedule": "Mon-Fri 08:00 KST",
+  "publishedAt": "2026-12-20T23:00:54.058Z",
+  "previousIssueDateKST": "2026-12-18",
+  "components": {
+    "marketDateKST": "2026-12-21",
+    "marketDataDate": "2026-12-18",
+    "newsDateKST": "2026-12-21",
+    "competitorDateKST": "2026-12-21",
+    "aiDateKST": "2026-12-21",
+    "aiUsesCompetitorIntelligence": true
+  }
+}
