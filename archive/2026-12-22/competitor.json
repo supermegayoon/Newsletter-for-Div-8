@@ -1,0 +1,606 @@
+{
+  "ok": true,
+  "generatedDateKST": "2026-12-22",
+  "asOf": "2026-12-22T01:13:34.852Z",
+  "schedule": "Mon-Fri 08:00 KST",
+  "windowDays": 7,
+  "analysisMode": "RULE_FALLBACK",
+  "buyers": [
+    {
+      "buyer": "Kohl's",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "Target, Target, Target 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Target, Target, Target. Review the implications by buyer using the cited sources."
+      },
+      "competitors": [
+        {
+          "name": "Target",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "I procrastinated on Christmas shopping. These stores will save me - Detroit Free Press",
+            "en": "I procrastinated on Christmas shopping. These stores will save me - Detroit Free Press"
+          },
+          "whyItMatters": {
+            "kr": "Kohl's과 유사한 고객층을 두고 경쟁하는 Target의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by Target is relevant to Kohl's's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "Target의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this Target signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "Detroit Free Press",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaENjczZseVdJZ0NPMm1GWmZ2ckJ2VXY5UHgxeFl0Q3dWWkpjVzMzbjdzTTIxemQtQkZ2aWZwUnRSbVdONHdBcWRRYktjbWVPTmxSUHVHNnl3QnBRaHNZQ2hodlM3cXJQdWZMTjNOZm9QdGoyeTBSdkdsazRZWW0yMHhSUEtlUVdvYVBEeGh5emQycmdmc1RZUzU0VUJ4UmNpeldJQ2ZxRm1zMTExVnFNUVJTbjlpb21MZV91dnFCV2Q3cDk0c3c?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Target",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "What to know about day-after-Christmas shopping - The Augusta Chronicle",
+            "en": "What to know about day-after-Christmas shopping - The Augusta Chronicle"
+          },
+          "whyItMatters": {
+            "kr": "Kohl's과 유사한 고객층을 두고 경쟁하는 Target의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by Target is relevant to Kohl's's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "Target의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this Target signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "The Augusta Chronicle",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFNmYmViTlZzekxWU01SX085MXdWOEhneHJTVkJ6OTZrWVRNWl8xQWpaaDJrZmFaVjBCWktJNmVwTGNJcmd4V2c1TWJQbDgwbUJnVGc0SXh4aGRJcm5nWHdnYzYyVlMtaXFDTFlnZGFYTVVocVo4d2tpZ3g0VHhaOTN0cDlDdV8wVG5wSDl1SkdzdHA1WkVrTmtPNnoxOEd5ZmNBZ1VqSkZiU1ZsWklDNERaWGdBT0VDcXhVUzhvNkFJV2lCV1E?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Target",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "'Target Is Dead to Me': Shoppers Refuse to Forgive Retailer Nearly Two Years After DEI Controversy - Fashion Times UK",
+            "en": "'Target Is Dead to Me': Shoppers Refuse to Forgive Retailer Nearly Two Years After DEI Controversy - Fashion Times UK"
+          },
+          "whyItMatters": {
+            "kr": "Kohl's과 유사한 고객층을 두고 경쟁하는 Target의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by Target is relevant to Kohl's's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "Target의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this Target signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "Fashion Times UK",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.21",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaGxBdTFxVUxRQmVOZWtmWGZRaEdyRmdNMTBLaXJFVU9zcnRIekNBZnhwRHA2OTdxR09xd0lBZ0ZLeTRCWlFnb0pTY1h0dUUtam8xeGV2Mk00OWk5NzFIUVY3V214NFR4SE5tcWlyUHBsT1gzMVNXSHE5RER4LWtDem9IcEx5U3puOS1r?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "A&F / Hollister",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "American Eagle, American Eagle, American Eagle 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for American Eagle, American Eagle, American Eagle. Review the implications by buyer using the cited sources."
+      },
+      "competitors": [
+        {
+          "name": "American Eagle",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "Abercrombie & Fitch: A True Outlier With Surging Comps (NYSE:ANF) - Seeking Alpha",
+            "en": "Abercrombie & Fitch: A True Outlier With Surging Comps (NYSE:ANF) - Seeking Alpha"
+          },
+          "whyItMatters": {
+            "kr": "A&F / Hollister과 유사한 고객층을 두고 경쟁하는 American Eagle의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by American Eagle is relevant to A&F / Hollister's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "American Eagle의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this American Eagle signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "Seeking Alpha",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcV9WWmc0cWZ2cVZLdjdXUkkzN3BKZjJXckgydDJJaDZuNE5TYzdPV05GVm5JSG1ObTU3UHZmQ1UyU2JsS0tjVkdVcjVvVFhwZGJJMHJreE5mZWg4WFFRQlNYbFBPaE1VaS1KdGZUb21ZNTcwUTBxRnVzZTlGajh5UHVlSl9QeTBlbl9aRi16dzVFTXhHamh2WmZwM0w?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "American Eagle",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "US' American Eagle Outfitters names David Kimbell to board - Fibre2Fashion",
+            "en": "US' American Eagle Outfitters names David Kimbell to board - Fibre2Fashion"
+          },
+          "whyItMatters": {
+            "kr": "A&F / Hollister과 유사한 고객층을 두고 경쟁하는 American Eagle의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by American Eagle is relevant to A&F / Hollister's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "American Eagle의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this American Eagle signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "Fibre2Fashion",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.21",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeEF6VW1uSHZEWmVObGtCSGFmR2lJaEhHbWcwNDZmU0FsaEJwWmZMM3FWdGxVd0lDX29VYzdrYjRGQWE3YWxMdXhUVGxBRzhfRmtXb3U1aGVvYTlnZm54ekM2Y2VuVzl5QS10Z01aU3pxSGVjSTd4WHdkVVVrTC1RSE83WTVNdkx4X2J6d0xiY005Z2RydmQyTG9vZms2b0NYUEEzWkJpcFNJT1EyZnY1THc0dks2UWQ5OGY0TkF0cUJDWHZxeVAw?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "American Eagle",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "Madewell - Denim and everyday apparel - yespress.io",
+            "en": "Madewell - Denim and everyday apparel - yespress.io"
+          },
+          "whyItMatters": {
+            "kr": "A&F / Hollister과 유사한 고객층을 두고 경쟁하는 American Eagle의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by American Eagle is relevant to A&F / Hollister's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "American Eagle의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this American Eagle signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "yespress.io",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pNUJUaDdFc1R2dkZoTElhRG9TeVFoNTN1SFZicmY3a3NFZHV4UnZVYkpMcS1lUk1TcXpTUXFGaHRyQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Macy's",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "Nordstrom, Nordstrom, Nordstrom 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Nordstrom, Nordstrom, Nordstrom. Review the implications by buyer using the cited sources."
+      },
+      "competitors": [
+        {
+          "name": "Nordstrom",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "I procrastinated on Christmas shopping. These stores will save me - Detroit Free Press",
+            "en": "I procrastinated on Christmas shopping. These stores will save me - Detroit Free Press"
+          },
+          "whyItMatters": {
+            "kr": "Macy's과 유사한 고객층을 두고 경쟁하는 Nordstrom의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by Nordstrom is relevant to Macy's's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "Nordstrom의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this Nordstrom signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "Detroit Free Press",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaENjczZseVdJZ0NPMm1GWmZ2ckJ2VXY5UHgxeFl0Q3dWWkpjVzMzbjdzTTIxemQtQkZ2aWZwUnRSbVdONHdBcWRRYktjbWVPTmxSUHVHNnl3QnBRaHNZQ2hodlM3cXJQdWZMTjNOZm9QdGoyeTBSdkdsazRZWW0yMHhSUEtlUVdvYVBEeGh5emQycmdmc1RZUzU0VUJ4UmNpeldJQ2ZxRm1zMTExVnFNUVJTbjlpb21MZV91dnFCV2Q3cDk0c3c?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Nordstrom",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "US retailer Nordstrom Rack to open Bluffton store in Spring 2027 - Fibre2Fashion",
+            "en": "US retailer Nordstrom Rack to open Bluffton store in Spring 2027 - Fibre2Fashion"
+          },
+          "whyItMatters": {
+            "kr": "Macy's과 유사한 고객층을 두고 경쟁하는 Nordstrom의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by Nordstrom is relevant to Macy's's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "Nordstrom의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this Nordstrom signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "Fibre2Fashion",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.21",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOWhEY3I3amFkVFRKMzgtaUtKSjg1WXdDSFhUUDhQQ0w4UEJKdllOclRuMUR6SW9ROXMwQy1iWnZING1wb2hLWTRUeE53UlBVWVpLdTQzVU0wajQyZjVTQWV6cHZfRWZLUWVKcm5QTTZjNmxGazhEOTFJcUtKMVFNWGJQcl9aV2VCSmtjV2NUbjJlVldHT2pJYzlxTlFMeW95dXZPd3BTLUhLd3h0cFV1ZWlNWUhxNHdfN0t3LWtaOFMzYmQ0VmRPT3poWk9RN1JNRDEwaFBxbkZzNVdDb0E?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Nordstrom",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "Dress Up - Women's fashion retailer - yespress.io",
+            "en": "Dress Up - Women's fashion retailer - yespress.io"
+          },
+          "whyItMatters": {
+            "kr": "Macy's과 유사한 고객층을 두고 경쟁하는 Nordstrom의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by Nordstrom is relevant to Macy's's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "Nordstrom의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this Nordstrom signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "yespress.io",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1LR0J3b25WZDl3YUswSlNrcXE3eVhxVjFMM0lzbjcwa04zTERBYUF0SlJ0SXcyLWVJTXpaNzRCZzNqQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Ann Taylor",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "J.Crew, J.Crew, J.Crew 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for J.Crew, J.Crew, J.Crew. Review the implications by buyer using the cited sources."
+      },
+      "competitors": [
+        {
+          "name": "J.Crew",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "New stores: Patagonia, Rizo hobby club, Schiaparelli and Hoka, plus J Crew Factory - Orange County Register",
+            "en": "New stores: Patagonia, Rizo hobby club, Schiaparelli and Hoka, plus J Crew Factory - Orange County Register"
+          },
+          "whyItMatters": {
+            "kr": "Ann Taylor과 유사한 고객층을 두고 경쟁하는 J.Crew의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by J.Crew is relevant to Ann Taylor's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "J.Crew의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this J.Crew signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "Orange County Register",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUQ3RnVLS2RkQW9FOERyZW8xQ0Zia3ZmTTZBblQ3TlVuNWVUckxaTFowZjVjQkpTY09ISDd6RV9NTEFvTHNxV3JjM3lyOC1FcnAwaTV0LTkwbWkzMUMzSmdXblRsWGJaN0ttN3pOR2UtOE50LUhOMTdySXA2Z0xVNjdsNDQyR2RWSDZVeUdGbUhfMkxndVYwN21CWFprSzFGd0xwNlY5UkdKUUJKVXE5dklfTkhDSXhGQkdWY1JWaTNoZw?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "J.Crew",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "Madewell - Denim and everyday apparel - yespress.io",
+            "en": "Madewell - Denim and everyday apparel - yespress.io"
+          },
+          "whyItMatters": {
+            "kr": "Ann Taylor과 유사한 고객층을 두고 경쟁하는 J.Crew의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by J.Crew is relevant to Ann Taylor's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "J.Crew의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this J.Crew signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "yespress.io",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pNUJUaDdFc1R2dkZoTElhRG9TeVFoNTN1SFZicmY3a3NFZHV4UnZVYkpMcS1lUk1TcXpTUXFGaHRyQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "J.Crew",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "Daniel Shim - Founder & CEO, ONDO - yespress.io",
+            "en": "Daniel Shim - Founder & CEO, ONDO - yespress.io"
+          },
+          "whyItMatters": {
+            "kr": "Ann Taylor과 유사한 고객층을 두고 경쟁하는 J.Crew의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by J.Crew is relevant to Ann Taylor's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "J.Crew의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this J.Crew signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "yespress.io",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.21",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5QS190MVhadzBQVEVWWDlETFI4MmRxOWFIcWFqM0dja0xHc3I2MmVGdzhrb0ZOa3d3QTdwcGFvSlpNaVdsZ0E?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Talbot's",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "J.Jill, J.Jill, J.Jill 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for J.Jill, J.Jill, J.Jill. Review the implications by buyer using the cited sources."
+      },
+      "competitors": [
+        {
+          "name": "J.Jill",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "Draper's & Damon's - yespress.io",
+            "en": "Draper's & Damon's - yespress.io"
+          },
+          "whyItMatters": {
+            "kr": "Talbot's과 유사한 고객층을 두고 경쟁하는 J.Jill의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by J.Jill is relevant to Talbot's's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "J.Jill의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this J.Jill signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "yespress.io",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFN0pxajU5OHdCWVo0ZTd5TDRfR3VMa0txU09xRDBEbzM1MVFqS1ZCMURjaW1nTnRQUTVVT25DZ01oWXZEUDUza0lLSzBhV3M?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "J.Jill",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "ModCloth - Vintage-Inspired Women’s Fashion Retailer - yespress.io",
+            "en": "ModCloth - Vintage-Inspired Women’s Fashion Retailer - yespress.io"
+          },
+          "whyItMatters": {
+            "kr": "Talbot's과 유사한 고객층을 두고 경쟁하는 J.Jill의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by J.Jill is relevant to Talbot's's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "J.Jill의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this J.Jill signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "yespress.io",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBWdlljMnFndjJqaFRuOGtwNVg1RzI1MllvR0pJMlppR3AwRVVNR3ZIZkVzRjBveGhTZjRuSUFFNnZ6QQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "J.Jill",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "Universal Standard - Size Inclusive Wardrobe Essentials - yespress.io",
+            "en": "Universal Standard - Size Inclusive Wardrobe Essentials - yespress.io"
+          },
+          "whyItMatters": {
+            "kr": "Talbot's과 유사한 고객층을 두고 경쟁하는 J.Jill의 최근 움직임으로, 상품·가격·promotion 방향을 비교할 필요가 있습니다.",
+            "en": "Recent movement by J.Jill is relevant to Talbot's's competitive set and should be compared across product, pricing and promotion."
+          },
+          "action": {
+            "kr": "J.Jill의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+            "en": "Use this J.Jill signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+          },
+          "sources": [
+            {
+              "source": "yespress.io",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.19",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZTUlFMXNZekl3cXdPYng5ZzVWNjFhYXBwME9ncGxZb0JyWW4xb1BJek9KUTRmaFRwNXhQQm9KZFlmTUVKNlpLWFJGaXNldTg?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "socialPulse": {
+    "ok": true,
+    "generatedDateKST": "2026-12-22",
+    "windowDays": 14,
+    "analysisMode": "GEMINI",
+    "brands": [
+      "Kohl's",
+      "A&F / Hollister",
+      "Macy's",
+      "Ann Taylor",
+      "Talbot's"
+    ],
+    "items": [
+      {
+        "brand": "Kohl's",
+        "platform": "News",
+        "date": "2026-12-22",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWNDNEFsZXlNQUxHYjQ4Zk1leDZTSTlPV2hwQzVERGtkWHFxTHVrNmYwVWVjNHY2VUk1LTlZeEJsZkFjVV9YSTJYbUFXeEQwSURYRk5xVjR5cUhEcmVpd3BiaGZic2pEZHNYN1dVbTFkeThyQ2p1RE5jX0ZHR3RRNnJlX1o?oc=5",
+        "publisher": "Mashable",
+        "signal": "STORE",
+        "headline": {
+          "kr": "콜스, 이번 주말 매장 오픈 기념 무료 콜스 캐시 배포",
+          "en": "Kohl's handing out free Kohl's Cash at store opening this weekend"
+        },
+        "summary": {
+          "kr": "콜스가 이번 주말 매장 오픈을 맞아 무료 콜스 캐시를 고객들에게 배포합니다.",
+          "en": "Kohl's is handing out free Kohl's Cash to customers during store openings this weekend."
+        },
+        "whyItMatters": {
+          "kr": "이러한 프로모션은 초기 매장 방문객 수를 늘리고 단기적인 매출 반등을 유도하는 데 효과적입니다.",
+          "en": "Such promotions are effective in driving initial foot traffic and stimulating short-term sales rebounds."
+        },
+        "action": {
+          "kr": "우리 매장도 오픈 행사 시 유사한 바우처 증정 이벤트를 기획하여 방문객을 유도하십시오.",
+          "en": "Plan a similar voucher giveaway event for our store openings to drive visitor traffic."
+        }
+      },
+      {
+        "brand": "A&F / Hollister",
+        "platform": "News",
+        "date": "2026-12-20",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGI0R251WS1XemVpRHRRUkZDaklhV3RCTHYwTHJ0VUpTSTI0YkNfNGJKQVhDdUpheDdOaEpVSXpnc0JCckhhbE14eGVwOVo4T1ZxMHBaZ3hMRkN4QThZdGVBZ1hYRmN3LWpDVmJTYnlJMlc3U1JsWER5eU82bk5wcVR3ZTIzSXVsX0oyUw?oc=5",
+        "publisher": "Men's Journal",
+        "signal": "STRATEGY",
+        "headline": {
+          "kr": "아베크롬비 앤 피치의 부활은 이제 시작에 불과하다",
+          "en": "Abercrombie & Fitch's comeback was just the beginning"
+        },
+        "summary": {
+          "kr": "아베크롬비 앤 피치의 성공적인 브랜드 부활세가 지속될 것이라는 전망이 제기되었습니다.",
+          "en": "Reports highlight that Abercrombie & Fitch's successful brand comeback is set to continue further."
+        },
+        "whyItMatters": {
+          "kr": "성공적인 브랜드 턴어라운드 사례를 분석하면 향후 마케팅 및 리브랜딩 전략에 큰 도움이 됩니다.",
+          "en": "Analyzing successful brand turnaround cases greatly helps in shaping future marketing and rebranding strategies."
+        },
+        "action": {
+          "kr": "아베크롬비의 최근 타겟 고객층 재설정 및 마케팅 전략을 분석해 팀 내에 공유하십시오.",
+          "en": "Analyze Abercrombie's recent target audience readjustment and marketing strategy to share within the team."
+        }
+      },
+      {
+        "brand": "Macy's",
+        "platform": "News",
+        "date": "2026-12-22",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKV3p3QlBPcXB4Z0tjV2NTSmszdTJ1RmJYcVB3R2ZKUVZ0d2xBcDhPZ2syS1RmeTJ4dnVQTEpmN2ZsSDRIRmd0cDlTb3A2UjJmWDZ5eVQxUHJxVV9SbmlfTWxWMkhhTG1UbGxocXZvS3lmc195TEhkaWdydUR5Rzg?oc=5",
+        "publisher": "TheStreet",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "",
+          "en": "Macy’s adds Asian cafe chain, threatening Starbucks partnership - TheStreet"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Ann Taylor",
+        "platform": "News",
+        "date": "2026-12-19",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSHdpTHBYTjdNQTB5NG5BNGlsSzZ1WlZ5dTNVVXc0MkdnNTFQZUQybXhpLUdOdmxUd2t6R2gxMHVQSGM1M0ZmR1BCRmNiSmlyTXU2Z2JyeVA1QVdVNjJMRGdmS21ia19nQVpIeEVNQmhsUE1WQ1ZxNmJyR3I1SDg1UUE2ZkNYNE91T0hSVDUzTkc5cW5JdlE?oc=5",
+        "publisher": "Legacy | Obituary",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "",
+          "en": "Ann Taylor Obituary (2026) - Shropshire Star - Legacy | Obituary"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Talbot's",
+        "platform": "News",
+        "date": "2026-12-17",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVE5aM2kyWWtFazBmZENhMHdTTnpLLTRxbXJlWWdEUEVReEZjR1VHaHVUa0UwWmhXaXphdTlUR3kyM2g4TDA3QkdSQkdkamlTOXJpRnlXdmdUWThpcHRYbktST0lhYVBhbmtGQk9ZaXVrT2h3c1BjNEY0M205YmhQSE1RNzhjR1lTOUtJZkdYX1VPdk9wc3Q5dUtRaU4zTVF5bHNNeEdKR19ScjRDVGczY2hTTFFUR2pHSmJEMUVxRHNULVVEQ2FiZWtuMmFnRVVacjhIZ2lhNW02Vnd5?oc=5",
+        "publisher": "Express and Star",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "",
+          "en": "‘Were excited about the future’ - fast-growing Talbots Law moves into new regional HQ in Staffordshire - Express and Star"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Kohl's",
+        "platform": "News",
+        "date": "2026-12-22",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWHkza2h1UGMyX1pPSUtMTUxjVzNBcDVyWVRTUDV6b0lUV3p2ZnNhb2hTMnlQbVFLN0JTbjJxc2l1QUZxdjUxWXdGOERFQ1hoUG5fQ1p2VzJja09MNFlUOEdyemtGUUhTSWNDUHI0TGZpLXFwcGRZVmV6Z0JFNkVOTmNyN2tfNmdGcHJacjZFal83X3hrVTM4U2ln?oc=5",
+        "publisher": "The Business Journals",
+        "signal": "LEADERSHIP",
+        "headline": {
+          "kr": "콜스, 마이클 벤더 CEO 취임 첫해 C레벨 임원진 개편",
+          "en": "Kohl's restructures C-suite during CEO Michael Bender's first full year"
+        },
+        "summary": {
+          "kr": "콜스는 마이클 벤더 CEO의 첫 온전한 임기 동안 C레벨 경영진을 새롭게 개편했습니다.",
+          "en": "Kohl's restructured its C-suite leadership team during CEO Michael Bender's first full year in office."
+        },
+        "whyItMatters": {
+          "kr": "경영진 개편은 새로운 전략 실행과 조직 체질 개선의 신호로 시장의 주목을 받습니다.",
+          "en": "Executive restructuring captures market attention as a signal for new strategy execution and organizational overhaul."
+        },
+        "action": {
+          "kr": "경영진 변화에 따른 본사의 전략 방향성 변경 여부를 지속적으로 모니터링하십시오.",
+          "en": "Continuously monitor whether headquarters' strategic direction shifts in response to leadership changes."
+        }
+      },
+      {
+        "brand": "A&F / Hollister",
+        "platform": "News",
+        "date": "2026-12-17",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGNzaEFtLUVXUWY0SlkxWnlWMklWNXRPd0djemp5NkJ4a0dyTWhiV2xUV3g2N2hmb0MxcTRCeDY5SnRRT3hhVWRhQTRMcHdTVXhpV3Y0VkhaNTB4TmkxOTd6WE1IakRmZG9oRlZJZmpRY25rWHppY2p2bFJzV0ZDenlSUWdSSjJWOTdoZw?oc=5",
+        "publisher": "Retail Dive",
+        "signal": "PRODUCT",
+        "headline": {
+          "kr": "아베크롬비 앤 피치, '룰(Ruehl)' 브랜드 부활",
+          "en": "Abercrombie & Fitch brings back Ruehl"
+        },
+        "summary": {
+          "kr": "아베크롬비 앤 피치가 과거 브랜드였던 '룰'을 다시 시장에 선보입니다.",
+          "en": "Abercrombie & Fitch is bringing back its past brand 'Ruehl' to the market."
+        },
+        "whyItMatters": {
+          "kr": "과거 브랜드의 부활은 포트폴리오를 다각화하고 새로운 세그먼트의 소비자를 공략하는 기회가 됩니다.",
+          "en": "Reviving a past brand serves as an opportunity to diversify portfolios and target consumers in new segments."
+        },
+        "action": {
+          "kr": "자사 브랜드 중 재출시할 가치가 있는 과거 라인업이 있는지 검토해 보십시오.",
+          "en": "Review whether there are any past lineups among our brands worth relaunching."
+        }
+      }
+    ]
+  }
+}
