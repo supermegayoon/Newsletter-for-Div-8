@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "asOf": "2026-12-22T01:13:29.603Z",
+  "generatedDateKST": "2026-12-22",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 2,
+    "within7d": 3,
+    "total": 4,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Brand Expansion",
+      "category_en": "Brand Expansion",
+      "date": "2026.12.16",
+      "title_kr": "Abercrombie & Fitch, 과거 헤리티지 브랜드 Ruehl 부활 추진",
+      "title_en": "Abercrombie & Fitch brings back Ruehl",
+      "body_kr": "Abercrombie & Fitch가 과거 프리미엄 라이프스타일 브랜드였던 Ruehl의 재출시를 추진하며 포트폴리오 다각화에 나섰습니다. 신규 브랜드 런칭 및 merchandise 전략 변화는 벤더들의 category 확장 기회로 이어질 수 있습니다.",
+      "body_en": "Abercrombie & Fitch is bringing back its heritage brand Ruehl, signaling potential portfolio diversification. This brand expansion strategy could open up new merchandise categories for vendor partnerships.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGNzaEFtLUVXUWY0SlkxWnlWMklWNXRPd0djemp5NkJ4a0dyTWhiV2xUV3g2N2hmb0MxcTRCeDY5SnRRT3hhVWRhQTRMcHdTVXhpV3Y0VkhaNTB4TmkxOTd6WE1IakRmZG9oRlZJZmpRY25rWHppY2p2bFJzV0ZDenlSUWdSSjJWOTdoZw?oc=5",
+      "ageHours": 128.9398425
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Holiday Traffic",
+      "category_en": "Store Traffic",
+      "date": "2026.12.19",
+      "title_kr": "NYC 주요 Macy's store, Holiday 시즌 쇼핑객들로 인파 북새통",
+      "title_en": "NYC stores swamped by tourists chasing holiday cheer: ‘This is not normal’",
+      "body_kr": "Macy's offline stores in NYC are swamped with holiday tourists, driving unusually high traffic. Strong store traffic bodes well for end-of-season sell-through and inventory clearance.",
+      "source": "New York Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbW1haHFYOWNPMFRuMEtwckhQcjhRVzBpR0FXRVpFQzVfV2FFdFM3eXRHWHZjSWE5SHlGUFNkSmV6WU96elZBU2x5dXoyQS1wdjRRc2JuSVNnYmlOUnRHbTk2UkYzeDFYYXNqZ1dEaG5UamY2dmNBV2Zwa1dUdjV2dzJmSzVuam5td251eHBjOWRsUGFNcVNHZHFxSktjS0ZpOXc?oc=5",
+      "ageHours": 61.204864444444446
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Stock & Financial",
+      "category_en": "Stock Performance",
+      "date": "2026.12.21",
+      "title_kr": "Kohl's, 주가 6.9% 하락하며 시장 변동성 직면",
+      "title_en": "Kohl's (NYSE:KSS) Shares Down 6.9% - What's Next?",
+      "body_kr": "Kohl's shares dropped 6.9%, reflecting cautious market sentiment heading into the final stretch of the holiday season. Retailer stock adjustments warrant close monitoring of future wholesale order patterns.",
+      "source": "MarketBeat",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcS1LS3JVYXNlbkRaUDUwdTJlQ045dHg0YUlGaHNxVGJaX0M5S2FlZndoMUtqd0dYc1lKR25qTDE0NkM1dXFCU2FLVlRDMGJ4aEpzR0Q4SW94TUd5Zkh2R2FUMGhmX2lxMmk0OHR3eGRWbExwdi1ZekJwd2pkZHpPMVVnTS14XzJsTmE0Z1JkRU0zTS1UMmItY0VjbTBxTWNDQmc?oc=5",
+      "ageHours": 7.763225
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Logistics & Supply Chain",
+      "category_en": "Delivery Network",
+      "date": "2026.12.07",
+      "title_kr": "Macy's, 개편된 delivery network 통해 연료 비용 절감 효과",
+      "title_en": "Macy’s Redesigned Delivery Network Is Blunting Fuel Costs",
+      "body_kr": "Macy's is successfully mitigating fuel cost pressures through a redesigned delivery network. Improved logistics efficiency helps protect retail margins and supports vendor collaboration.",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOHp6NzAyUjZsYTBGQ3pxeXVHckp0LW5nVjAzc2lUT3VKcUVPWFBDa0M4NTlfQ1ZveUhvMVJFS29JWHNtZXNGQjUzeFIzMllrTmp0UjE3bGt6alF0QjB3S3JWRHUwQ2gyWm5UZ0ZkN0tPQ3k0U245c0JsUjhGbzVnZ204V3pDNDZmNEd3WkNfSXdBSHg3aS0zN2FIQXdTa21oU29CbGdXenI0UQ?oc=5",
+      "ageHours": 353.2215311111111
+    }
+  ]
+}
