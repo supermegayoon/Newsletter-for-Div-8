@@ -228,7 +228,7 @@ ${JSON.stringify(raw)}
   });
 
   const j=await r.json();
-  if(!r.ok)throw new Error(j?.error?.message||`Gemini ${r.status}`);
+  if(!r.ok)throw Object.assign(new Error(j?.error?.message||`Gemini ${r.status}`), {status:r.status});
   return JSON.parse(stripFence(extractText(j)));
 }
 
@@ -282,11 +282,28 @@ function naturalEnglishPostProcess(value) {
   return value;
 }
 
+async function curateWithRetry(raw) {
+  if (!process.env.GEMINI_API_KEY) throw new Error("GEMINI_API_KEY missing");
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const items = await curate(raw);
+      if (!Array.isArray(items) || !items.length) throw new Error("Empty news response");
+      return items;
+    } catch (error) {
+      const permanent = error.status >= 400 && error.status < 500 && ![408,429].includes(error.status);
+      if (permanent || attempt === 3) throw error;
+      console.warn("[News] Retry after attempt", attempt, error.status || error.name);
+      await new Promise(resolve => setTimeout(resolve, 1000 * 2 ** (attempt - 1)));
+    }
+  }
+}
+
 async function buildFresh(){
   const settled=await Promise.allSettled(SEARCHES.map(fetchRss));
   const all=settled.flatMap(x=>x.status==="fulfilled"?x.value:[]);
   const raw=pool(dedupe(all));
-  const items=naturalEnglishPostProcess(await curate(raw));
+  if (!raw.length) throw new Error("No news sources available");
+  const items=naturalEnglishPostProcess(await curateWithRetry(raw));
 
   return {
     ok:true,
