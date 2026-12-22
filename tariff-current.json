@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "asOf": "2026-12-20T23:48:00.779Z",
+  "asOf": "2026-12-22T00:58:37.363Z",
   "basis": "APPAREL MODE: current effective duty treatment for qualifying apparel; FTA/preference base duty reflected.",
   "mode": "APPAREL",
   "refreshStatus": "VERIFIED",
@@ -56,8 +56,8 @@
           "rate": 10,
           "status": "CURRENT",
           "effectiveDate": "2026-07-23",
-          "noteKr": "강제노동 수입 금지 조치를 채택한 국가에 적용되는 10%",
-          "noteEn": "10% rate applicable to economies that have imposed a forced labor import prohibition"
+          "noteKr": "강제노동 수입 금지 조치를 채택하거나 ART 공약을 체결한 국가에 적용되는 10%",
+          "noteEn": "10% rate applicable to economies that have imposed a forced labor import prohibition or ART commitments"
         }
       ],
       "preference": {
@@ -105,7 +105,7 @@
           "rate": 10,
           "status": "CURRENT",
           "effectiveDate": "2026-07-23",
-          "noteKr": "상호무역협정(ART)을 통해 강제노동 수입 금지 공약을 체결한 국가에 적용되는 10%",
+          "noteKr": "상호무역협정(ART) 공약을 체결한 국가에 적용되는 10%",
           "noteEn": "10% rate applicable to economies with commitments under Agreements on Reciprocal Trade"
         }
       ],
