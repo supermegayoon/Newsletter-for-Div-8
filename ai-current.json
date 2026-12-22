@@ -1,80 +1,81 @@
 {
   "ok": true,
-  "asOf": "2026-12-22T00:58:50.128Z",
+  "asOf": "2026-12-22T01:13:44.742Z",
   "generatedDateKST": "2026-12-22",
   "schedule": "Mon-Fri 08:00 KST",
-  "refreshStatus": "VERIFIED",
+  "refreshStatus": "RULE_FALLBACK",
   "stale": false,
-  "provider": "Google Gemini",
-  "model": "gemini-3.5-flash-lite",
+  "provider": "Rule Fallback",
+  "model": null,
   "usesCompetitorIntelligence": true,
-  "competitorDateKST": "2026-12-21",
+  "competitorDateKST": "2026-12-22",
+  "fallbackReason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "insight": {
     "headline": {
-      "kr": "2026년 12월 22일 8담당 데일리 마켓 브리프: Holiday 막바지 traffic 집중 및 경쟁사 promotion 공세",
-      "en": "Dec 22, 2026 Team 8 Daily Market Brief: Peak Last-Minute Holiday Traffic & Aggressive Competitor Promotions"
+      "kr": "Kohl's, 주가 6.9% 하락하며 시장 변동성 직면",
+      "en": "Kohl's (NYSE:KSS) Shares Down 6.9% - What's Next?"
     },
     "summary": {
-      "kr": "NYC Macy's 매장과 Kohl's의 연장 영업 및 막바지 promotion으로 offline traffic이 집중되고 있으며, A&F의 브랜드 확장 및 경쟁사들의 공격적인 할인 공세가 이어지고 있습니다.",
-      "en": "Offline retail traffic surges at Macy's NYC and Kohl's via extended hours and last-minute promotions, while A&F eyes brand expansion amid aggressive competitor discounting."
+      "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
+      "en": "Today's brief combines buyer news and competitor intelligence across Kohl's, A&F/Hollister and Macy's. Team 8 should prioritize actionable signals in product, pricing, promotion and sourcing."
     },
     "tags": [
-      "#Team8Daily",
-      "#HolidayTraffic",
-      "#RetailStrategy",
-      "#CompetitorIntel"
+      "#BuyerNews",
+      "#Competitor",
+      "#Team8",
+      "#DailyBrief"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "막바지 쇼핑객 유치를 위해 영업시간을 연장하고 콜스 캐시 및 타겟 promotion을 집중 전개 중입니다. 경쟁사 Target의 디지털 보안 이슈 및 3040 여성 타겟 확장과 비교하여 자사몰의 신뢰도와 타겟 마케팅을 점검해야 합니다.",
-        "en": "Kohl's is extending store hours and offering Kohl's Cash to capture last-minute shoppers. Compared to Target's digital initiatives and 3040 female targeting, digital reliability and targeted curation remain critical."
+        "kr": "Target, Target, Target 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Target, Target, Target. Review the implications by buyer using the cited sources."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "과거 프리미엄 브랜드 Ruehl의 부활을 검토하며 포트폴리오 확장을 추진 중입니다. American Eagle과 Aritzia 등 경쟁사들이 틱톡 트렌드와 공격적인 Holiday promotion을 전개하는 것에 대응해 영 타겟 유연성이 필요합니다.",
-        "en": "A&F is exploring the revival of Ruehl for portfolio expansion. As competitors like American Eagle and Aritzia leverage TikTok trends and holiday promos, youth market agility is essential."
+        "kr": "American Eagle, American Eagle, American Eagle 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for American Eagle, American Eagle, American Eagle. Review the implications by buyer using the cited sources."
       },
       {
         "buyer": "Macy's",
-        "kr": "NYC store를 중심으로 관광객과 쇼핑객이 몰리며 offline traffic이 급증했고, 재편된 물류 네트워크로 비용 절감 효과를 거두고 있습니다. Nordstrom과 JCPenney의 대규모 할인 공세 속에서 margin 방어가 중요합니다.",
-        "en": "Macy's sees surging offline traffic in NYC stores alongside logistics cost savings from its redesigned delivery network. Amid deep discounts by Nordstrom and JCPenney, margin defense is vital."
+        "kr": "Nordstrom, Nordstrom, Nordstrom 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Nordstrom, Nordstrom, Nordstrom. Review the implications by buyer using the cited sources."
       }
     ],
     "opportunities": [
       {
-        "kr": "마지막 남은 Holiday 시즌을 겨냥한 긴급 재고 소진 및 단기 promotion 아이템 제안",
-        "en": "Propose urgent inventory clearance and short-term promotional items targeting the final stretch of the holiday season"
+        "kr": "Target의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+        "en": "Use this Target signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
       },
       {
-        "kr": "경쟁사의 공격적인 연말 쿠폰 및 할인 공세에 대응하는 가성비 높은 기프트 상품군 강화",
-        "en": "Strengthen cost-effective gifting assortments to counter aggressive year-end coupon and discount pushes by competitors"
+        "kr": "American Eagle의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+        "en": "Use this American Eagle signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
       },
       {
-        "kr": "offline store traffic 집중 매장을 위한 신속한 reorder 및 물류 대응 체계 구축",
-        "en": "Establish swift reorder and logistics response systems for stores experiencing high offline retail traffic concentrations"
+        "kr": "Nordstrom의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+        "en": "Use this Nordstrom signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "연말 막바지 경쟁 격화로 인한 margin 압박 및 경쟁사들의 대규모 할인 쿠폰 공세에 따른 가격 경쟁 심화",
-      "en": "Margin compression from intense year-end closing competition and heightened pricing pressure due to aggressive competitor couponing"
+      "kr": "일부 signal은 빠르게 변할 수 있으므로 source 원문 및 buyer 반응을 함께 확인해야 합니다.",
+      "en": "Some signals can change quickly, so validate source articles and buyer reactions before decisions."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "Kohl's 및 Macy's의 마지막 Holiday 영업 연장 및 promotion에 맞춘 단기 출고 일정 점검",
-        "en": "Review short-term shipment schedules aligned with Kohl's and Macy's extended holiday hours and promotions"
+        "kr": "오늘자 Buyer News와 competitor source 중 영업 제안으로 연결 가능한 1~2개 signal을 팀별로 선정합니다.",
+        "en": "Select 1-2 actionable buyer/competitor signals for each sales team."
       },
       {
         "owner": "Team 8",
-        "kr": "A&F 및 주요 경쟁사들의 Holiday 성과 및 category 확장 동향 모니터링 강화",
-        "en": "Strengthen monitoring of holiday performance and category expansion trends from A&F and key competitors"
+        "kr": "가격, product, promotion 관점에서 buyer별 차별화 제안 가능성을 검토합니다.",
+        "en": "Review differentiated proposals by buyer across pricing, product and promotion."
       },
       {
         "owner": "Team 8",
-        "kr": "환율(USD/KRW 1,342원 대) 변동성을 반영한 원가 및 바이어별 margin 구조 재점검",
-        "en": "Re-verify product costs and buyer-specific margin structures reflecting USD/KRW exchange rate fluctuations"
+        "kr": "중요 signal은 다음 개발 및 costing 논의에 반영할 수 있도록 source와 함께 공유합니다.",
+        "en": "Share important signals with sources for upcoming development and costing discussions."
       }
     ]
   }
