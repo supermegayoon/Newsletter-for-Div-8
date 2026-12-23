@@ -1,80 +1,81 @@
 {
   "ok": true,
-  "asOf": "2026-12-22T23:00:57.847Z",
+  "asOf": "2026-12-23T08:26:34.701Z",
   "generatedDateKST": "2026-12-23",
   "schedule": "Mon-Fri 08:00 KST",
-  "refreshStatus": "VERIFIED",
+  "refreshStatus": "RULE_FALLBACK",
   "stale": false,
-  "provider": "Google Gemini",
-  "model": "gemini-3.5-flash-lite",
+  "provider": "Rule Fallback",
+  "model": null,
   "usesCompetitorIntelligence": true,
   "competitorDateKST": "2026-12-23",
+  "fallbackReason": "Expected ',' or ']' after array element in JSON at position 1755 (line 1 column 1756)",
   "insight": {
     "headline": {
-      "kr": "2026년 12월 23일 8담당 데일리 마켓 브리프: 연말 라스트마일 쇼핑 traffic 급증 및 주요 바이어 리스크 대응",
-      "en": "Dec 23, 2026 Team 8 Daily Market Brief: Surge in Holiday Last-Mile Traffic and Key Buyer Risk Management"
+      "kr": "Kohl's와 Capital One, 신용카드 수수료 관련 class action 소송 직면",
+      "en": "Kohl’s, Capital One Hit With Class Action Over Deceptive Credit Card Fees"
     },
     "summary": {
-      "kr": "뉴욕 offline 매장의 연말 쇼핑객 급증으로 실속형 sell-through가 개선되는 가운데, Kohl's와 Ann Taylor 등 주요 브랜드의 신용카드 수수료 및 허위 할인 관련 집단소송 리스크가 부각되고 있습니다. 8담당은 연말 마지막 재고 소진 promotion과 가격 투명성 점검을 병행해야 합니다.",
-      "en": "As heavy holiday shopping traffic boosts offline sell-through in NYC, class action risks regarding credit card fees and deceptive markdowns at Kohl's and Ann Taylor are emerging. Team 8 must balance year-end inventory clearance promotions with strict pricing transparency audits."
+      "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
+      "en": "Today's brief combines buyer news and competitor intelligence across Kohl's, A&F/Hollister and Macy's. Team 8 should prioritize actionable signals in product, pricing, promotion and sourcing."
     },
     "tags": [
-      "#Kohl's",
-      "#ANF",
-      "#Macys",
-      "#HolidayTraffic"
+      "#BuyerNews",
+      "#Competitor",
+      "#Team8",
+      "#DailyBrief"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "주가 하락 및 Capital One과의 신용카드 수수료 관련 집단소송에 직면했으나, 연말 막바지 쇼핑객을 겨냥한 무료 콜스 캐시 배포 및 promotion 강화로 재고 회전율을 높이고 있습니다.",
-        "en": "Facing stock declines and a class action with Capital One over credit card fees, Kohl's is accelerating inventory turnover by distributing free Kohl's Cash and stepping up last-minute holiday promotions."
+        "kr": "타겟 등 주요 경쟁사들은 Holiday 시즌 쇼핑 수요 공략과 AI 기반의 상품 차별화 전략에 집중하고 있습니다.",
+        "en": "Key competitors like Target are focusing on holiday shopping demand capture and AI-driven merchandising differentiation."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "과거 프리미엄 브랜드인 Ruehl의 부활을 추진하며 브랜드 포트폴리오 다각화와 category 확장에 집중하고 있습니다.",
-        "en": "Focusing on brand portfolio diversification and category expansion by reviving its former premium concept brand, Ruehl."
+        "kr": "아메리칸 이글, 아리치아, 어반 아웃피터스 등 주요 경쟁사들이 매장 확장 및 경영진 영입을 통해 시장 지배력을 강화하고 있습니다.",
+        "en": "Key competitors like American Eagle, Aritzia, and Urban Outfitters are expanding footprints and strengthening leadership."
       },
       {
         "buyer": "Macy's",
-        "kr": "뉴욕 등 주요 offline store에 연말 Holiday 무드를 즐기려는 관광객과 쇼핑객이 몰리며 매장 traffic이 크게 증가하고 있습니다.",
-        "en": "Experiencing a significant surge in store traffic as tourists and shoppers flood major offline stores in NYC chasing holiday cheer."
+        "kr": "노드스트롬 등 백화점 및 offline 경쟁사들이 신규 매장 오픈과 Holiday 쇼핑 수요 흡수에 주력하고 있습니다.",
+        "en": "Department store competitors like Nordstrom are focusing on new store openings and capturing holiday shopping demand."
       }
     ],
     "opportunities": [
       {
-        "kr": "Macy's를 비롯한 offline 매장의 연말 traffic 급증 추세에 맞춰 잔여 겨울 시즌 상품의 매장 내 노출과 판매 회전을 가속화합니다.",
-        "en": "Accelerate in-store visibility and sales velocity for remaining winter seasonal items in line with surging year-end traffic at Macy's and other brick-and-mortar stores."
+        "kr": "연말 재고 소진을 위한 추가 할인 및 옴니채널 마케팅을 강화해야 합니다.",
+        "en": "Strengthen end-of-year clearance discounts and omni-channel marketing."
       },
       {
-        "kr": "A&F의 브랜드 확장 전략을 벤치마킹하여 당사 주력 category의 차별화된 디자인과 독점 상품 sourcing 경쟁력을 높입니다.",
-        "en": "Benchmark A&F's brand expansion strategy to enhance differentiated design and exclusive sourcing competitiveness for core categories."
+        "kr": "당사 언더웨어 및 라운지웨어 category의 매장 내 노출과 promotion을 강화해야 합니다.",
+        "en": "Boost in-store visibility and promotions for our underwear and loungewear categories."
       },
       {
-        "kr": "Target 등 경쟁사의 라스트마일 마케팅에 대응하여 연말 배송 및 픽업 서비스를 연계한 promotion을 제안합니다.",
-        "en": "Propose promotional campaigns tied to year-end delivery and pickup services in response to competitors' last-mile marketing."
+        "kr": "당사 오프프라이스 및 promotion 전략을 재정비하여 고객 이탈을 방지해야 합니다.",
+        "en": "Realign off-price and promotional strategies to prevent customer attrition."
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "Kohl's와 Ann Taylor 등 주요 바이어 및 경쟁사들의 가격 표기 및 금융 수수료 관련 법적 리스크가 대두되고 있어 당사의 promotion 및 가격 검토가 필요합니다.",
-      "en": "Emerging legal risks regarding pricing disclosures and financial fees among key buyers and competitors require careful audit of our own promotions and pricing terms."
+      "kr": "일부 signal은 빠르게 변할 수 있으므로 source 원문 및 buyer 반응을 함께 확인해야 합니다.",
+      "en": "Some signals can change quickly, so validate source articles and buyer reactions before decisions."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "연말 마지막 주말 및 Holiday 시즌 대비 잔여 재고 소진을 위한 추가 마크다운 및 promotion 실행 계획을 점검한다.",
-        "en": "Review action plans for additional markdowns and promotions to clear remaining inventory ahead of the final holiday weekend."
+        "kr": "오늘자 Buyer News와 competitor source 중 영업 제안으로 연결 가능한 1~2개 signal을 팀별로 선정합니다.",
+        "en": "Select 1-2 actionable buyer/competitor signals for each sales team."
       },
       {
         "owner": "Team 8",
-        "kr": "경쟁사의 허위 할인 및 가격 관련 소송 사례를 반면교사 삼아 당사의 할인율 표기 및 가격 정책의 투명성을 자체 점검한다.",
-        "en": "Audit the transparency of our discount labeling and pricing policies, learning from competitors' pricing-related litigation cases."
+        "kr": "가격, product, promotion 관점에서 buyer별 차별화 제안 가능성을 검토합니다.",
+        "en": "Review differentiated proposals by buyer across pricing, product and promotion."
       },
       {
         "owner": "Team 8",
-        "kr": "주요 바이어별 offline traffic 및 재고 소진 현황을 모니터링하고 내년도 초반 물량 공급 일정을 조율한다.",
-        "en": "Monitor offline traffic and inventory clearance status by major buyer, and coordinate early-year production delivery schedules."
+        "kr": "중요 signal은 다음 개발 및 costing 논의에 반영할 수 있도록 source와 함께 공유합니다.",
+        "en": "Share important signals with sources for upcoming development and costing discussions."
       }
     ]
   }
