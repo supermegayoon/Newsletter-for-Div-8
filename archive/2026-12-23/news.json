@@ -1,0 +1,86 @@
+{
+  "ok": true,
+  "asOf": "2026-12-22T23:00:30.742Z",
+  "generatedDateKST": "2026-12-23",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 2,
+    "within7d": 5,
+    "total": 5,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Credit/Legal",
+      "category_en": "Legal & Finance",
+      "date": "2026.12.21",
+      "title_kr": "Kohl's와 Capital One, 신용카드 수수료 관련 class action 소송 직면",
+      "title_en": "Kohl’s, Capital One Hit With Class Action Over Deceptive Credit Card Fees",
+      "body_kr": "Kohl's가 Capital One과 함께 기만적인 신용카드 수수료 혐의로 class action 소송을 당했습니다. retail 업계의 소비자 금융 및 Partnership 리스크 모니터링에 참고해야 합니다.",
+      "body_en": "Kohl's and Capital One face a class action lawsuit over deceptive credit card fees. Vendors should monitor consumer finance and partnership risks in retail.",
+      "source": "Top Class Actions",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNWdUVi04S1FnU0lpRGxNb2VyZUZIVFRoXzQwaV82SjRBN1l5UmsxaWpwVHBXYVdrYjNuUDVUTVgtMmJsenJhREVVWWJUbGV4ZFEta1FkWm04QlVGdGpPazNveG9qZmcxZU14V0daLWszeFVDTjU1RW9Xdm5faU9kLS02NHgxOFEyU0QyQ0pqSEtHc1ZBRU9ERVJzXzRHLXpzRHhYcWRSZDlqTDZ3cjZtSndWdXl0eFdrWVpZNk85Tk8?oc=5",
+      "ageHours": 25.440229444444444
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Stock/Market",
+      "category_en": "Earnings & Market",
+      "date": "2026.12.21",
+      "title_kr": "Kohl's 주가 6.9% 하락, 향후 전망에 시장 이목 집중",
+      "title_en": "Kohl's (NYSE:KSS) Shares Down 6.9% - What's Next?",
+      "body_kr": "Kohl's의 주가가 최근 6.9% 하락하며 투자자들의 우려를 낳고 있습니다. 연말 Holiday season 실적과 재고 소진 속도가 향후 주가 반등의 핵심 변수가 될 것입니다.",
+      "body_en": "Kohl's shares dropped 6.9%, raising market concerns. Holiday season sales and inventory clearance will dictate future stock momentum.",
+      "source": "MarketBeat",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcS1LS3JVYXNlbkRaUDUwdTJlQ045dHg0YUlGaHNxVGJaX0M5S2FlZndoMUtqd0dYc1lKR25qTDE0NkM1dXFCU2FLVlRDMGJ4aEpzR0Q4SW94TUd5Zkh2R2FUMGhmX2lxMmk0OHR3eGRWbExwdi1ZekJwd2pkZHpPMVVnTS14XzJsTmE0Z1JkRU0zTS1UMmItY0VjbTBxTWNDQmc?oc=5",
+      "ageHours": 29.548563055555555
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Store Traffic",
+      "category_en": "Stores & Traffic",
+      "date": "2026.12.19",
+      "title_kr": "Macy's 등 NYC 주요 store, Holiday shopping 열기로 관광객 인파 급증",
+      "title_en": "Exclusive | NYC stores swamped by tourists chasing holiday cheer: ‘This is not normal’",
+      "body_kr": "뉴욕의 주요 offline store들이 연말 Holiday cheer를 즐기려는 관광객들로 북새통을 이루고 있습니다. 연말 대목 retail traffic 집중 현상이 현장 sell-through에 긍정적인 영향을 미치고 있습니다.",
+      "body_en": "NYC offline stores are swamped by tourists chasing holiday cheer, driving heavy retail traffic. This surge positively impacts end-of-year sell-through.",
+      "source": "New York Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbW1haHFYOWNPMFRuMEtwckhQcjhRVzBpR0FXRVpFQzVfV2FFdFM3eXRHWHZjSWE5SHlGUFNkSmV6WU96elZBU2x5dXoyQS1wdjRRc2JuSVNnYmlOUnRHbTk2UkYzeDFYYXNqZ1dEaG5UamY2dmNBV2Zwa1dUdjV2dzJmSzVuam5td251eHBjOWRsUGFNcVNHZHFxSktjS0ZpOXc?oc=5",
+      "ageHours": 82.99021194444444
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Promotion",
+      "category_en": "Promotion & Retail",
+      "date": "2026.12.17",
+      "title_kr": "Kohl's, last-minute holiday shopper 공략 위한 promotion 강화",
+      "title_en": "Kohl’s makes bid for last-minute holiday shoppers",
+      "body_kr": "Kohl's가 연말 시즌 막바지 쇼핑객들을 사로잡기 위해 promotion과 merchandise 배치를 강화했습니다. 남은 Holiday season 동안 재고 회전율을 높이는 전략입니다.",
+      "body_en": "Kohl's is stepping up promotions and merchandise placement to capture last-minute holiday shoppers. This strategy aims to accelerate inventory turnover.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0g1NUZOR21WWjNsSENyMUowZmlFMU4tdmU2cndpTTFoZkh6ZjFZMnRmdXl6ZDNZU2l4MkRFaUZqRlgxbDJHaVFlM2lmV3p5bGxicnJFc3BTd3ZPc1lkdjdaRlpxRWYzUHdSSjJzY1hYcXU4eVdHR25UcDYzYWxhLURUMjdXZ1JnNktSVjFhNkZuMXY0djRtRGVLcw?oc=5",
+      "ageHours": 126.37022944444445
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Brand Expansion",
+      "category_en": "Brand Strategy",
+      "date": "2026.12.16",
+      "title_kr": "Abercrombie & Fitch, 과거 인기 브랜드 Ruehl 부활 추진",
+      "title_en": "Abercrombie & Fitch brings back Ruehl",
+      "body_kr": "Abercrombie & Fitch가 과거 프리미엄 컨셉의 Ruehl 브랜드를 다시 선보일 계획입니다. 새로운 brand 포트폴리오 확장을 통해 추가적인 category 성장을 도모하고 있습니다.",
+      "body_en": "Abercrombie & Fitch is bringing back its former premium brand Ruehl. This expansion aims to drive additional category growth through brand portfolio diversification.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGNzaEFtLUVXUWY0SlkxWnlWMklWNXRPd0djemp5NkJ4a0dyTWhiV2xUV3g2N2hmb0MxcTRCeDY5SnRRT3hhVWRhQTRMcHdTVXhpV3Y0VkhaNTB4TmkxOTd6WE1IakRmZG9oRlZJZmpRY25rWHppY2p2bFJzV0ZDenlSUWdSSjJWOTdoZw?oc=5",
+      "ageHours": 150.72518194444444
+    }
+  ]
+}
