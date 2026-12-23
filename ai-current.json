@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "asOf": "2026-12-23T08:26:34.701Z",
+  "asOf": "2026-12-23T08:32:23.557Z",
   "generatedDateKST": "2026-12-23",
   "schedule": "Mon-Fri 08:00 KST",
   "refreshStatus": "RULE_FALLBACK",
@@ -9,7 +9,7 @@
   "model": null,
   "usesCompetitorIntelligence": true,
   "competitorDateKST": "2026-12-23",
-  "fallbackReason": "Expected ',' or ']' after array element in JSON at position 1755 (line 1 column 1756)",
+  "fallbackReason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "insight": {
     "headline": {
       "kr": "Kohl's와 Capital One, 신용카드 수수료 관련 class action 소송 직면",
