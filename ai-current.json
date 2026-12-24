@@ -1,80 +1,80 @@
 {
   "ok": true,
-  "asOf": "2026-12-23T23:00:54.083Z",
-  "generatedDateKST": "2026-12-24",
+  "asOf": "2026-12-24T23:01:00.022Z",
+  "generatedDateKST": "2026-12-25",
   "schedule": "Mon-Fri 08:00 KST",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "provider": "Google Gemini",
   "model": "gemini-3.5-flash-lite",
   "usesCompetitorIntelligence": true,
-  "competitorDateKST": "2026-12-24",
+  "competitorDateKST": "2026-12-25",
   "insight": {
     "headline": {
-      "kr": "2026년 12월 24일 8담당 데일리 마켓 브리프: 연말 라스트미닛 쇼핑 및 A&F 헤리티지 브랜드 부활 주목",
-      "en": "Team 8 Daily Market Brief - Dec 24, 2026: Focus on Last-Minute Holiday Shopping & A&F Heritage Brand Revival"
+      "kr": "2026년 12월 25일 8담당 데일리 마켓 브리프: Holiday 시즌 말기 promotion 격화 및 주요 바이어 리스크 대응",
+      "en": "Dec 25, 2026 Team 8 Daily Market Brief: Intensified Late-Holiday Promotions & Key Buyer Risk Management"
     },
     "summary": {
-      "kr": "메이시스와 콜스가 크리스마스 막바지 기프트 세일과 promotion을 전개하며 재고 회전에 주력하고 있으며, A&F는 룰(Ruehl) 브랜드를 부활시키며 포트폴리오를 확장하고 있습니다. 유가 하락 및 환율 변동 속에 연말 최종 sell-through 분석과 내년 초 reorder 대응이 필수적입니다.",
-      "en": "Macy's and Kohl's are driving late-season holiday promotions to accelerate inventory sell-through, while A&F expands its portfolio by reviving the Ruehl brand. Amid crude price drops and FX shifts, analyzing final holiday sell-through and aligning early-year reorders is critical."
+      "kr": "크리스마스 및 연말 Holiday 시즌 막바지 소매 경쟁이 최고조에 달한 가운데, Kohl's와 Macy's 등 주요 바이어들이 재고 소진과 실적 반등을 위한 promotion에 총력을 기울이고 있습니다. 경쟁사인 Target, Nordstrom 등의 공세 속에서 당사는 철저한 재고 운영 및 리스크 관리가 필요합니다.",
+      "en": "As late-holiday retail competition peaks around Christmas, major buyers like Kohl's and Macy's are aggressively pushing promotions for inventory clearance and earnings rebounds. Amid competitor offensives from Target and Nordstrom, Team 8 must execute rigorous inventory operations and risk monitoring."
     },
     "tags": [
       "#Team8Daily",
-      "#HolidaySellThrough",
-      "#AbercrombieAndFitch",
-      "#RetailStrategy"
+      "#HolidayRetail",
+      "#KohlsTurnaround",
+      "#ApparelSourcing"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "신용카드 수수료 관련 집단 소송 리스크 속에서도 타겟 및 JCPenney의 할인 공세에 맞서 크리스마스 막판 promotion을 강화하고 있습니다.",
-        "en": "Facing class-action risks over credit card fees, Kohl's is stepping up late-season holiday promotions to counter discount pushes from Target and JCPenney."
+        "kr": "2027년 sales growth 회복을 위한 턴어라운드를 추진 중이나, 신용카드 수수료 관련 class action 피소 등 법적·재무적 리스크가 존재합니다. Target 등과의 아동복 및 연말 세일 경쟁에 대응하여 베이직 및 키즈 라인업의 재고·reorder 관리가 시급합니다.",
+        "en": "Kohl's is driving a turnaround for 2027 sales growth but faces legal and financial risks including a class action over credit card fees. Amid kids' wear and year-end sale competition with Target, close monitoring of basic and kids' inventory/reorders is urgent."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "과거 프리미엄 라벨인 룰(Ruehl) 브랜드를 재런칭하며 브랜드 포트폴리오 확장을 추진 중이며, 아메리칸이글 등 경쟁사의 offline 확장세에 대응하고 있습니다.",
-        "en": "A&F is expanding its portfolio by reviving its heritage label Ruehl, countering offline store expansions from key competitors like American Eagle."
+        "kr": "17년 만의 프리미엄 브랜드 Ruehl 부활 예고 및 탄탄한 컴프(comps)를 기록하며 캐주얼 시장 모멘텀을 주도하고 있습니다. American Eagle, Aritzia 등과의 치열한 경쟁 속에서 프리미엄 Sourcing 및 트렌드 상품 전개 전략을 벤치마킹해야 합니다.",
+        "en": "A&F is leading casual market momentum by announcing the revival of the premium brand Ruehl after 17 years alongside robust comps. Amid fierce competition with American Eagle and Aritzia, we must benchmark premium sourcing and trendy product deployment strategies."
       },
       {
         "buyer": "Macy's",
-        "kr": "Last Minute Gift Sale를 통해 인기 브랜드와 기프트 category 판매를 극대화하고 있으며, 노드스트롬 등의 공세에 대응해 고객 편의를 점검해야 합니다.",
-        "en": "Macy's is maximizing sales via its Last Minute Gift Sale focusing on gift categories, while monitoring competitor promotional moves from Nordstrom."
+        "kr": "Last Minute Gift Sale을 전개하며 연말 최종 수요를 공략 중이나, Nordstrom의 최대 80% 클리어런스 세일 및 라스트미닛 마케팅 공세에 직면해 있습니다. 온offline sell-through 추이를 면밀히 추적해야 합니다.",
+        "en": "Macy's is targeting final holiday demand via its Last Minute Gift Sale but faces aggressive last-minute marketing and up to 80% clearance sales from Nordstrom. Close tracking of omni-channel sell-through trends is required."
       }
     ],
     "opportunities": [
       {
-        "kr": "연말 라스트미닛 쇼핑 수요를 반영한 인기 기프트 품목 및 액세서리 중심의 신속한 reorder 및 체이스 물량 확보",
-        "en": "Secure rapid reorders and chase quantities focusing on popular gift items and accessories reflecting late-season holiday demand."
+        "kr": "Target 및 Kohl's의 아동복 및 기본 의류 번들 수요 확대에 발맞춰 키즈 레깅스 및 베이직 아이템의 신속한 reorder 제안",
+        "en": "Propose prompt reorders for kids' leggings and basic items aligned with expanding bundle demand at Target and Kohl's."
       },
       {
-        "kr": "A&F의 헤리티지 브랜드 부활 및 포트폴리오 확장에 발맞춘 데님 및 캐주얼웨어 신규 제안 기회 모색",
-        "en": "Explore new denim and casualwear product proposals aligned with A&F's heritage brand revival and portfolio expansion."
+        "kr": "A&F의 프리미엄 라인업 확장(Ruehl 부활) 트렌드에 착안한 고부가가치 프리미엄 캐주얼 merchandise sourcing 제안",
+        "en": "Propose high-margin premium casual merchandise sourcing inspired by A&F's premium lineup expansion (Ruehl revival)."
       },
       {
-        "kr": "주요 백화점 채널의 연말 sell-through 데이터 분석을 통한 내년 1분기 S/S 시즌 물량 선제적 조율",
-        "en": "Proactively adjust Q1 S/S season volumes through year-end sell-through data analysis across major department store channels."
+        "kr": "Macy's 및 Nordstrom의 Holiday 시즌 막바지 옴니채널 판매 성과를 분석하여 2027년 초기 spring merchandise 기획에 반영",
+        "en": "Analyze late holiday omni-channel sales performance from Macy's and Nordstrom to feed into early Spring 2027 merchandise planning."
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "콜스의 법적 리스크 및 경쟁사들의 공격적인 연말 할인 공세로 인한 margin 압박 및 재고 회전 변동성 잠재",
-      "en": "Potential margin pressure and inventory turnover volatility driven by Kohl's legal risks and aggressive year-end discounting by competitors."
+      "kr": "Kohl's의 신용카드 수수료 관련 소송 및 일부 백화점·모회사(Ann Taylor 관련 보도 등)의 재무적 불확실성 상존, 경쟁사들의 공격적 연말 클리어런스로 인한 margin 압박 우려",
+      "en": "Persistent financial and legal uncertainties surrounding Kohl's credit card litigation and broader retail/parent company reports (Ann Taylor), coupled with margin compression risks from aggressive competitor holiday clearance."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "주요 바이어별 연말 Holiday sell-through 결과 집계 및 category별 재고 소진 현황 파악",
-        "en": "Compile year-end holiday sell-through results by buyer and assess category-level inventory clearance status."
+        "kr": "Kohl's 및 Macy's의 Holiday 시즌 말기 sell-through 데이터를 실시간으로 파악하고 잔여 재고 소진 계획 점검",
+        "en": "Real-time tracking of Kohl's and Macy's late-holiday sell-through data and review of remaining inventory clearance plans."
       },
       {
         "owner": "Team 8",
-        "kr": "경쟁사(Target, JCPenney, American Eagle 등) promotion 동향 비교 분석 및 당사 대응 전략 수립",
-        "en": "Analyze competitor promotional trends (Target, JCPenney, American Eagle, etc.) and establish counter-strategies."
+        "kr": "A&F 및 주요 캐주얼 경쟁사들의 프리미엄화 및 소셜 트렌드 대응 전략을 분석하여 8담당 바이어별 제안서 보완",
+        "en": "Analyze premiumization and social trend response strategies of A&F and casual competitors to refine Team 8 buyer proposals."
       },
       {
         "owner": "Team 8",
-        "kr": "환율(USD/KRW 1,337원대) 및 원자재(면화·유가) 변동에 따른 원가 및 margin 영향 점검",
-        "en": "Review cost and margin impacts resulting from fluctuations in exchange rates (USD/KRW ~1,337) and raw materials (cotton, crude oil)."
+        "kr": "USD/KRW 환율(1,332.98원) 및 원자재(면화, 유가) 변동성에 따른 원가 구조 점검 및 2027년 상반기 오더 대비태세 확립",
+        "en": "Review cost structures against USD/KRW exchange rates (1,332.98) and commodity volatility (cotton, oil) to secure readiness for 1H 2027 orders."
       }
     ]
   }
