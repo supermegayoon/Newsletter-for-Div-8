@@ -1,18 +1,18 @@
 {
   "ok": true,
   "status": "PUBLISHED",
-  "issueDateKST": "2026-12-24",
-  "issueNumber": 87,
-  "issueLabel": "제87호",
+  "issueDateKST": "2026-12-25",
+  "issueNumber": 88,
+  "issueLabel": "제88호",
   "schedule": "Mon-Fri 08:00 KST",
-  "publishedAt": "2026-12-23T23:00:55.522Z",
-  "previousIssueDateKST": "2026-12-23",
+  "publishedAt": "2026-12-24T23:01:01.214Z",
+  "previousIssueDateKST": "2026-12-24",
   "components": {
-    "marketDateKST": "2026-12-24",
-    "marketDataDate": "2026-12-23",
-    "newsDateKST": "2026-12-24",
-    "competitorDateKST": "2026-12-24",
-    "aiDateKST": "2026-12-24",
+    "marketDateKST": "2026-12-25",
+    "marketDataDate": "2026-12-24",
+    "newsDateKST": "2026-12-25",
+    "competitorDateKST": "2026-12-25",
+    "aiDateKST": "2026-12-25",
     "aiUsesCompetitorIntelligence": true
   }
 }
