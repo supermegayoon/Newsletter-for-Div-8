@@ -2,9 +2,9 @@
   "ok": true,
   "source": "Yahoo Finance daily snapshot",
   "schedule": "08:00 KST",
-  "snapshotDateKST": "2026-12-25",
+  "snapshotDateKST": "2026-12-28",
   "marketDataDate": "2026-12-24",
-  "updatedAt": "2026-12-24T23:00:21.444Z",
+  "updatedAt": "2026-12-27T23:00:20.518Z",
   "status": "success",
   "data": {
     "KSS": {
@@ -45,14 +45,14 @@
     },
     "KRW=X": {
       "symbol": "KRW=X",
-      "price": 1332.97998046875,
-      "previousClose": 1336.3299560546875,
-      "changePct": -0.25068476320233046,
-      "dataDate": "2026-12-23",
+      "price": 1333.1500244140625,
+      "previousClose": 1336.25,
+      "changePct": -0.23199068931244152,
+      "dataDate": "2026-12-27",
       "currency": "KRW",
       "exchangeName": "CCY",
       "marketState": null,
-      "regularMarketTime": 1798152523,
+      "regularMarketTime": 1798411772,
       "shortName": "USD/KRW"
     },
     "CTZ26.NYB": {
@@ -69,9 +69,9 @@
     },
     "CL=F": {
       "symbol": "CL=F",
-      "price": 80.93000030517578,
+      "price": 80.62999725341797,
       "previousClose": 81.29000091552734,
-      "changePct": -0.4428596460783139,
+      "changePct": -0.8119124796113841,
       "dataDate": "2026-12-24",
       "currency": "USD",
       "exchangeName": "NYM",
@@ -81,9 +81,9 @@
     },
     "BZ=F": {
       "symbol": "BZ=F",
-      "price": 88.22000122070312,
+      "price": 87.94000244140625,
       "previousClose": 90.6500015258789,
-      "changePct": -2.6806401150275336,
+      "changePct": -2.989519072097314,
       "dataDate": "2026-12-24",
       "currency": "USD",
       "exchangeName": "NYM",
