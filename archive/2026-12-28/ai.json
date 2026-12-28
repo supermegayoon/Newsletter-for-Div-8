@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "asOf": "2026-12-27T23:00:53.572Z",
+  "generatedDateKST": "2026-12-28",
+  "schedule": "Mon-Fri 08:00 KST",
+  "refreshStatus": "RULE_FALLBACK",
+  "stale": false,
+  "provider": "Rule Fallback",
+  "model": null,
+  "usesCompetitorIntelligence": true,
+  "competitorDateKST": "2026-12-28",
+  "fallbackReason": "Unexpected non-whitespace character after JSON at position 2040 (line 1 column 2041)",
+  "insight": {
+    "headline": {
+      "kr": "Macy's, Talbot's 등 주요 retail러들이 Holiday 시즌 이후 본격적인 재고 소진을 위한 After-Christmas Sale에 돌입했습니다.",
+      "en": "Macy's and Talbots Launch After-Christmas Sales to Clear Holiday Inventory"
+    },
+    "summary": {
+      "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
+      "en": "Today's brief combines buyer news and competitor intelligence across Kohl's, A&F/Hollister and Macy's. Team 8 should prioritize actionable signals in product, pricing, promotion and sourcing."
+    },
+    "tags": [
+      "#BuyerNews",
+      "#Competitor",
+      "#Team8",
+      "#DailyBrief"
+    ],
+    "buyerInsights": [
+      {
+        "buyer": "Kohl's",
+        "kr": "주요 경쟁사인 Target과 Macy's를 중심으로 Boxing Week 및 연말 대규모 할인 행사가 집중되고 있어 가격 경쟁 압박이 가중되고 있습니다.",
+        "en": "Intense Boxing Week and year-end promotional sales from key competitors like Target and Macy's are increasing pricing pressure."
+      },
+      {
+        "buyer": "A&F / Hollister",
+        "kr": "Aritzia, Anthropologie, American Eagle 등 핵심 경쟁사들이 연말 시즌 최대 75~84%에 달하는 공격적인 할인 공세를 펼치고 있습니다.",
+        "en": "Core competitors such as Aritzia, Anthropologie, and American Eagle are running aggressive year-end clearance discounts reaching up to 75-84%."
+      },
+      {
+        "buyer": "Macy's",
+        "kr": "Nordstrom과 Dillard's 등 주요 백화점 경쟁사들이 연말 시즌오프 세일(최대 80~84% 할인)을 전개하며 공격적인 고객 유치에 나서고 있습니다.",
+        "en": "Major department store competitors like Nordstrom and Dillard's are launching aggressive year-end clearance sales (up to 80-84% off)."
+      }
+    ],
+    "opportunities": [
+      {
+        "kr": "연말 잔여 재고 소진을 위한 online 중심의 추가 가격 인하 및 기프트 카드 promotion 검토",
+        "en": "Consider online-focused additional markdowns and gift card promotions to clear end-of-year inventory."
+      },
+      {
+        "kr": "A&F의 주력 데님 및 Holiday 컬렉션에 대한 시그니처 promotion 탄력 유지",
+        "en": "Maintain momentum for Aritzia/A&F signature promotions on core denim and holiday collections."
+      },
+      {
+        "kr": "Macy's 단독 브랜드 및 뷰티/의류 번들 promotion을 통한 차별화된 혜택 부각",
+        "en": "Highlight differentiated benefits through Macy's exclusive brands and beauty/apparel bundle promotions."
+      }
+    ],
+    "risk": {
+      "level": "MEDIUM",
+      "kr": "일부 signal은 빠르게 변할 수 있으므로 source 원문 및 buyer 반응을 함께 확인해야 합니다.",
+      "en": "Some signals can change quickly, so validate source articles and buyer reactions before decisions."
+    },
+    "actions": [
+      {
+        "owner": "Team 8",
+        "kr": "오늘자 Buyer News와 competitor source 중 영업 제안으로 연결 가능한 1~2개 signal을 팀별로 선정합니다.",
+        "en": "Select 1-2 actionable buyer/competitor signals for each sales team."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "가격, product, promotion 관점에서 buyer별 차별화 제안 가능성을 검토합니다.",
+        "en": "Review differentiated proposals by buyer across pricing, product and promotion."
+      },
+      {
+        "owner": "Team 8",
+        "kr": "중요 signal은 다음 개발 및 costing 논의에 반영할 수 있도록 source와 함께 공유합니다.",
+        "en": "Share important signals with sources for upcoming development and costing discussions."
+      }
+    ]
+  }
+}
