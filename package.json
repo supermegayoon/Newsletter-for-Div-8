@@ -1,0 +1,9 @@
+{
+  "name": "newsletter-for-div-8",
+  "version": "1.0.0",
+  "private": true,
+  "description": "8담당 Daily Market Brief — Vercel cron background support",
+  "dependencies": {
+    "@vercel/functions": "3.10.5"
+  }
+}
