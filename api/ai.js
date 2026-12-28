@@ -46,6 +46,41 @@ function ruleInsight(body,competitors,reason){
  };
  return post(insight);
 }
+
+/** Recover the first complete JSON value when Gemini appends extraneous data. */
+function parseInsightResponse(raw){
+ const source=String(raw||"").trim();
+ if(!source)throw Error("Gemini insight response is empty");
+ let parsed;
+ try{parsed=JSON.parse(source)}catch(firstError){
+  let start=-1,depth=0,quoted=false,escaped=false,close=-1;
+  for(let i=0;i<source.length;i++){
+   const ch=source[i];
+   if(start<0){if(ch==="{"||ch==="["){start=i;depth=1}continue}
+   if(quoted){
+    if(escaped)escaped=false;
+    else if(ch==="\\")escaped=true;
+    else if(ch==='"')quoted=false;
+    continue;
+   }
+   if(ch==='"'){quoted=true;continue}
+   if(ch==="{"||ch==="[")depth++;
+   else if(ch==="}"||ch==="]")depth--;
+   if(depth===0){close=i+1;break}
+  }
+  if(start<0||close<0)throw firstError;
+  parsed=JSON.parse(source.slice(start,close));
+ }
+ if(Array.isArray(parsed))parsed=parsed[0];
+ if(parsed?.insight&&typeof parsed.insight==="object")parsed=parsed.insight;
+ if(!parsed||typeof parsed!=="object"||!parsed.headline||!parsed.summary||
+    !Array.isArray(parsed.buyerInsights)||!Array.isArray(parsed.opportunities)||
+    !Array.isArray(parsed.actions)){
+  throw Error("Gemini insight JSON is missing required fields");
+ }
+ return parsed;
+}
+
 async function generate(body){
  const competitors=await competitorSnapshot(body);
  if(!process.env.GEMINI_API_KEY) return {ok:true,asOf:new Date().toISOString(),generatedDateKST:kstDate(),schedule:"Mon-Fri 08:00 KST",refreshStatus:"RULE_FALLBACK",stale:false,provider:"Rule Fallback",model:null,usesCompetitorIntelligence:!!competitors?.buyers?.length,competitorDateKST:competitors?.generatedDateKST||null,insight:ruleInsight(body,competitors,"NO_KEY")};
@@ -62,7 +97,7 @@ COMPETITORS=${JSON.stringify(competitors||{})}`;
  try{
   const r=await fetch(`${BASE}/${encodeURIComponent(MODEL)}:generateContent`,{method:"POST",headers:{"x-goog-api-key":process.env.GEMINI_API_KEY,"Content-Type":"application/json"},body:JSON.stringify({contents:[{role:"user",parts:[{text:prompt}]}],generationConfig:{temperature:.6,maxOutputTokens:3600,responseMimeType:"application/json"}})});
   const j=await r.json();if(!r.ok)throw Error(j?.error?.message||`Gemini ${r.status}`);
-  const insight=post(JSON.parse(extract(j)));
+  const insight=post(parseInsightResponse(extract(j)));
   return{ok:true,asOf:new Date().toISOString(),generatedDateKST:kstDate(),schedule:"Mon-Fri 08:00 KST",refreshStatus:"VERIFIED",stale:false,provider:"Google Gemini",model:MODEL,usesCompetitorIntelligence:!!competitors?.buyers?.length,competitorDateKST:competitors?.generatedDateKST||null,insight};
  }catch(e){
   return{ok:true,asOf:new Date().toISOString(),generatedDateKST:kstDate(),schedule:"Mon-Fri 08:00 KST",refreshStatus:"RULE_FALLBACK",stale:false,provider:"Rule Fallback",model:null,usesCompetitorIntelligence:!!competitors?.buyers?.length,competitorDateKST:competitors?.generatedDateKST||null,fallbackReason:e.message,insight:ruleInsight(body,competitors,e.message)};
