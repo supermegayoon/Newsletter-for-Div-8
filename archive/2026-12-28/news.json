@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "asOf": "2026-12-27T23:00:28.001Z",
+  "generatedDateKST": "2026-12-28",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 2,
+    "within7d": 3,
+    "total": 4,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Promotion / Retail",
+      "category_en": "Promotion / Retail",
+      "date": "2026.12.26",
+      "title_kr": "Macy's, Talbot's 등 주요 retail러들이 Holiday 시즌 이후 본격적인 재고 소진을 위한 After-Christmas Sale에 돌입했습니다.",
+      "title_en": "Macy's and Talbots Launch After-Christmas Sales to Clear Holiday Inventory",
+      "body_kr": "연말 기프트 카드 수요를 겨냥해 주요 백화점과 retail러들이 10달러부터 시작하는 파격적인 할인 promotion을 시작했습니다. 벤더사들은 Holiday 시즌 마감 이후의 sell-through 추이를 모니터링하며 내년 초 reorder 계획을 점검해야 합니다.",
+      "body_en": "Major retailers launched post-holiday sales with items starting from $10 to capture gift card spending. Vendors must monitor post-holiday sell-through trends to prepare early-year reorders.",
+      "source": "People.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05ZlNsNUJxclkxdWYtUjI4bFFGSW9EMUIwVThsR2pMWUdlX01lRjIzWEdOUGRiekI1eDlKSHRfTnBCSnNwcTRfcTFybW54WlU5enZzeTNxbTdkYWxzd2NxZzVfeHduN0YzbE5r?oc=5",
+      "ageHours": 39.006299722222224
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Legal / Compliance",
+      "category_en": "Legal / Compliance",
+      "date": "2026.12.24",
+      "title_kr": "Abercrombie & Fitch와 Hollister가 1,000만 달러 규모의 TCPA 소송 합의에 직면했습니다.",
+      "title_en": "Abercrombie and Hollister Reach $10M TCPA Class Action Settlement",
+      "body_kr": "마케팅 문자 메시지 관련 규정 위반 혐의로 제기된 집단소송에서 합의가 이루어졌습니다. retail러들의 모바일 마케팅 및 promotion 운영 방식에 대한 법적 리스크 관리가 더욱 중요해지고 있습니다.",
+      "body_en": "The brands agreed to a settlement in a class action lawsuit concerning marketing text messages. Retailers face increasing scrutiny over mobile marketing and promotion compliance.",
+      "source": "Top Class Actions",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMWxwNjlFM3Y3UWhXNlR0TGxmMzFjUGp4S21WVHBtV3plMTlkWmZ6d3Mxakw1dE5CbldCWkZ0emYxd25jbEhNMzdXV2VYMFlXTmZfUWpxS0dreVVHWXBrYlhicXFEajJMTk1KSVRZMDZQQThxa3RDZ1NtYXlEaVJDdGJxYVQ1MFlvOVBjVTc2M0tya2hyWDNybWVSUXVxdXRyaEtfQ3FpSVZxN0hVQ1dpSWhJM0p1N080Rm94TVA3SQ?oc=5",
+      "ageHours": 77.00626055555556
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Pricing / Legal",
+      "category_en": "Pricing / Legal",
+      "date": "2026.12.25",
+      "title_kr": "Macy's와 Bloomingdale's가 기만적인 가격 책정 혐의로 집단소송을 당했습니다.",
+      "title_en": "Macy's and Bloomingdale's Face Class Action Over Deceptive Pricing",
+      "body_kr": "할인율을 과장해 소비자를 오인하게 만들었다는 혐의로 대형 백화점들에 대한 소송이 제기되었습니다. 철저한 가격 전략과 정교한 promotion margin 관리가 요구되는 시점입니다.",
+      "body_en": "Major department stores face legal challenges regarding allegedly inflated reference prices. Sourcing and sales teams must align closely on retail pricing integrity.",
+      "source": "Top Class Actions",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWk3d0VaVlhjVy12LTJCRGMyX0pQUlJpTDN3ZzFaYUstRmlsTktHejlkeHB5ajJ1a3RCV2NlSGVjclh5THd6aVZ4VDBwbllVSUhFbTBUbnQwc25yeVFsOUpJSHRtZUxtXzVBd1h6M2xkX25MQ1RXcUw2MHBEY3k3SkdPMDhFeElJYlRyWTlPTjVqNl9rOFJwZzd1a0Q2ZXVUaFZRd3dtWEJPOURMQVMwVDdwUjVTS2FBZ05z?oc=5",
+      "ageHours": 66.84102166666666
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Brand Expansion",
+      "category_en": "Brand Expansion",
+      "date": "2026.12.16",
+      "title_kr": "Abercrombie & Fitch가 17년 만에 하이엔드 브랜드 Ruehl을 부활시킵니다.",
+      "title_en": "Abercrombie & Fitch Brings Back Ruehl Brand After 17 Years",
+      "body_kr": "과거 단종되었던 럭셔리 캐주얼 브랜드 Ruehl을 재출시하며 최대 550달러의 고가 아이템을 선보입니다. 프리미엄 category 확장을 통해 새로운 소비자층을 공략하려는 전략입니다.",
+      "body_en": "Abercrombie is resurrecting the defunct Ruehl brand with price points up to $550. This move signals a strategic push into higher-tier luxury casualwear.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGNzaEFtLUVXUWY0SlkxWnlWMklWNXRPd0djemp5NkJ4a0dyTWhiV2xUV3g2N2hmb0MxcTRCeDY5SnRRT3hhVWRhQTRMcHdTVXhpV3Y0VkhaNTB4TmkxOTd6WE1IakRmZG9oRlZJZmpRY25rWHppY2p2bFJzV0ZDenlSUWdSSjJWOTdoZw?oc=5",
+      "ageHours": 279.00626055555557
+    }
+  ]
+}
