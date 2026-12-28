@@ -1,81 +1,76 @@
 {
   "ok": true,
-  "asOf": "2026-12-27T23:00:53.572Z",
-  "generatedDateKST": "2026-12-28",
+  "asOf": "2026-12-28T23:00:57.494Z",
+  "generatedDateKST": "2026-12-29",
   "schedule": "Mon-Fri 08:00 KST",
-  "refreshStatus": "RULE_FALLBACK",
+  "refreshStatus": "VERIFIED",
   "stale": false,
-  "provider": "Rule Fallback",
-  "model": null,
+  "provider": "Google Gemini",
+  "model": "gemini-3.5-flash-lite",
   "usesCompetitorIntelligence": true,
-  "competitorDateKST": "2026-12-28",
-  "fallbackReason": "Unexpected non-whitespace character after JSON at position 2040 (line 1 column 2041)",
+  "competitorDateKST": "2026-12-29",
   "insight": {
     "headline": {
-      "kr": "Macy's, Talbot's 등 주요 retail러들이 Holiday 시즌 이후 본격적인 재고 소진을 위한 After-Christmas Sale에 돌입했습니다.",
-      "en": "Macy's and Talbots Launch After-Christmas Sales to Clear Holiday Inventory"
+      "kr": "연말 마지막 쇼핑 traffic 확보 총력전 및 프리미엄·기프트 중심의 차별화 전략 강화 필요",
+      "en": "Intense Year-End Traffic Drive and Premium/Gifting Differentiation Strategies Required"
     },
     "summary": {
-      "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
-      "en": "Today's brief combines buyer news and competitor intelligence across Kohl's, A&F/Hollister and Macy's. Team 8 should prioritize actionable signals in product, pricing, promotion and sourcing."
+      "kr": "콜스와 메이시스 등 주요 바이어들이 연말 마지막 쇼핑 traffic과 기프트 카드 소비를 잡기 위한 promotion에 주력하고 있습니다. 반면 경쟁사들은 공격적인 클리어런스와 매장 확장을 전개하고 있어, 당사는 연말 sell-through 분석을 바탕으로 reorder 수요 대응 및 차별화된 merchandise 기획에 집중해야 합니다.",
+      "en": "Major buyers like Kohl's and Macy's are focusing on final holiday traffic and gift card redemptions. As competitors execute aggressive clearances and expansions, our team must monitor year-end sell-through to capture reorder demand and refine product differentiation."
     },
     "tags": [
-      "#BuyerNews",
-      "#Competitor",
-      "#Team8",
-      "#DailyBrief"
+      "#YearEndSales",
+      "#KohlsTraffic",
+      "#MacysGifting",
+      "#ApparelSourcing"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "주요 경쟁사인 Target과 Macy's를 중심으로 Boxing Week 및 연말 대규모 할인 행사가 집중되고 있어 가격 경쟁 압박이 가중되고 있습니다.",
-        "en": "Intense Boxing Week and year-end promotional sales from key competitors like Target and Macy's are increasing pricing pressure."
+        "kr": "연말 마지막 주말 store traffic 확보를 위한 최종 promotion을 진행 중이며, 타겟 등의 공격적인 신년 할인 공세에 대응해 실시간 sell-through 모니터링과 reorder 대비가 필수적입니다.",
+        "en": "Kohl's is pushing final promotions to capture late-season store traffic. Amid aggressive post-holiday clearance from competitors like Target, vendors must closely monitor sell-through performance and prepare for reorder demand."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "Aritzia, Anthropologie, American Eagle 등 핵심 경쟁사들이 연말 시즌 최대 75~84%에 달하는 공격적인 할인 공세를 펼치고 있습니다.",
-        "en": "Core competitors such as Aritzia, Anthropologie, and American Eagle are running aggressive year-end clearance discounts reaching up to 75-84%."
+        "kr": " heritage 브랜드 Ruehl 부활 등 프리미엄 라인업 확장과 고가 포지셔닝을 추진 중이며, 아리짜 및 아메리칸 이글의 공격적인 할인 연장 및 아울렛 확장에 대응한 차별화 전략이 요구됩니다.",
+        "en": "A&F is advancing premium positioning strategies with the revival of Ruehl. In response to extended peer markdowns and outlet expansions by competitors, targeted assortment planning remains vital."
       },
       {
         "buyer": "Macy's",
-        "kr": "Nordstrom과 Dillard's 등 주요 백화점 경쟁사들이 연말 시즌오프 세일(최대 80~84% 할인)을 전개하며 공격적인 고객 유치에 나서고 있습니다.",
-        "en": "Major department store competitors like Nordstrom and Dillard's are launching aggressive year-end clearance sales (up to 80-84% off)."
+        "kr": "인플루언서 연계 merchandise와 gift category가 소비를 견인하고 있으며, 노드스트롬의 대규모 클리어런스 세일에 맞서 고객 참여형 이벤트 및 기프트 카드 소지자 타겟 전략 강화가 필요합니다.",
+        "en": "Influencer-backed merchandise and gift categories continue to drive demand at Macy's. To counter deep markdowns from department store competitors, aligning with experiential events and gift card strategies is key."
       }
     ],
     "opportunities": [
       {
-        "kr": "연말 잔여 재고 소진을 위한 online 중심의 추가 가격 인하 및 기프트 카드 promotion 검토",
-        "en": "Consider online-focused additional markdowns and gift card promotions to clear end-of-year inventory."
+        "kr": "메이시스의 인플루언서 연계 상품 성공 사례를 참고하여 다가오는 시즌 gift 및 trend category의 차별화된 큐레이션 제안 확대",
+        "en": "Expand curated proposals for trend and gift categories by leveraging insights from Macy's successful influencer-backed merchandising."
       },
       {
-        "kr": "A&F의 주력 데님 및 Holiday 컬렉션에 대한 시그니처 promotion 탄력 유지",
-        "en": "Maintain momentum for Aritzia/A&F signature promotions on core denim and holiday collections."
-      },
-      {
-        "kr": "Macy's 단독 브랜드 및 뷰티/의류 번들 promotion을 통한 차별화된 혜택 부각",
-        "en": "Highlight differentiated benefits through Macy's exclusive brands and beauty/apparel bundle promotions."
+        "kr": "콜스의 연말 최종 sell-through 추이를 실시간 분석하여 신속한 reorder 물량 확보 및 생산 라인 유연성 극대화",
+        "en": "Analyze Kohl's year-end sell-through trends in real time to secure quick-turn reorders and maximize production flexibility."
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "일부 signal은 빠르게 변할 수 있으므로 source 원문 및 buyer 반응을 함께 확인해야 합니다.",
-      "en": "Some signals can change quickly, so validate source articles and buyer reactions before decisions."
+      "kr": "주요 경쟁사들의 대규모 클리어런스 및 연장된 연말 할인 공세로 인한 바이어들의 단가 인하 압박 및 가격 경쟁 심화 우려",
+      "en": "Increased risk of margin pressure driven by aggressive post-holiday clearances and extended promotional windows across major retail competitors."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "오늘자 Buyer News와 competitor source 중 영업 제안으로 연결 가능한 1~2개 signal을 팀별로 선정합니다.",
-        "en": "Select 1-2 actionable buyer/competitor signals for each sales team."
+        "kr": "콜스 및 메이시스의 연말 sell-through 데이터 및 category별 재고 소진 현황 일일 모니터링",
+        "en": "Monitor daily year-end sell-through data and category inventory depletion rates for Kohl's and Macy's."
       },
       {
         "owner": "Team 8",
-        "kr": "가격, product, promotion 관점에서 buyer별 차별화 제안 가능성을 검토합니다.",
-        "en": "Review differentiated proposals by buyer across pricing, product and promotion."
+        "kr": "경쟁사들의 프리미엄 및 기프트 category promotion 동향을 분석하여 당사 신규 시즌 제안서에 반영",
+        "en": "Incorporate competitor pricing and gifting strategy insights into upcoming seasonal client proposals."
       },
       {
         "owner": "Team 8",
-        "kr": "중요 signal은 다음 개발 및 costing 논의에 반영할 수 있도록 source와 함께 공유합니다.",
-        "en": "Share important signals with sources for upcoming development and costing discussions."
+        "kr": "예상되는 reorder 수요에 대비하여 주요 벤더 및 공장의 생산 일정 및 원단 수급 상황 사전 점검",
+        "en": "Pre-audit factory production schedules and fabric supply chains to ensure readiness for anticipated reorder demand."
       }
     ]
   }
