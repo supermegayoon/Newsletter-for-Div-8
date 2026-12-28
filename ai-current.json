@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "asOf": "2026-12-28T23:00:57.494Z",
+  "asOf": "2026-12-28T23:49:35.781Z",
   "generatedDateKST": "2026-12-29",
   "schedule": "Mon-Fri 08:00 KST",
   "refreshStatus": "VERIFIED",
@@ -11,66 +11,66 @@
   "competitorDateKST": "2026-12-29",
   "insight": {
     "headline": {
-      "kr": "연말 마지막 쇼핑 traffic 확보 총력전 및 프리미엄·기프트 중심의 차별화 전략 강화 필요",
-      "en": "Intense Year-End Traffic Drive and Premium/Gifting Differentiation Strategies Required"
+      "kr": "콜스·메이시스 연말 최종 promotion 총력, 아베크롬비는 프리미엄 라인업 확장 가속화",
+      "en": "Kohl's and Macy's Push Year-End Promotional Finale While A&F Accelerates Premium Lineup Expansion"
     },
     "summary": {
-      "kr": "콜스와 메이시스 등 주요 바이어들이 연말 마지막 쇼핑 traffic과 기프트 카드 소비를 잡기 위한 promotion에 주력하고 있습니다. 반면 경쟁사들은 공격적인 클리어런스와 매장 확장을 전개하고 있어, 당사는 연말 sell-through 분석을 바탕으로 reorder 수요 대응 및 차별화된 merchandise 기획에 집중해야 합니다.",
-      "en": "Major buyers like Kohl's and Macy's are focusing on final holiday traffic and gift card redemptions. As competitors execute aggressive clearances and expansions, our team must monitor year-end sell-through to capture reorder demand and refine product differentiation."
+      "kr": "2026년 12월 29일 기준, 주요 바이어들은 연말 마지막 쇼핑 traffic과 기프트 카드 소비를 잡기 위한 최종 promotion에 돌입했습니다. 코스는 매장 중심의 traffic 확보에 주력하고 있으며, 메이시스는 인플루언서 및 기프트 category를 연계한 머천다이징으로 소비를 견인하고 있습니다. 경쟁사인 타겟과 노드스트롬의 공격적인 할인 공세에 대응하여, 당사는 연말 sell-through 분석과 재고 소진 전략을 점검해야 합니다.",
+      "en": "As of December 29, 2026, major buyers are executing final promotions to capture late holiday traffic and gift card spending. Kohl's is focusing on store-level traffic, while Macy's is driving demand through influencer and gift-focused merchandising. In response to aggressive discounting from competitors like Target and Nordstrom, our team must monitor year-end sell-through and evaluate clearance strategies."
     },
     "tags": [
-      "#YearEndSales",
       "#KohlsTraffic",
-      "#MacysGifting",
-      "#ApparelSourcing"
+      "#MacysGifts",
+      "#AFRuehl",
+      "#PostHolidaySales"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "연말 마지막 주말 store traffic 확보를 위한 최종 promotion을 진행 중이며, 타겟 등의 공격적인 신년 할인 공세에 대응해 실시간 sell-through 모니터링과 reorder 대비가 필수적입니다.",
-        "en": "Kohl's is pushing final promotions to capture late-season store traffic. Amid aggressive post-holiday clearance from competitors like Target, vendors must closely monitor sell-through performance and prepare for reorder demand."
+        "kr": "연말 마지막 주말 store traffic 확보를 위한 최종 promotion과 무료 콜스 캐시 증정 행사를 진행 중이며, 타겟 등의 공격적인 로컬 클리어런스에 대응해 매장 방문객 유치 및 재고 소진에 집중하고 있습니다.",
+        "en": "Kohl's is driving final weekend store traffic through targeted promotions and Kohl's Cash incentives, competing closely with aggressive local clearance efforts by rivals like Target."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": " heritage 브랜드 Ruehl 부활 등 프리미엄 라인업 확장과 고가 포지셔닝을 추진 중이며, 아리짜 및 아메리칸 이글의 공격적인 할인 연장 및 아울렛 확장에 대응한 차별화 전략이 요구됩니다.",
-        "en": "A&F is advancing premium positioning strategies with the revival of Ruehl. In response to extended peer markdowns and outlet expansions by competitors, targeted assortment planning remains vital."
+        "kr": "과거 heritage brand인 Ruehl의 부활을 추진하며 고가 라인업 확장과 프리미엄 포지셔닝을 강화하고 있으며, Aritzia 및 American Eagle 등 경쟁사의 확장세 속에서 영 캐주얼 시장 점유율을 견조하게 유지하고 있습니다.",
+        "en": "A&F is advancing its premium positioning by reviving the heritage brand Ruehl, maintaining robust market share in the teen and young adult segment despite retail expansions by Aritzia and American Eagle."
       },
       {
         "buyer": "Macy's",
-        "kr": "인플루언서 연계 merchandise와 gift category가 소비를 견인하고 있으며, 노드스트롬의 대규모 클리어런스 세일에 맞서 고객 참여형 이벤트 및 기프트 카드 소지자 타겟 전략 강화가 필요합니다.",
-        "en": "Influencer-backed merchandise and gift categories continue to drive demand at Macy's. To counter deep markdowns from department store competitors, aligning with experiential events and gift card strategies is key."
+        "kr": "Last Minute Gift Sale과 인플루언서 연계 merchandise를 통해 gift category 소비를 성공적으로 견인하고 있으며, Nordstrom 등 프리미엄 백화점의 대규모 클리어런스 세일에 맞서 고객 참여형 이벤트를 전개하고 있습니다.",
+        "en": "Macy's successfully drove gift-category demand through influencer-backed merchandise and its 'Little Breakfast' holiday events, navigating intense post-holiday clearance competition from department store peers."
       }
     ],
     "opportunities": [
       {
-        "kr": "메이시스의 인플루언서 연계 상품 성공 사례를 참고하여 다가오는 시즌 gift 및 trend category의 차별화된 큐레이션 제안 확대",
-        "en": "Expand curated proposals for trend and gift categories by leveraging insights from Macy's successful influencer-backed merchandising."
+        "kr": "주요 바이어들의 연말 최종 promotion 및 기프트 카드 소지자 대상의 reorder 수요에 대비하여 핵심 스타일의 재고 현황을 점검하고 신속한 대응 체계를 구축합니다.",
+        "en": "Prepare for potential reorder demand driven by post-holiday promotions and gift card redemptions by conducting a comprehensive inventory audit of core styles."
       },
       {
-        "kr": "콜스의 연말 최종 sell-through 추이를 실시간 분석하여 신속한 reorder 물량 확보 및 생산 라인 유연성 극대화",
-        "en": "Analyze Kohl's year-end sell-through trends in real time to secure quick-turn reorders and maximize production flexibility."
+        "kr": "아베크롬비의 프리미엄 라인 확장 및 주요 경쟁사들의 채널 다변화 흐름에 발맞추어, 당사 신규 시즌 상품 기획 시 고부가가치 소재 및 프리미엄 소구 포인트를 제안합니다.",
+        "en": "Align upcoming seasonal product proposals with high-value fabric and premium styling points, reflecting A&F's premium expansion and broader retail trends."
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "주요 경쟁사들의 대규모 클리어런스 및 연장된 연말 할인 공세로 인한 바이어들의 단가 인하 압박 및 가격 경쟁 심화 우려",
-      "en": "Increased risk of margin pressure driven by aggressive post-holiday clearances and extended promotional windows across major retail competitors."
+      "kr": "타겟, 노드스트롬, 바나나 리퍼블릭 등 주요 경쟁사들의 최대 75~80%에 달하는 공격적인 연말 클리어런스 및 promotion 연장으로 인해 바이어들의 margin 압박 및 가격 경쟁이 심화되고 있습니다.",
+      "en": "Intense post-holiday markdowns and extended promotional windows by primary competitors (such as Target, Nordstrom, and Banana Republic, offering up to 75-80% off) increase margin pressure and pricing competition across key categories."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "콜스 및 메이시스의 연말 sell-through 데이터 및 category별 재고 소진 현황 일일 모니터링",
-        "en": "Monitor daily year-end sell-through data and category inventory depletion rates for Kohl's and Macy's."
+        "kr": "바이어별 연말 sell-through 데이터 및 잔여 재고 현황을 긴급 점검하고 신년 reorder 예상 물량을 파악할 것.",
+        "en": "Urudently audit year-end sell-through data and remaining inventory levels by buyer to estimate early-year reorder volumes."
       },
       {
         "owner": "Team 8",
-        "kr": "경쟁사들의 프리미엄 및 기프트 category promotion 동향을 분석하여 당사 신규 시즌 제안서에 반영",
-        "en": "Incorporate competitor pricing and gifting strategy insights into upcoming seasonal client proposals."
+        "kr": "타겟 및 노드스트롬 등 주요 경쟁사의 가격 정책 및 클리어런스 동향을 주간 모니터링 리포트에 반영할 것.",
+        "en": "Incorporate competitor pricing and clearance trends from Target and Nordstrom into weekly monitoring reports."
       },
       {
         "owner": "Team 8",
-        "kr": "예상되는 reorder 수요에 대비하여 주요 벤더 및 공장의 생산 일정 및 원단 수급 상황 사전 점검",
-        "en": "Pre-audit factory production schedules and fabric supply chains to ensure readiness for anticipated reorder demand."
+        "kr": "A&F 등 프리미엄 브랜드의 고가 라인업 확대 전략을 벤치마킹하여 차기 시즌 바이어 제안서에 반영할 것.",
+        "en": "Benchmark A&F's premium line expansion strategies and integrate high-end product proposals into upcoming buyer meetings."
       }
     ]
   }
