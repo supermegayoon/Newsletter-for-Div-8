@@ -403,7 +403,7 @@ function validateToday(
   return checks;
 }
 
-module.exports=async function(req,res){
+async function runDaily(req,res){
   if(req.method!=="GET"){
     return res.status(405).json({
       error:"Method not allowed"
@@ -676,4 +676,56 @@ module.exports=async function(req,res){
 
     return res.status(500).json(out);
   }
+}
+
+
+// cron-job.org's request timeout is shorter than the complete publication.
+// Vercel waitUntil keeps processing after a short HTTP 202 acceptance.
+// Use ?sync=1 to get the old blocking diagnostic response manually.
+function resultSink(){
+ return {
+  code:200,
+  status(code){this.code=code;return this},
+  setHeader(){return this},
+  json(value){
+   const event={status:value?.status||"UNKNOWN",issueDateKST:value?.issueDateKST,issueNumber:value?.issueNumber,code:this.code,error:value?.error||null};
+   if(this.code>=400||value?.ok===false)console.error("[daily-update background result]",JSON.stringify(event));
+   else console.log("[daily-update background result]",JSON.stringify(event));
+   return value;
+  }
+ };
+}
+module.exports=async function handler(req,res){
+ const defer=req.method==="GET"&&String(req.query?.sync||"")!=="1";
+ if(!defer)return runDaily(req,res);
+ if(process.env.CRON_SECRET&&req.headers.authorization!==("Bearer "+process.env.CRON_SECRET)){
+  return res.status(401).json({ok:false,error:"Unauthorized"});
+ }
+ if(isWeekendKST()){
+  return res.status(200).json({ok:true,skipped:true,reason:"WEEKEND_NO_PUBLICATION",issueDateKST:kstDate()});
+ }
+ let waitUntil;
+ try{
+  ({waitUntil}=require("@vercel/functions"));
+  if(typeof waitUntil!=="function")throw Error("waitUntil unavailable");
+ }catch(e){
+  console.error("[daily-update] background scheduler unavailable; falling back to sync",e);
+  return runDaily(req,res);
+ }
+ const date=kstDate();
+ const work=Promise.resolve().then(()=>runDaily(req,resultSink()));
+ try{
+  waitUntil(work.catch(err=>{
+   console.error("[daily-update background failure]",date,err?.stack||String(err));
+  }));
+ }catch(e){
+  console.error("[daily-update] unable to register background work",e);
+  return res.status(503).json({ok:false,error:"Background scheduling unavailable; check Vercel logs"});
+ }
+ res.setHeader("Cache-Control","no-store");
+ return res.status(202).json({
+  ok:true,accepted:true,completed:false,status:"PROCESSING",
+  issueDateKST:date,
+  message:"Publication accepted. Check /api/health or /api/publication for completion. HTTP 202 is not confirmation of publication."
+ });
 };
