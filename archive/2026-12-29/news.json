@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "asOf": "2026-12-28T23:00:29.390Z",
+  "generatedDateKST": "2026-12-29",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 0,
+    "within7d": 1,
+    "total": 3,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "Retail / Sales",
+      "category_en": "Retail / Sales",
+      "date": "2026.12.28",
+      "title_kr": "Kohl's, Holiday season 마지막 주말 traffic 확보 주력",
+      "title_en": "Kohl's makes bid for last-minute holiday shoppers",
+      "body_kr": "Kohl's가 Holiday season 막바지 store traffic과 판매량을 끌어올리기 위한 최종 promotion에 총력을 기울이고 있습니다. vendor 입장에서는 연말 sell-through 추이를 모니터링하고 reorder 수요에 대비해야 합니다.",
+      "body_en": "Kohl's is pushing for final traffic and sales gains during the last-minute holiday shopping window. Vendors must monitor year-end sell-through performance and prepare for potential reorder demand.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0g1NUZOR21WWjNsSENyMUowZmlFMU4tdmU2cndpTTFoZkh6ZjFZMnRmdXl6ZDNZU2l4MkRFaUZqRlgxbDJHaVFlM2lmV3p5bGxicnJFc3BTd3ZPc1lkdjdaRlpxRWYzUHdSSjJzY1hYcXU4eVdHR25UcDYzYWxhLURUMjdXZ1JnNktSVjFhNkZuMXY0djRtRGVLcw?oc=5",
+      "ageHours": 279.00641722222224
+    },
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "Merchandising / Gift",
+      "category_en": "Merchandising / Gift",
+      "date": "2026.12.23",
+      "title_kr": "Macy's Last Minute Gift Sale에서 주요 인플루언서 연계 merchandise 주목",
+      "title_en": "We found Alix Earle’s Uggs, Elizabeth Hurley’s anti-aging serum and more at Macy’s Last Minute Gift Sale",
+      "body_kr": "Macy's의 Last Minute Gift Sale에서 인기 인플루언서 관련 merchandise가 consumer demand를 견인하며 좋은 반응을 얻고 있습니다. gift category 중심의 뚜렷한 연말 소비 패턴을 향후 sourcing 전략에 반영해야 합니다.",
+      "body_en": "Influencer-backed merchandise at Macy's Last Minute Gift Sale drove strong consumer demand. Vendors should factor these gift-driven retail patterns into upcoming sourcing strategies.",
+      "source": "Page Six",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDdQVnk1RGxaSk9QWGJkbWlySzVvenpodDVZZ29idmNUV3dHYlV3b1N2U1dydk0zR1Q5alF5N0pFOHJ0U0s4QkRoSmJ0ano4aWl1cURsdVBiTEtFNUxsc0FjQnhLdUtrVEVXVDNGV1N1Y01RMVk0VFFQSUpnb3lsVl9kd2cyVlA2bElfdFZiQnM0ZXhWc19WNjZLdjNkbDVmR3lscWxZcm94NUhyS0NPTUpBcW5zM2s?oc=5",
+      "ageHours": 127.82307194444445
+    },
+    {
+      "brand": "A&F / Hollister",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "Brand Expansion",
+      "category_en": "Brand Expansion",
+      "date": "2026.12.16",
+      "title_kr": "Abercrombie & Fitch, 과거 폐기했던 premium brand Ruehl 부활 추진",
+      "title_en": "Abercrombie & Fitch brings back Ruehl",
+      "body_kr": "Abercrombie & Fitch가 17년 전에 중단했던 heritage brand Ruehl을 재출시하며 고가 라인업 확장 포부를 밝혔습니다. premium positioning과 high price point 전략이 향후 wholesale Partnership과 category별 merchandise 기획에 시사하는 바가 큽니다.",
+      "body_en": "Abercrombie & Fitch is reviving Ruehl, a heritage brand shelved 17 years ago, targeting higher price points. This premium positioning strategy offers key insights for upcoming wholesale partnerships and category merchandising.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGNzaEFtLUVXUWY0SlkxWnlWMklWNXRPd0djemp5NkJ4a0dyTWhiV2xUV3g2N2hmb0MxcTRCeDY5SnRRT3hhVWRhQTRMcHdTVXhpV3Y0VkhaNTB4TmkxOTd6WE1IakRmZG9oRlZJZmpRY25rWHppY2p2bFJzV0ZDenlSUWdSSjJWOTdoZw?oc=5",
+      "ageHours": 303.0063736111111
+    }
+  ]
+}
