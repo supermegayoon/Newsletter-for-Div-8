@@ -1,45 +1,45 @@
 {
   "ok": true,
-  "asOf": "2026-12-28T23:55:33.913Z",
-  "generatedDateKST": "2026-12-29",
+  "asOf": "2026-12-29T23:40:04.876Z",
+  "generatedDateKST": "2026-12-30",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "items": [
     {
       "level": "HIGH",
-      "title_kr": "USTR, 제조 과잉생산 대응 Section 301 관세 제안",
-      "title_en": "USTR Proposes Section 301 Manufacturing Overcapacity Tariffs",
-      "body_kr": "미국 무역대표부(USTR)가 제조 과잉생산 방지를 위한 광범위한 Section 301 관세안을 새롭게 제안했습니다. 의류 및 관련 공급망 전반의 비용 구조에 잠재적 변동 요인이 되고 있습니다.",
-      "body_en": "The USTR has proposed wide-ranging Section 301 manufacturing overcapacity tariffs, introducing potential cost structure shifts across apparel and related supply chains.",
-      "action_kr": "영향을 받는 원부자재 소싱 루트를 점검하고, 향후 추가 관세 부과 가능성에 대비해 코스팅 및 마진 시나리오를 재조정하세요.",
-      "action_en": "Review affected raw material sourcing routes and adjust costing and margin scenarios for potential tariff expansions.",
+      "title_kr": "USTR의 광범위한 Section 301 제조 과잉생산 관세 제안",
+      "title_en": "USTR Proposes Wide-Ranging Section 301 Manufacturing Overcapacity Tariffs",
+      "body_kr": "미국 무역대표부(USTR)가 중국발 제조 과잉생산에 대응하기 위한 광범위한 Section 301 관세 인상을 제안함에 따라 대미 수출업체들의 타격이 예상됩니다.",
+      "body_en": "As the USTR proposes wide-ranging Section 301 tariffs targeting manufacturing overcapacity from China, apparel vendors relying on Chinese supply chains face potential cost pressures.",
+      "action_kr": "중국 외 지역(동남아 등)으로의 소싱 다변화 시나리오를 점검하고, 향후 Section 301 관세 확대에 대비해 원가 구조(costing) 리스크를 재검토할 것.",
+      "action_en": "Audit sourcing footprint to diversify away from China and re-evaluate costing models to prepare for potential Section 301 tariff expansions.",
       "source": "NewsBreak: Local News & Alerts",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTW1CZUVOaXhVeUVQeW0xbzBaUVZwazZidHU1anZ6TC04MVdtN3lCWHlUOGVtTUhVOTZOdUF2SERsWl9YUThyY3JFME9NcDFKY0lwTU9uR09sTkVLMG1sZmp0MzVsWW5JWGJ4cWZMd0dMTkJoQjlET2dNdi1PVWdNRFJxemJxRV9hVXZnZUV6X2FNMGFBN1l2TnBDYnN2OWdkeDVZWVV4cTItNjFDUHo0bE1TOWRCQ21nRWRmNDN4LUxROXlRbWZOVU5SbGRtaExDYzBMSkx1UFlMdS1Kcl94aFZPYWhuOHctNEZzS0RrZw?oc=5",
       "date": "2026.12.27"
     },
     {
-      "level": "HIGH",
-      "title_kr": "USTR, 강제 노동 조사 관련 Section 301 추가 관세율 발표 및 의견 수렴",
-      "title_en": "USTR Announces Proposed Tariff Rates Under Section 301 Forced Labor Investigation",
-      "body_kr": "USTR이 강제 노동 조사와 연계된 Section 301 제안 관세율을 발표하고 공개 의견 수렴에 착수했습니다. 컴플라이언스 및 원산지 추적의 중요성이 한층 강화되었습니다.",
-      "body_en": "The USTR announced proposed tariff rates under its Section 301 forced labor investigation and opened public comments, intensifying compliance and origin traceability requirements.",
-      "action_kr": "모든 오더의 원사 및 직물 공급망 투명성을 검증하고, 강제 노동 규제 리스크가 있는 소싱처를 대체할 수 있는 대안을 선제적으로 확보하세요.",
-      "action_en": "Verify supply chain transparency for yarn and fabric origins and proactively secure alternative sourcing options to mitigate forced labor compliance risks.",
-      "source": "Legal 500",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRDlnRVFidUJDUTJUbHNpcERzTmMzZHN0ek9meDhoYmJKdlliR3JoVGw2azNXTVJFY3E2aklMcENiQ0Q4aXNqM2NadkU2S1pzQUZrT3VqbnhJaXhKRDY5b0FieWQ3RlUwb3F2UDVlVkRTdjVEM05QdERjMm54QXBqOFN0c25BRWc1QUowbjc2TWE0NXQ5TFR5aXBNQTVINVFTOVFHb2dCQnZxaUJiS0xkLVJrOGVfM2IwekkzVEl0WUV1MnNyTF92MDVfWU1WM21xX2J2d3MyU3Z6SnhybnFKZ1Z1OTA4RlJtNEFMRklQd0owFnY3R1FoRFppekE?oc=5",
-      "date": "2026.12.17"
-    },
-    {
       "level": "MEDIUM",
-      "title_kr": "패션 리테일러들의 할인 관행 탈피 및 가치 중심 수요 지속",
-      "title_en": "Retailers Break Discounting Habit Amid Value-Driven Consumer Demand",
-      "body_kr": "주요 패션 리테일러들이 과도한 할인 경쟁에서 벗어나는 추세를 보이며, 2026년 소비 시장은 다재다능함과 가치(value)를 중시하는 경향이 뚜렷해졌습니다.",
-      "body_en": "Fashion retailers are increasingly breaking away from heavy discounting habits, with 2026 consumer demand heavily favoring versatility and value.",
-      "action_kr": "머천다이징 팀은 마진 방어를 위해 프로모션 의존도를 낮춘 고품질·실용성 중심의 제품 기획을 바이어에게 제안하세요.",
-      "action_en": "Merchandising teams should propose high-quality, versatile product lines with lower reliance on promotions to support margin defense for buyers.",
+      "title_kr": "패션 소매업계의 할인 의존 탈피 움직임과 마진 방어",
+      "title_en": "How Fashion Retailers Are Breaking Their Discounting Habit",
+      "body_kr": "주요 패션 리테일러들이 과도한 할인 판매 관행에서 벗어나 정가 판매 전략을 강화하며 마진 방어에 주력하고 있습니다.",
+      "body_en": "Fashion retailers are actively shifting away from heavy discounting habits to protect profit margins and prioritize full-price sell-through.",
+      "action_kr": "바이어들의 고마진 품목 요구에 맞춰 품질과 가치(value) 중심의 제품 제안을 강화하고, 프로모션 마진 압박에 대한 사전 대응책을 마련할 것.",
+      "action_en": "Align product proposals with buyer focus on full-price margins, ensuring quality and perceived value justify non-discounted retail price points.",
       "source": "Glossy",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEItQmxVbF9fSnp2SENXZDhlSkFkMlhTLVRNVFl2bWVTNWcxQ21EY2lndGNEV2dvUzhGNEZucW5seF9BcUh1TzN3djN4aVBwTExwLXhOa2cyb2hJSEFITmRrVzE4VHFCUW83UXUzZ1Z6enE5d05wWW1fSnBleko5RFJfVmdCS2xJamc?oc=5",
       "date": "2026.12.28"
+    },
+    {
+      "level": "MEDIUM",
+      "title_kr": "쉬인(Shein) 리포트로 본 미 소비자들의 다목적 패션 및 가치 선호",
+      "title_en": "Shein Report Highlights US Consumer Demand for Versatile Fashion and Value",
+      "body_kr": "최근 쉬인의 연말 리포트에 따르면 미국 소비자들이 다용도로 활용 가능한(versatile) 의류와 높은 가성비를 지속적으로 찾고 있는 것으로 나타났습니다.",
+      "body_en": "A recent Shein report underscores that U.S. consumers continue to prioritize high-value, trend-responsive, and versatile apparel items.",
+      "action_kr": "실용성과 활용도가 높은 베이직 및 트렌드 겸용 아이템의 샘플링을 제안하고, 빠른 납기를 위한 생산 capacity 효율성을 확보할 것.",
+      "action_en": "Pitch versatile, cost-effective apparel lines to buyers and optimize production capacity for rapid trend-response cycles.",
+      "source": "FashionUnited",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQU9KSVNpYjhBc3VOWjM3a2R6N3dTWmRPaV9MMmhpRlhJbW44Z1d4X3BkaFdyRjRTNGI0SGNmNV9QemtvQWZaM1dwQWhuLW9hU0hyVVpMeDJIS2tMSHdISlF6MWZpRWFoNzRjdWRmdDNCRjJ0TjJlV2xFUWZoWXVLN25JeW93bEZCbklhRmJTY0M0SkdlVmFVQ182U2xra3RXR2s3cGdUdXNsQ3JyaGF1T005M0xtQktoOU9YYVJsckV5aGhXMmFzZkplUUZ1WDJrM1RzczhOam12cVpwcm1qaw?oc=5",
+      "date": "2026.12.24"
     }
   ]
 }
