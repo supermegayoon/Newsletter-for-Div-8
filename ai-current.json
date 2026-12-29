@@ -1,76 +1,81 @@
 {
   "ok": true,
-  "asOf": "2026-12-28T23:49:42.980Z",
-  "generatedDateKST": "2026-12-29",
+  "asOf": "2026-12-29T23:00:35.653Z",
+  "generatedDateKST": "2026-12-30",
   "schedule": "Mon-Fri 08:00 KST",
-  "refreshStatus": "VERIFIED",
+  "refreshStatus": "RULE_FALLBACK",
   "stale": false,
-  "provider": "Google Gemini",
-  "model": "gemini-3.5-flash-lite",
+  "provider": "Rule Fallback",
+  "model": null,
   "usesCompetitorIntelligence": true,
-  "competitorDateKST": "2026-12-29",
+  "competitorDateKST": "2026-12-30",
+  "fallbackReason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "insight": {
     "headline": {
-      "kr": "2026년 12월 29일 8담당 데일리 마켓 브리프: 연말 최종 판매 집중 및 신년 Reorder 대비",
-      "en": "Dec 29, 2026 Team 8 Daily Market Brief: Year-End Final Push and Reorder Prep"
+      "kr": "Macy's, department store 매장 내 Gong Cha shop 입점 개시",
+      "en": "Gong Cha Enters Us Department Stores With Two Macy’s Shops"
     },
     "summary": {
-      "kr": "주요 바이어들이 연말 마지막 쇼핑 traffic 확보와 기프트 카드 소비 진작을 위한 promotion에 총력을 기울이고 있습니다. 경쟁사들의 공격적인 클리어런스에 대응하여 재고 소진 현황을 모니터링하고 신년 reorder 수요에 대비해야 합니다.",
-      "en": "Major buyers are maximizing year-end traffic and gift card redemptions with aggressive promotions. Sales teams must monitor inventory velocity against competitor clearance and prepare for early-year reorders."
+      "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
+      "en": "Today's brief combines buyer news and competitor intelligence across Kohl's, A&F/Hollister and Macy's. Team 8 should prioritize actionable signals in product, pricing, promotion and sourcing."
     },
     "tags": [
+      "#BuyerNews",
+      "#Competitor",
       "#Team8",
-      "#HolidaySellThrough",
-      "#ApparelSourcing",
-      "#CompetitorIntel"
+      "#DailyBrief"
     ],
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "연말 막바지 store traffic과 판매량 확대를 위한 최종 promotion을 강화하고 있으며, 타겟 등 경쟁사의 공격적 클리어런스에 맞선 모니터링이 필요합니다.",
-        "en": "Kohl's is pushing final traffic and sales gains through end-of-year promotions, requiring close monitoring against aggressive competitor clearance."
+        "kr": "Target, Target, Target 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Target, Target, Target. Review the implications by buyer using the cited sources."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "heritage brand Ruehl 부활 등 프리미엄 포지셔닝을 추진 중이며, Aritzia 및 American Eagle의 공격적인 연말 promotion 및 매장 확장에 대응하여 차별화된 전략이 요구됩니다.",
-        "en": "A&F is advancing premium positioning strategies like reviving Ruehl, while responding to intense peer markdowns and footprint expansion from Aritzia and American Eagle."
+        "kr": "Aritzia, American Eagle, American Eagle 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Aritzia, American Eagle, American Eagle. Review the implications by buyer using the cited sources."
       },
       {
         "buyer": "Macy's",
-        "kr": "인플루언서 연계 merchandise와 기프트 category가 좋은 반응을 얻고 있으며, Nordstrom 등 고가 백화점의 대규모 할인 공세 속에서 객단가 방어가 중요합니다.",
-        "en": "Influencer-backed gift merchandise is driving demand at Macy's, while navigating heavy post-holiday markdowns from luxury-adjacent department stores."
+        "kr": "Nordstrom, Nordstrom, Nordstrom 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
+        "en": "Recent signals were found for Nordstrom, Nordstrom, Nordstrom. Review the implications by buyer using the cited sources."
       }
     ],
     "opportunities": [
       {
-        "kr": "연말 마지막 쇼핑 및 기프트 카드 소지자 타겟 상품군에 대한 신속한 reorder 수요 파악 및 대응",
-        "en": "Identify and fulfill rapid reorder demands for late-season shopping and gift card redemption categories."
+        "kr": "Target의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+        "en": "Use this Target signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
       },
       {
-        "kr": "경쟁사의 공격적인 클리어런스 속에서 자사 주력 상품의 sell-through(Sell-through) 분석을 통한 추가 오더 확보",
-        "en": "Secure follow-up orders by analyzing sell-through performance amid intense peer clearance events."
+        "kr": "Aritzia의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+        "en": "Use this Aritzia signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+      },
+      {
+        "kr": "Nordstrom의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
+        "en": "Use this Nordstrom signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
       }
     ],
     "risk": {
       "level": "MEDIUM",
-      "kr": "주요 경쟁사들의 대규모 연말 클리어런스 및 장기 세일 연장으로 인한 가격 경쟁 심화 및 margin 압박 우려",
-      "en": "Heightened price competition and margin pressures stemming from widespread extended year-end competitor markdowns."
+      "kr": "일부 signal은 빠르게 변할 수 있으므로 source 원문 및 buyer 반응을 함께 확인해야 합니다.",
+      "en": "Some signals can change quickly, so validate source articles and buyer reactions before decisions."
     },
     "actions": [
       {
         "owner": "Team 8",
-        "kr": "주요 바이어별 연말 sell-through 및 재고 소진 추이 일일 모니터링 실시",
-        "en": "Conduct daily monitoring of year-end sell-through and inventory depletion velocity by buyer."
+        "kr": "오늘자 Buyer News와 competitor source 중 영업 제안으로 연결 가능한 1~2개 signal을 팀별로 선정합니다.",
+        "en": "Select 1-2 actionable buyer/competitor signals for each sales team."
       },
       {
         "owner": "Team 8",
-        "kr": "경쟁사 promotion 동향(Target, Nordstrom 등) 및 가격 정책 분석 공유",
-        "en": "Analyze and share competitor promotional trends (Target, Nordstrom, etc.) and pricing strategies."
+        "kr": "가격, product, promotion 관점에서 buyer별 차별화 제안 가능성을 검토합니다.",
+        "en": "Review differentiated proposals by buyer across pricing, product and promotion."
       },
       {
         "owner": "Team 8",
-        "kr": "신년 초기 reorder 및 1분기 신상품 납기 일정 사전 점검",
-        "en": "Pre-inspect early-year reorder pipelines and Q1 new product delivery schedules."
+        "kr": "중요 signal은 다음 개발 및 costing 논의에 반영할 수 있도록 source와 함께 공유합니다.",
+        "en": "Share important signals with sources for upcoming development and costing discussions."
       }
     ]
   }
