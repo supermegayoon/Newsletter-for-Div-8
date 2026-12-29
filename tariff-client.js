@@ -18,6 +18,25 @@
     let p=document.getElementById("daily-tariff-watch");
     if(!p){p=document.createElement("section");p.id="daily-tariff-watch";p.className="tw-panel";document.getElementById("action")?.insertAdjacentElement("beforebegin",p);}
     p.innerHTML=`<div class="tw-head"><div><div class="tw-title">${en()?"DAILY APPAREL TARIFF WATCH":"DAILY 의류 관세 WATCH"}</div><div class="tw-sub">${en()?"Qualifying apparel basis · FTA/preference reflected · refreshed daily":"적격 의류 기준 · FTA/특혜관세 반영 · Daily 검증"}</div></div><div class="tw-updated">${new Date(last.asOf).toLocaleString()}</div></div><div class="tw-grid">${last.countries.map(x=>`<div class="tw-country"><div class="tw-country-head"><div class="tw-country-name">${x.country}<span class="tw-status ${cls(x.status)}">${x.status}</span></div><div class="tw-rate">${fmt(x)}</div></div><div class="tw-label">${en()?x.currentLabelEn:x.currentLabelKr}</div>${x.preference?.program?`<div class="tw-detail">${x.preference.program} · ${x.preference.status}</div>`:""}</div>`).join("")}</div><div class="tw-note">${en()?"Dashboard is now apparel-specific. 0% means qualifying apparel receives duty-free base treatment and no current country-wide additional duty is included in the headline. CAFTA-DR/HOPE/HELP eligibility depends on origin, program and quota rules. Final entry costing should still be checked by HTS/Chapter 98/99.":"이제 Dashboard는 의류 전용 기준입니다. 0%는 해당 특혜 프로그램 요건을 충족하는 의류의 기본관세가 Duty-Free이고, 현재 표시 대상 국가단위 추가관세가 없다는 의미입니다. CAFTA-DR/HOPE/HELP는 원산지·프로그램·쿼터 요건 충족이 필요하며 실제 Entry는 HTS/Chapter 98/99를 최종 확인해야 합니다."}</div>`;
+
+    // Authoritative CBP notice (not an unverified AI article).
+    // Render separately so the +10% is never misread as a blanket CAFTA-DR duty.
+    const cbp=(last.cbpAlerts||[]).find(x=>x.id==="CBP-70770148");
+    if(cbp){
+      const el=document.createElement("div");
+      el.className="tw-cbp-alert";
+      el.style.cssText="margin-top:14px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:9px;padding:14px;background:var(--panel2)";
+      const title=en()?cbp.title:cbp.titleKr;
+      const condition=en()?cbp.conditionEn:cbp.conditionKr;
+      const action=en()?cbp.actionEn:cbp.actionKr;
+      const link=String(cbp.url||"").startsWith("https://content.govdelivery.com/")?cbp.url:"#";
+      el.innerHTML='<div style="font-weight:800;font-size:12px;margin-bottom:5px">CBP TRADE ALERT · 2026.12.28</div>'+
+        '<div style="font-weight:700;font-size:13px">'+title+'</div>'+
+        '<div style="font-size:12px;line-height:1.6;margin-top:8px"><b>2027.01.01: +10% / 2028.01.01: +15%</b><div>'+condition+'</div></div>'+
+        '<div style="font-size:11px;line-height:1.5;margin-top:8px"><b>Team 8 Action:</b> '+action+'</div>'+
+        '<a href="'+link+'" target="_blank" rel="noopener noreferrer" style="display:inline-block;font-size:11px;text-decoration:underline;margin-top:8px">CBP CSMS #70770148 · Official Guidance ↗</a>';
+      p.appendChild(el);
+    }
   }
   async function load(){try{const r=await fetch("/api/tariff",{cache:"no-store"}),j=await r.json();if(!r.ok)throw new Error(j.error||r.status);last=j;render();}catch(e){console.error("[Apparel Tariff]",e)}}
   const old=window.setLang;if(typeof old==="function")window.setLang=function(l){old(l);render();};
