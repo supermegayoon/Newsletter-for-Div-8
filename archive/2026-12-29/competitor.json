@@ -1,0 +1,559 @@
+{
+  "ok": true,
+  "generatedDateKST": "2026-12-29",
+  "asOf": "2026-12-28T23:00:51.609Z",
+  "schedule": "Mon-Fri 08:00 KST",
+  "windowDays": 7,
+  "analysisMode": "GEMINI",
+  "buyers": [
+    {
+      "buyer": "Kohl's",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "타겟 등 주요 경쟁사들의 연말 클리어런스 및 새해 할인 프로모션이 집중되면서 코스메틱 및 의류 부문의 가격 경쟁이 심화되고 있습니다.",
+        "en": "Intense post-holiday clearance and new year promotional sales from primary competitors are driving aggressive pricing pressures across apparel categories."
+      },
+      "competitors": [
+        {
+          "name": "Target",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "타겟이 메릴랜드 매장을 중심으로 연말 클리어런스 및 신년 할인 행사를 진행함.",
+            "en": "Target offered post-holiday clearance savings and new-year deals at Maryland stores."
+          },
+          "whyItMatters": {
+            "kr": "오프라인 매장 중심의 공격적인 재고 소진 프로모션은 동일 지역 내 코스's(Kohl's)의 고객 트래픽을 분산시킬 수 있습니다.",
+            "en": "Aggressive store-level clearance promotions directly threaten Kohl's foot traffic and customer conversion in overlapping markets."
+          },
+          "action": {
+            "kr": "연말 재고 소진을 위한 매장 단독 프로모션 강화 및 타겟 주력 상품군 가격 모니터링 필요.",
+            "en": "Strengthen in-store clearance incentives and monitor Target's localized pricing strategies."
+          },
+          "sources": [
+            {
+              "source": "citybiz",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.28",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbE5SYzZTNElhR19SVXdRclBwUVZ2dmlMS1dzWWowZ0hEMGJSUjJZNG5lMUpnNEFuRW82YVNTeF9wVVd1NS01Z3JxU2VCSEV1d1ZaS2NiOTVUSktvanZ2bGJQY0pCbnh0ZTFkbVVaOEJ1ZGhBWFJNOHJHSklKNGZTRVY4SXFEcXFVbTNla3hoN3RYOFlTanA1SmVyWFpLaTJ0T2FxLVotSkJWRzFVa05aYl92WjAtR2hkaUk5Rnd3?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Target",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "타겟이 단독으로 '브라보(Bravo)' 컬렉션 전용 상품 라인업을 공개함.",
+            "en": "Target launched the full Bravo collection exclusively at its stores."
+          },
+          "whyItMatters": {
+            "kr": "독점 브랜드 협업(Exclusives)은 차별화된 상품력을 통해 가치 지향적 소비자들의 이탈을 방지하고 경쟁력을 높입니다.",
+            "en": "Exclusive product collaborations capture consumer interest and drive unique merchandise differentiation away from traditional department stores."
+          },
+          "action": {
+            "kr": "단독 기획 상품 및 라이선스 브랜드 라인업 강화 방안 검토.",
+            "en": "Evaluate proprietary brand partnerships and expand exclusive product offerings."
+          },
+          "sources": [
+            {
+              "source": "Bravo",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.27",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmVDVWNyaVFPbklaTWxzbGFRWE1WNUVlbTJvV3kzRmlvcTBLMWhHay1pMHhzbDVVS29aVnExZlN0bTV1NWpncnJkRjAxMWZYYjVCb1J0Q0YyVWpqdHlWSkxtQks3Y2tadWhINE5HWkdYUm1yekU4Z0dTMlBJdzZ0YnFfelhzVlB5eE9Ea3U5WGVFdmlscENCVTc5V0g4ZW8?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Target",
+          "signal": "CHANNEL",
+          "move": {
+            "kr": "연말 선물용 클로젯 재고 선점을 위한 온라인 및 오프라인 쇼핑 캠페인을 전개함.",
+            "en": "Target promoted December gifting closet shopping campaigns across retail channels."
+          },
+          "whyItMatters": {
+            "kr": "선물 시즌 종료 직후의 기획전은 소비자의 잔여 지갑을 흡수하는 핵심 채널 전략입니다.",
+            "en": "Channel-wide gifting campaigns effectively capture post-holiday gift card spending and late-season demand."
+          },
+          "action": {
+            "kr": "온오프라인 연계 기프트 카테고리 프로모션 및 마케팅 노출 확대.",
+            "en": "Expand omnichannel visibility and targeted promotions for gifting categories."
+          },
+          "sources": [
+            {
+              "source": "KMVU FOX 26 Medford",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.28",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRVl4V0ZmMWVDVlduamR5cEFWQzcxejV5SGI4MXlqalAzVmhHRC1GVDh5ZzU1RXRwbm1rMmE5RVdRRTJMcm80WGVoV29DaklVT0x2OFVJWmE2dmtMUW9ZVnY0RUpjWjRkU2ZCWnRHLWRCSlB1LVdYRFVYdV9RNnl6SWFTWEsxeHdvNFdETzJad19ZZXliQzhrUTZ1d1lTc0UzTzNURl94WG9QNXFyWExwcjFHT2YwSEdXbjFWUEVIUXcyYzlJQ21JRW9VdXhOWGhIczdEQ19QVXQtRUtrVy1MTjlDRDlETjhMUFBhWDVR?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "A&F / Hollister",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "주요 경쟁사인 아리짜(Aritzia), 아메리칸 이글(American Eagle), 어반 아웃피터스(Urban Outfitters)가 연말 할인 공세와 신규 매장 확장을 공격적으로 전개하고 있습니다.",
+        "en": "Key competitors including Aritzia, American Eagle, and Urban Outfitters are aggressively executing post-holiday markdowns and retail expansions."
+      },
+      "competitors": [
+        {
+          "name": "Aritzia",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "패션 리테일러들이 할인 관행에서 벗어나려는 움직임 속에서도 주요 브랜드들이 연말 세일 기간을 연장함.",
+            "en": "Apparel retailers extended post-Christmas sales across major categories while shifting discounting habits."
+          },
+          "whyItMatters": {
+            "kr": "할인 조정기에도 주요 경쟁사들의 연장된 프로모션은 영 캐주얼 시장의 가격 탄력성에 직접적인 영향을 미칩니다.",
+            "en": "Extended promotional windows by key peers pressure market-share retention in the teen and young adult segments."
+          },
+          "action": {
+            "kr": "연말 재고 정리를 위한 차별화된 마케팅 메시지 수립 및 노마진 할인 지양 전략 검토.",
+            "en": "Refine promotional messaging to protect brand equity while maintaining competitive price positioning."
+          },
+          "sources": [
+            {
+              "source": "Glossy",
+              "sourceTier": "INDUSTRY",
+              "date": "2026.12.28",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEItQmxVbF9fSnp2SENXZDhlSkFkMlhTLVRNVFl2bWVTNWcxQ21EY2lndGNEV2dvUzhGNEZucW5seF9BcUh1TzN3djN4aVBwTExwLXhOa2cyb2hJSEFITmRrVzE4VHFCUW83UXUzZ1Z6enE5d05wWW1fSnBleko5RFJfVmdCS2xJamc?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "American Eagle",
+          "signal": "STORE",
+          "move": {
+            "kr": "라스베이거스 사우스 프리미엄 아울렛 등 주요 상권에서 리테일 라인업을 확장함.",
+            "en": "Expanded retail footprint within key outlet centers such as Las Vegas South Premium Outlets."
+          },
+          "whyItMatters": {
+            "kr": "아울렛 및 주요 상권 내 매장 확장은 홀리스터 등 타겟층 고객의 오프라인 점유율을 잠식할 수 있습니다.",
+            "en": "Physical retail expansion in high-traffic outlet destinations increases direct competition for mall-based teen shoppers."
+          },
+          "action": {
+            "kr": "주요 아울렛 및 쇼핑몰 상권 내 오프라인 매장 성과 점검 및 프로모션 강화.",
+            "en": "Audit mall and outlet store performance metrics and evaluate regional leasing strategies."
+          },
+          "sources": [
+            {
+              "source": "Nevada Business Magazine",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.28",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUDhKdHB1d2NsYzdNMEprVlBacjZmbnpEX1R5UHVWUWZQYmltUXNpZmlpR2U5Rm5NM2FHRlRNNFlOWDBxYl9pTlhQUUh5Y3dJWExUMEs4ck1yaHVUdjJSUl9MNkNOWUFxam5mc1JtRkwwS1NyakdyVm4zOEFPVl9pdV84MGx2R1RtLVVxMFFqZ3A5a0U?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Urban Outfitters",
+          "signal": "STORE",
+          "move": {
+            "kr": "옥스포드 쇼핑센터 등 글로벌 주요 쇼핑몰에 신규 매장을 동시 다발적으로 오픈함.",
+            "en": "Opened new retail shops within major shopping centers including Westgate Oxford."
+          },
+          "whyItMatters": {
+            "kr": "오프라인 접점 확대를 통해 브랜드 인지도 상승 및 Z세대 라이프스타일 소비자를 흡수하고 있습니다.",
+            "en": "Expanding physical presence strengthens experiential retail positioning targeted at Gen Z consumers."
+          },
+          "action": {
+            "kr": "오프라인 매장의 경험적 요소(Experience) 강화 및 독점 콜라보 상품 비중 확대.",
+            "en": "Enhance in-store experiential retail elements and increase exclusive product assortments."
+          },
+          "sources": [
+            {
+              "source": "This Is Oxfordshire",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.28",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX2JmSlhIT3BDMW9UU096Q19tSGp1S2RWYU5FWi1xT1I1WDh3OHF1UVVndVhqWEVTek56RDlOczRGWTFtWUdGcEpUbFlYZVlXOEVESFNIQ1hrNm42T253c1F4dTBKNGFteFZJS2NkQmdXRzBtZGpPT2FRVzZDWFBFT2hUNXVNSzhPUjl3VWF5Sm8yTHVFNkhOd09BQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Macy's",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "노드스트롬(Nordstrom)과 JCPenney 등 주요 백화점 경쟁사들이 강력한 연말 클리어런스 할인 및 기프트 카드 소비 진작책을 전개하고 있습니다.",
+        "en": "Major department store competitors including Nordstrom and JCPenney are aggressively executing post-holiday clearance sales to capture gift card spending."
+      },
+      "competitors": [
+        {
+          "name": "Nordstrom",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "연말 시즌을 맞아 최대 80% 할인하는 대규모 시즌 클리어런스 세일을 진행함.",
+            "en": "Launched end-of-season clearance sales offering up to 80% off."
+          },
+          "whyItMatters": {
+            "kr": "고가 백화점 채널의 공격적인 할인율은 프리미엄 및 중고가 의류 소비자의 구매 전환을 유도하여 메이시스의 매출에 타격을 줄 수 있습니다.",
+            "en": "Aggressive high-percentage markdowns from luxury-adjacent competitors directly divert discretionary apparel spending away from Macy's."
+          },
+          "action": {
+            "kr": "프리미엄 고객 대상 프라이빗 세일 및 멤버십 기반 리워드 혜택 강화.",
+            "en": "Enhance targeted private sales and loyalty-based rewards to retain high-value department store shoppers."
+          },
+          "sources": [
+            {
+              "source": "Forbes",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcEJwa3loS0RFb1Uwb1JqQlczZE10MXVHUG9GN19UcHBFNmdmYVoySHhUNFl3Yk1tYkVUa3Q3YU5JV042R1dYNEF0emFKZ29MRG53TnpmRVM1SmdOc28xWmVZcEFJNjhLaHd6SS00cE1udHJTaVBVQWVtZE9DcTR3Q0EwWGxFUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "JCPenney",
+          "signal": "STORE",
+          "move": {
+            "kr": "파예트빌 지역 등 주요 상권에 신규 매장을 오픈하며 오프라인 네트워크를 정비함.",
+            "en": "Opened new retail stores in regional markets such as the Fayetteville area."
+          },
+          "whyItMatters": {
+            "kr": "오프라인 거점 다변화는 중저가 백화점 시장에서의 로컬 점유율 경쟁을 심화시킵니다.",
+            "en": "Regional store expansion strengthens local market penetration in mass-market department retailing."
+          },
+          "action": {
+            "kr": "지역별 매장 효율성 분석 및 로컬 맞춤형 판촉 행사 기획.",
+            "en": "Analyze regional store productivity and deploy localized promotional events."
+          },
+          "sources": [
+            {
+              "source": "The Fayetteville Observer",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.28",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSHVKMVVVaUNELURrMVVLblZHcXo0STBvb094bnVaZXU3X3F1VHZDUVU0eV9BVmpCT1Z6Q3cySnJhRmFGSkUwcGd1eGxmRFNXMUhjczN3bjdIM21ISTEtdDQ1Zm4temRmWjd4MkhwcnA1VDVXSm1mcnRlMVVLTFJ4Ny1lWnU3Y19mb1Y1SUY4bC01aU1MYWszYjliQXR6SUFRUjJHSEgzdWN1bmtya2UwZjJsVFRPY2xPYzZRSFVKRkQ1RFF5X21NUA?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Nordstrom",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "크리스마스 직후 기프트 카드 소지자를 타겟으로 한 대대적인 연말 세일 캠페인을 전개함.",
+            "en": "Promoted dedicated post-Christmas sales targeting holiday gift card holders."
+          },
+          "whyItMatters": {
+            "kr": "연말 기프트 카드 자금을 선점하기 위한 경쟁이 치열해지며 백화점 전반의 객단가 방어가 중요해졌습니다.",
+            "en": "Intense competition for post-holiday gift card conversion necessitates aggressive promotional safeguards to protect average order value."
+          },
+          "action": {
+            "kr": "기프트 카드 사용 고객 대상 추가 인센티브 및 크로스 카테고리 기획전 운영.",
+            "en": "Introduce special incentives and cross-category promotions specifically for gift card redeemers."
+          },
+          "sources": [
+            {
+              "source": "People.com",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.26",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05ZlNsNUJxclkxdWYtUjI4bFFGSW9EMUIwVThsR2pMWUdlX01lRjIzWEdOUGRiekI1eDlKSHRfTnBCSnNwcTRfcTFybW54WlU5enZzeTNxbTdkYWxzd2NxZzVfeHduN0YzbE5r?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Ann Taylor",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "바나나 리퍼블릭(Banana Republic)과 J.크루(J.Crew) 등 커리어 및 클래식 캐주얼 경쟁사들이 연말 홀리데이 시즌오프 세일과 마케팅을 확대하고 있습니다.",
+        "en": "Career and classic apparel competitors like Banana Republic and J.Crew are scaling up their holiday season-end markdowns and curation efforts."
+      },
+      "competitors": [
+        {
+          "name": "Banana Republic",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "연말 및 복싱 위크를 맞아 최대 75% 할인하는 온라인 및 오프라인 대규모 세일을 실시함.",
+            "en": "Launched major online and in-store Boxing Week sales offering up to 75% off."
+          },
+          "whyItMatters": {
+            "kr": "동일 커리어 및 오피스룩 카테고리 내에서 대폭적인 가격 인하가 진행됨에 따라 가격 민감 고객의 이탈 우려가 커졌습니다.",
+            "en": "Substantial markdowns in the overlapping career-wear category risk diverting price-sensitive office apparel shoppers."
+          },
+          "action": {
+            "kr": "오피스룩 및 포멀 웨어 라인업의 차별화된 품질 소구 및 탄력적 가격 프로모션 검토.",
+            "en": "Highlight premium fabric and styling features in career wear while maintaining strategic promotional balance."
+          },
+          "sources": [
+            {
+              "source": "Rolling Stone",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.27",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcE1UbDc5MzljcW1tTmV0c1pKb1ZVdEROMFhjOTlWOS1jSUp6NmJybTZlckxFOE5zY2J2ZmRENDZSeW5pR083SHROeklPZFFSWTJka2Q1UWI2TmJlV1JHZTNNN3Y5Ql9ybGhncUlWYVJxOG15dUprRGF6NDNRSnRGaGVPcjlad29XcUVKdjRFYVg1aWY5QTAzVVpUY2dIRGxuaHVnTzJDSjZ5aFVqWmM0NS1Mdzdpa3BxTVdvNklfek12bWJPZ0tCSm9hTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Banana Republic",
+          "signal": "CHANNEL",
+          "move": {
+            "kr": "뷰티 및 라이프스타일 브랜드와의 코브랜딩 및 서드파티 큐레이션을 통해 몰(Mall) 채널 내 입지를 강화함.",
+            "en": "Strengthened mall presence through co-branding, white-labeling, and Gen Z-focused third-party curation."
+          },
+          "whyItMatters": {
+            "kr": "서드파티 협업과 큐레이션 확장은 쇼핑객의 체류 시간을 늘리고 브랜드 매력도를 높이는 주요 요인입니다.",
+            "en": "Enhanced curation and co-branding strategies attract cross-category shoppers and increase overall retail engagement."
+          },
+          "action": {
+            "kr": "라이프스타일 및 액세서리 카테고리의 큐레이션 역량 강화 검토.",
+            "en": "Evaluate expanded lifestyle and accessories curation to increase cross-category appeal."
+          },
+          "sources": [
+            {
+              "source": "Glossy",
+              "sourceTier": "INDUSTRY",
+              "date": "2026.12.24",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbjNQUUtMblRaODJGbnlDbFV6UTEySTh1VF9JVTRiOEsyYTA4STNPdEtpTDNNTGJTT1BWNnRrdFRIQmJRMkZ0QnIwaTRwbERFZFdPbFd4TkJTd1ZTQ0Zob040WUtxSlBnQmVjVEw2SU5TSDB4eHJLcW1TZ3dvTkpsa3FCbmpBOC1YYy0wYWVNSm5SQWRlOEhrenVTTUk4QU9mNjh2UmgxZlhkZFNzay1tbTAxdzg5UE81YXpLTEFwdkx2WDJ0bDRqSTY4aTQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "J.Crew",
+          "signal": "STORE",
+          "move": {
+            "kr": "홀리데이 시즌을 맞아 가든스 몰 등 주요 거점에 신규 매장을 오픈함.",
+            "en": "Opened new retail stores at premier locations like The Gardens Mall for the holiday season."
+          },
+          "whyItMatters": {
+            "kr": "프리미엄 쇼핑몰 내 신규 출점은 전통 클래식 및 캐주얼 의류 소비자의 오프라인 유입을 가속화합니다.",
+            "en": "New store openings in premium shopping destinations drive direct offline traffic capture in the classic apparel segment."
+          },
+          "action": {
+            "kr": "주요 거점 매장 주변의 O2O 마케팅 및 지역 타겟 광고 강화.",
+            "en": "Boost localized digital advertising and O2O marketing efforts around key retail hubs."
+          },
+          "sources": [
+            {
+              "source": "The Palm Beach Post",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.22",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN1lNdlQ5dXZPYkNSSy1OSHp6TUllTUkyeHVCODJ6WDZ1UEs5QnhrcmxxRlVGV1ZuYkZrMkVtLU9XZWxpbnhPQ0RLUTEzOGtlQUpZVzZVWktsUlhLTVpadnctV3VoU3FJMTdlZjdoM0FldWpMeHBLbmQ0Z3JJR3U4UmJ6YWJtU0NvcmZxLXlJV1JKS3hHSXBDb3ZlRnliQ29ncWpObjhBSkpsMFVFTW52NFlsSGNEY1lDZ0NyRDZnVWdaYmJSY3NoWk43TVVrTzNiamdF?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Talbot's",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "J.질(J.Jill), 치코스(Chico's), 랜드스엔드(Lands' End) 등 시니어 및 여성 클래식 캐주얼 경쟁사들이 연말 기프트 및 시즌오프 프로모션을 본격화하고 있습니다.",
+        "en": "Mature and classic womenswear competitors including J.Jill, Chico's, and Lands' End are actively executing post-holiday promotions and wardrobe refreshes."
+      },
+      "competitors": [
+        {
+          "name": "Lands' End",
+          "signal": "PRODUCT",
+          "move": {
+            "kr": "겨울 시즌을 맞아 숏사이즈(Petite-Friendly) 중심의 윈터 워드로브 업데이트 기획전을 선보임.",
+            "en": "Launched petite-friendly winter wardrobe updates and collection features starting at accessible price points."
+          },
+          "whyItMatters": {
+            "kr": "체형별 맞춤형(Petite) 제품 라인업 강화는 시니어 및 체형 보정 의류를 선호하는 타겟층의 충성도를 높입니다.",
+            "en": "Tailored sizing offerings effectively capture demand from mature demographics seeking fit-specific winter apparel."
+          },
+          "action": {
+            "kr": "시니어 타겟 맞춤 사이즈(Petite/Plus) 상품 소구점 강화 및 마케팅 메시지 차별화.",
+            "en": "Enhance fit-specific messaging and expand targeted marketing for specialty sizing segments."
+          },
+          "sources": [
+            {
+              "source": "People.com",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.27",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ham1rM2dzMTV6aW1RRFd6UDhRcTBaTmF6RHo1akw2UFg2ODNpczRKZkQ3R3lqN0QtenIxNERocEp3Q2RSX3lmdktZdVpBdG92VV95WjNlUEVvLXV3NUVqT1JuVi1SMi1UTjlNZkV5N2FpY0VVWjZ5TVBn?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "Lands' End",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "크리스마스 직후 기프트 카드 활용을 위한 대규모 애프터 크리스마스 세일에 돌입함.",
+            "en": "Featured extensive after-Christmas sales designed to maximize holiday gift card purchasing power."
+          },
+          "whyItMatters": {
+            "kr": "연말 쇼핑 시즌의 마지막 수요를 흡수하기 위한 가격 경쟁이 시니어 여성복 시장에서도 활발히 전개되고 있습니다.",
+            "en": "Aggressive post-holiday discounting in the classic apparel market increases pressure to capture remaining consumer wallet share."
+          },
+          "action": {
+            "kr": "연말 연시 기프트 카드 소지자 대상 특별 할인 패키지 및 프로모션 운영.",
+            "en": "Deploy special promotional bundles directed at post-holiday shoppers and gift card holders."
+          },
+          "sources": [
+            {
+              "source": "CNN",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.26",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTTNfLVBJUGxLS3c0c1dUbHFhR3I5UTBRNll0MXZYWlFtX1RwLTZQMjBMWlF1ZGVHRUd6eWZsS21VMEU3eGs5WENoWXZGYlNQQlpMOEZfcXZ2MU5ZbmNjY01JM0pUUzNhWF9wdFIwR2lRWFhqSE11aGItWTZlR05fb2VsSWZTQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "name": "J.Jill",
+          "signal": "CHANNEL",
+          "move": {
+            "kr": "여성 패션 리테일 그룹인 치코스 및 콜드워터 크릭 등과 함께 주요 유통 채널 내 브랜드 라인업을 노출함.",
+            "en": "Maintained strong retail presence alongside allied womenswear brands like Chico's and Coldwater Creek."
+          },
+          "whyItMatters": {
+            "kr": "여성 클래식 캐주얼 브랜드 간의 채널 연계 및 브랜드 인지도 유지가 충성 고객 방어에 중요합니다.",
+            "en": "Coordinated brand positioning within the mature women's apparel sector reinforces customer loyalty against alternative formats."
+          },
+          "action": {
+            "kr": "충성 고객(Loyalty Member) 대상 맞춤형 시즌 오프 제안 및 CRM 마케팅 강화.",
+            "en": "Strengthen CRM marketing and personalized end-of-season offers for core loyal customers."
+          },
+          "sources": [
+            {
+              "source": "yespress.io",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.26",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnYk1acWVDNGpDTkduakN0VGtUNmFrQV9OVzBQNV9vNFNOVUV3d1BjeWJKd01aOTlIakZXNDFaem9MbmJEcU9UX1ptTQ?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "socialPulse": {
+    "ok": true,
+    "generatedDateKST": "2026-12-29",
+    "windowDays": 14,
+    "analysisMode": "GEMINI",
+    "brands": [
+      "Kohl's",
+      "A&F / Hollister",
+      "Macy's",
+      "Ann Taylor",
+      "Talbot's"
+    ],
+    "items": [
+      {
+        "brand": "Kohl's",
+        "platform": "News",
+        "date": "2026-12-26",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWNDNEFsZXlNQUxHYjQ4Zk1leDZTSTlPV2hwQzVERGtkWHFxTHVrNmYwVWVjNHY2VUk1LTlZeEJsZkFjVV9YSTJYbUFXeEQwSURYRk5xVjR5cUhEcmVpd3BiaGZic2pEZHNYN1dVbTFkeThyQ2p1RE5jX0ZHR3RRNnJlX1o?oc=5",
+        "publisher": "Mashable",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "콜스, 이번 주말 매장 오픈 기념 무료 콜스 캐시 증정: 수령 방법 - 매셔블",
+          "en": "Kohl’s is handing out free Kohl’s Cash at store opening this weekend: How to claim - Mashable"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "A&F / Hollister",
+        "platform": "News",
+        "date": "2026-12-28",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3RjTWZnYXFieE1KOTRlRUdSeTAxNjBYWGw1TUU1dWhuQVd2WWJRZlZTRk9acUVCZXRMSU5TVEtvMlliRXBGZG1RemhaUVBBNlpNcElhdnFPaUZzaXBjVGhaSGVacEw4Ykc1NG91Z2EtQnBGRk15Y0kzZXJ6MGlib200RHFfVlRILV9xdWVJaWttYzZFOWlidFRwaUpkMU8yM3FrcjFB?oc=5",
+        "publisher": "The Business Journals",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "2026년 소매업: 빅토리아 시크릿, 아베크롬비 앤 피치 호조 - 콜럼버스 비즈니스 퍼스트 - 비즈니스 저널",
+          "en": "Retail 2026: Victoria's Secret, Abercrombie & Fitch booming - Columbus Business First - The Business Journals"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Macy's",
+        "platform": "News",
+        "date": "2026-12-28",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYmJxeEhqQUNMbTJkZEhvSmdEOEpfbWdNV01hY0MzdjlmYXRnVEJROUUyaTJ3M3pvUEdQY1RSaHRkc0xXVGw0NUw5Rk9ONksxYzNaSXdGclh3Uk1HeEQxXzZxU0JaVWE2NGFYMlY4d29zT1BMTDdsNWNtQjI2MDZjOU44Vmh5SnpseWgxU2xxLXlEUlYzQlJneTgtWjg5NmVRbHZiX2U5dFhlV0RUNXAtMVlFY3RxUWxVWVQ4?oc=5",
+        "publisher": "Modaes",
+        "signal": "STRATEGY",
+        "headline": {
+          "kr": "메이시스의 '리틀 브렉퍼스트' 홀리데이 캠페인 진행",
+          "en": "Macy's 'Little Breakfast' Brings Holiday Cheer"
+        },
+        "summary": {
+          "kr": "메이시스는 홀리데이 시즌을 맞아 고객들에게 즐거움을 선사하는 '리틀 브렉퍼스트' 행사를 개최했습니다.",
+          "en": "Macy's hosted the 'Little Breakfast' event to bring joy to customers during the holiday season."
+        },
+        "whyItMatters": {
+          "kr": "시즌별 체험형 이벤트는 고객 참여를 높이고 브랜드 충성도를 강화하는 데 효과적입니다.",
+          "en": "Seasonal experiential events are effective for increasing customer engagement and strengthening brand loyalty."
+        },
+        "action": {
+          "kr": "당사도 다가오는 시즌에맞는 고객 참여형 오프라인 이벤트 기획안을 수립하십시오.",
+          "en": "Develop a customer-engaging offline event plan tailored to our upcoming season."
+        }
+      },
+      {
+        "brand": "Ann Taylor",
+        "platform": "News",
+        "date": "2026-12-22",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOUlXRkxaMGE0QVVfLUxMQ052QmxOQ2ItR0ZDdTk3aFlYdjR1ajdfeEF5d1FtMjVNNkREYlF4MC1xMC1XUTdIRExlUVVWVHowUHhIQ09pdXdMZl9jZDFjelUtSExMVV9IdlRHbTI2NHVpQXdsZHNXY0JyU3hsOEFUeEFJV3d6UUlMSDExM1lCZXhMbEc3QVNIM0xuNnUxRmFWcF80cF9pQ1pFczdT?oc=5",
+        "publisher": "Top Class Actions",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "앤 테일러 집단소송, 허위 할인 판매 의혹 제기 - 탑 클래스 액션스",
+          "en": "Ann Taylor Class Action Alleges Fake Markdowns - Top Class Actions"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Talbot's",
+        "platform": "News",
+        "date": "2026-12-26",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05ZlNsNUJxclkxdWYtUjI4bFFGSW9EMUIwVThsR2pMWUdlX01lRjIzWEdOUGRiekI1eDlKSHRfTnBCSnNwcTRfcTFybW54WlU5enZzeTNxbTdkYWxzd2NxZzVfeHduN0YzbE5r?oc=5",
+        "publisher": "People.com",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "기프트 카드로 살 만한 크리스마스 이후 단릴 할인 행사: 메이시스, 탤봇, 노드스트롬 등 10달러부터 - 피플닷컴",
+          "en": "These Are the Only After-Christmas Sales Worth Your Gift Card Money: Macy’s, Talbots, Nordstrom, and More from $10 - People.com"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      }
+    ]
+  }
+}
