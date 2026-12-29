@@ -308,8 +308,8 @@ function applyCbpGuidance(doc){
   const sources=[NICARAGUA_CBP,...(row.sources||[]).filter(x=>x.url!==NICARAGUA_CBP.url)];
   return {...row,components,pending,sources,
    nicaraguaSection301:{cbpNotice:"70770148",heading:"9903.89.01",rateNonCaftaDR:rate,rate2027:10,rate2028:15,effectiveDate:"2027-01-01",caftaDrExempt:true,spi:["P","P+"],source:NICARAGUA_CBP.url,statementKr:kr,statementEn:en},
-   currentLabelKr:(row.currentLabelKr||"").split(" · 니카라과 노동인권")[0]+" · "+kr,
-   currentLabelEn:(row.currentLabelEn||"").split(" · Nicaragua labor Section")[0]+" · "+en};
+   currentLabelKr:(row.currentLabelKr||"").split(" · 니카라과 노동인권")[0].split(" · CBP CSMS #70770148")[0]+" · "+kr,
+   currentLabelEn:(row.currentLabelEn||"").split(" · Nicaragua labor Section")[0].split(" · CBP CSMS #70770148")[0]+" · "+en};
  });
  return {...doc,countries,cbpAlerts:[{id:"CBP-70770148",country:"Nicaragua",title:"Nicaragua Section 301 — CBP CSMS #70770148",titleKr:"CBP 니카라과 Section 301 시행 지침",publishedDate:"2026-12-28",effectiveDate:"2027-01-01",rate2027:10,rate2028:15,conditionKr:"비-CAFTA-DR 원산지 적용 대상만 추가관세. CAFTA-DR 원산지 충족품 면제(SPI P/P+).",conditionEn:"Only covered non-CAFTA-DR-originating entries incur the additional duty; CAFTA-DR originating goods exempt (SPI P/P+).",actionKr:"Nicaragua COP별 CAFTA-DR 원산지 적격성, Yarn Forward 및 SPI P/P+ 신고 증빙 점검.",actionEn:"Check CAFTA-DR qualification, yarn-forward and SPI P/P+ filing evidence by COP.",url:NICARAGUA_CBP.url}]};
 }
