@@ -291,6 +291,29 @@ ${JSON.stringify(sources)}
   return sanitize(parsed);
 }
 
+
+const NICARAGUA_CBP={title:"CBP CSMS #70770148 — Nicaragua Section 301",url:"https://content.govdelivery.com/bulletins/gd/USDHSCBP-437dde4",publishedDate:"2026-12-28"};
+function applyCbpGuidance(doc){
+ if(!doc||!Array.isArray(doc.countries))return doc;
+ const today=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+ const rate=today>="2028-01-01"?15:today>="2027-01-01"?10:0;
+ const kr="CBP CSMS #70770148: Nicaragua 노동인권 Section 301 — 2027-01-01부터 비-CAFTA-DR 원산지 적용 대상 +10%, 2028-01-01부터 +15%. CAFTA-DR 원산지 충족품은 면제(SPI P/P+). 기존 기타 관세 별도.";
+ const en="CBP CSMS #70770148: Nicaragua labor-rights Section 301 +10% on covered non-CAFTA-DR-originating entries from Jan 1, 2027; +15% from Jan 1, 2028. CAFTA-DR originating goods exempt with SPI P/P+. Other duties remain separate.";
+ const countries=doc.countries.map(row=>{
+  if(row.country!=="Nicaragua")return row;
+  const components=(row.components||[]).filter(c=>!/Nicaragua Labor Rights Section 301/i.test(c.name||""));
+  components.push({name:"Nicaragua Labor Rights Section 301 Duty",rate,status:rate?"CONDITIONAL":"PENDING",effectiveDate:rate===15?"2028-01-01":"2027-01-01",noteKr:kr,noteEn:en});
+  const pending=(row.pending||[]).filter(c=>!/Nicaragua Labor Rights Section 301/i.test(c.name||""));
+  if(rate<15)pending.push({name:"Nicaragua Labor Rights Section 301 Duty — non-CAFTA-DR only",rate:rate===0?10:15,effectiveDate:rate===0?"2027-01-01":"2028-01-01",noteKr:kr,noteEn:en});
+  const sources=[NICARAGUA_CBP,...(row.sources||[]).filter(x=>x.url!==NICARAGUA_CBP.url)];
+  return {...row,components,pending,sources,
+   nicaraguaSection301:{cbpNotice:"70770148",heading:"9903.89.01",rateNonCaftaDR:rate,rate2027:10,rate2028:15,effectiveDate:"2027-01-01",caftaDrExempt:true,spi:["P","P+"],source:NICARAGUA_CBP.url,statementKr:kr,statementEn:en},
+   currentLabelKr:(row.currentLabelKr||"").split(" · 니카라과 노동인권")[0]+" · "+kr,
+   currentLabelEn:(row.currentLabelEn||"").split(" · Nicaragua labor Section")[0]+" · "+en};
+ });
+ return {...doc,countries,cbpAlerts:[{id:"CBP-70770148",country:"Nicaragua",title:"Nicaragua Section 301 — CBP CSMS #70770148",titleKr:"CBP 니카라과 Section 301 시행 지침",publishedDate:"2026-12-28",effectiveDate:"2027-01-01",rate2027:10,rate2028:15,conditionKr:"비-CAFTA-DR 원산지 적용 대상만 추가관세. CAFTA-DR 원산지 충족품 면제(SPI P/P+).",conditionEn:"Only covered non-CAFTA-DR-originating entries incur the additional duty; CAFTA-DR originating goods exempt (SPI P/P+).",actionKr:"Nicaragua COP별 CAFTA-DR 원산지 적격성, Yarn Forward 및 SPI P/P+ 신고 증빙 점검.",actionEn:"Check CAFTA-DR qualification, yarn-forward and SPI P/P+ filing evidence by COP.",url:NICARAGUA_CBP.url}]};
+}
+
 module.exports=async function handler(req,res){
   if(req.method!=="GET")return res.status(405).json({error:"Method not allowed"});
 
@@ -300,12 +323,12 @@ module.exports=async function handler(req,res){
   // 24h shared cache.
   if(saved&&saved.refreshStatus==="VERIFIED"&&ageMs(saved.asOf)<MAX_AGE_MS){
     res.setHeader("Cache-Control","s-maxage=3600, stale-while-revalidate=7200");
-    return res.status(200).json({...saved,stale:false,servedFrom:"saved"});
+    return res.status(200).json({...applyCbpGuidance(saved),stale:false,servedFrom:"saved"});
   }
 
   try{
     const sources=await collectSources();
-    const fresh=await verifyWithGemini(sources,saved);
+    const fresh=applyCbpGuidance(await verifyWithGemini(sources,saved));
     try{await saveSaved(fresh,sha);}catch(e){console.error("[Tariff] GitHub save failed",e);}
     res.setHeader("Cache-Control","s-maxage=3600, stale-while-revalidate=7200");
     return res.status(200).json({...fresh,servedFrom:"fresh",sourceCount:sources.length});
@@ -313,7 +336,7 @@ module.exports=async function handler(req,res){
     console.error("[Tariff] refresh failed",e);
     if(saved){
       return res.status(200).json({
-        ...saved,stale:true,refreshStatus:"STALE_FALLBACK",
+        ...applyCbpGuidance(saved),stale:true,refreshStatus:"STALE_FALLBACK",
         refreshError:e?.message||"Daily tariff refresh failed",servedFrom:"stale"
       });
     }
