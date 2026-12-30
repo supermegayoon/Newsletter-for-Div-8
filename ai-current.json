@@ -1,19 +1,19 @@
 {
   "ok": true,
-  "asOf": "2026-12-29T23:00:35.653Z",
-  "generatedDateKST": "2026-12-30",
+  "asOf": "2026-12-30T23:00:54.041Z",
+  "generatedDateKST": "2026-12-31",
   "schedule": "Mon-Fri 08:00 KST",
   "refreshStatus": "RULE_FALLBACK",
   "stale": false,
   "provider": "Rule Fallback",
   "model": null,
   "usesCompetitorIntelligence": true,
-  "competitorDateKST": "2026-12-30",
+  "competitorDateKST": "2026-12-31",
   "fallbackReason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "insight": {
     "headline": {
-      "kr": "Macy's, department store 매장 내 Gong Cha shop 입점 개시",
-      "en": "Gong Cha Enters Us Department Stores With Two Macy’s Shops"
+      "kr": "Kohl's CEO Bender, 긍정적 sales momentum 유지 의지 표명",
+      "en": "Kohl's CEO Bender vows to maintain positive sales momentum"
     },
     "summary": {
       "kr": "오늘 Buyer News와 Competitor Intelligence를 기준으로 Kohl's, A&F/Hollister, Macy's의 주요 변화와 경쟁사 움직임을 함께 점검했습니다. Team 8은 상품, pricing, promotion 및 sourcing 관점에서 실제 제안으로 연결 가능한 signal을 우선 확인할 필요가 있습니다.",
@@ -28,32 +28,32 @@
     "buyerInsights": [
       {
         "buyer": "Kohl's",
-        "kr": "Target, Target, Target 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
-        "en": "Recent signals were found for Target, Target, Target. Review the implications by buyer using the cited sources."
+        "kr": "타겟 등 주요 경쟁사들이 연말 및 신년 맞이 대규모 클리어런스 할인과 재고 소진에 돌입함.",
+        "en": "Major competitors like Target are launching massive post-holiday clearance sales and inventory markdowns."
       },
       {
         "buyer": "A&F / Hollister",
-        "kr": "Aritzia, American Eagle, American Eagle 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
-        "en": "Recent signals were found for Aritzia, American Eagle, American Eagle. Review the implications by buyer using the cited sources."
+        "kr": "아리따(Aritzia) 등 주요 패션 retail러들이 할인율을 조정하며 브랜드 가치 방어에 나섬.",
+        "en": "Key competitors like Aritzia are adjusting discounting habits to protect brand equity."
       },
       {
         "buyer": "Macy's",
-        "kr": "Nordstrom, Nordstrom, Nordstrom 관련 최근 signal을 확인했습니다. 최신 source 기반으로 buyer별 대응 포인트를 점검할 필요가 있습니다.",
-        "en": "Recent signals were found for Nordstrom, Nordstrom, Nordstrom. Review the implications by buyer using the cited sources."
+        "kr": "노드스트롬(Nordstrom) 등 주요 백화점 경쟁사들이 연말 쇼핑객을 겨냥해 공격적인 할인 행사를 진행 중임.",
+        "en": "Key department store competitors like Nordstrom are running aggressive year-end sales."
       }
     ],
     "opportunities": [
       {
-        "kr": "Target의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
-        "en": "Use this Target signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+        "kr": "category별 전략적 마크다운 및 신년 기획전 속도 조절 필요.",
+        "en": "Adjust promotional cadence and execute targeted clearance markdowns."
       },
       {
-        "kr": "Aritzia의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
-        "en": "Use this Aritzia signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+        "kr": "무분별한 할인 경쟁을 지양하고 프로margin 유지를 위한 상품력 강화 집중.",
+        "en": "Avoid excessive discounting and focus on full-price gross margin protection."
       },
       {
-        "kr": "Nordstrom의 최근 움직임을 다음 buyer 제안 및 assortment review 시 참고하고 직접적인 대응 필요 여부를 확인합니다.",
-        "en": "Use this Nordstrom signal in the next buyer proposal and assortment review, and assess whether a direct response is needed."
+        "kr": "단기 쿠폰 코드 발행 및 기프트 카드 활용 promotion 강화 필요.",
+        "en": "Enhance targeted coupon codes and gift card incentives to retain traffic."
       }
     ],
     "risk": {
