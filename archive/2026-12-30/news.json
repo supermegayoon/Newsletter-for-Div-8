@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "asOf": "2026-12-29T23:00:24.741Z",
+  "generatedDateKST": "2026-12-30",
+  "schedule": "08:00 KST",
+  "refreshStatus": "VERIFIED",
+  "stale": false,
+  "freshness": {
+    "within72h": 1,
+    "within7d": 1,
+    "total": 2,
+    "windowDays": 30
+  },
+  "items": [
+    {
+      "brand": "Macy's",
+      "brandLabel": "Macy's",
+      "category_kr": "유통 Partnership",
+      "category_en": "Partnership",
+      "date": "2026.12.29",
+      "title_kr": "Macy's, department store 매장 내 Gong Cha shop 입점 개시",
+      "title_en": "Gong Cha Enters Us Department Stores With Two Macy’s Shops",
+      "body_kr": "Macy's가 department store 내부에 Gong Cha shop을 새롭게 오픈하며 retail channel 다변화에 나섰습니다. F&B Partnership을 통한 store traffic 유입 효과가 향후 apparel merchandise sell-through에 미치는 영향 주목이 필요합니다.",
+      "body_en": "Gong Cha has opened shops inside Macy's department stores, expanding its retail footprint. This F&B partnership aims to drive store traffic, potentially boosting apparel merchandise sell-through.",
+      "source": "Retail News Asia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQWRISHUtNzd6QWhwTDZYNE04MDQ2Ynd5WEVtM2JIN2xraGF2eXNzenlIb1FoYzg0RkM0cnRWSk93LXNHajhhQTkwWk94N0hQZThuVm42WWJlT09BZWlNSnBZcGY2MzRQU3F5RzBUWFJLaC03REZSdE1YbWJrd2hzay1ad1ZDNlU5?oc=5",
+      "ageHours": 17.210487222222223
+    },
+    {
+      "brand": "Abercrombie & Fitch",
+      "brandLabel": "A&F / Hollister",
+      "category_kr": "브랜드 확장",
+      "category_en": "Brand Expansion",
+      "date": "2026.12.16",
+      "title_kr": "Abercrombie & Fitch, 과거 폐기했던 heritage brand Ruehl 재출시 준비",
+      "title_en": "Abercrombie & Fitch brings back Ruehl",
+      "body_kr": "Abercrombie & Fitch가 17년 전에 중단했던 heritage brand Ruehl을 부활시키며 premium pricing 전략을 추진합니다. 최고 $550에 달하는 price point를 책정해 고소득 consumer demand를 공략할 계획입니다.",
+      "body_en": "Abercrombie & Fitch is bringing back its defunct heritage brand Ruehl with premium price points up to $550. This strategic revival targets high-end consumer demand and brand portfolio expansion.",
+      "source": "Retail Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGNzaEFtLUVXUWY0SlkxWnlWMklWNXRPd0djemp5NkJ4a0dyTWhiV2xUV3g2N2hmb0MxcTRCeDY5SnRRT3hhVWRhQTRMcHdTVXhpV3Y0VkhaNTB4TmkxOTd6WE1IakRmZG9oRlZJZmpRY25rWHppY2p2bFJzV0ZDenlSUWdSSjJWOTdoZw?oc=5",
+      "ageHours": 327.0060252777778
+    }
+  ]
+}
