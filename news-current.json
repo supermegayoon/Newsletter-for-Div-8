@@ -1,44 +1,44 @@
 {
   "ok": true,
-  "asOf": "2026-12-29T23:00:24.741Z",
-  "generatedDateKST": "2026-12-30",
+  "asOf": "2026-12-30T23:00:29.112Z",
+  "generatedDateKST": "2026-12-31",
   "schedule": "08:00 KST",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "freshness": {
-    "within72h": 1,
-    "within7d": 1,
+    "within72h": 2,
+    "within7d": 2,
     "total": 2,
     "windowDays": 30
   },
   "items": [
     {
-      "brand": "Macy's",
-      "brandLabel": "Macy's",
-      "category_kr": "유통 Partnership",
-      "category_en": "Partnership",
-      "date": "2026.12.29",
-      "title_kr": "Macy's, department store 매장 내 Gong Cha shop 입점 개시",
-      "title_en": "Gong Cha Enters Us Department Stores With Two Macy’s Shops",
-      "body_kr": "Macy's가 department store 내부에 Gong Cha shop을 새롭게 오픈하며 retail channel 다변화에 나섰습니다. F&B Partnership을 통한 store traffic 유입 효과가 향후 apparel merchandise sell-through에 미치는 영향 주목이 필요합니다.",
-      "body_en": "Gong Cha has opened shops inside Macy's department stores, expanding its retail footprint. This F&B partnership aims to drive store traffic, potentially boosting apparel merchandise sell-through.",
-      "source": "Retail News Asia",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQWRISHUtNzd6QWhwTDZYNE04MDQ2Ynd5WEVtM2JIN2xraGF2eXNzenlIb1FoYzg0RkM0cnRWSk93LXNHajhhQTkwWk94N0hQZThuVm42WWJlT09BZWlNSnBZcGY2MzRQU3F5RzBUWFJLaC03REZSdE1YbWJrd2hzay1ad1ZDNlU5?oc=5",
-      "ageHours": 17.210487222222223
-    },
-    {
       "brand": "Abercrombie & Fitch",
       "brandLabel": "A&F / Hollister",
-      "category_kr": "브랜드 확장",
-      "category_en": "Brand Expansion",
-      "date": "2026.12.16",
-      "title_kr": "Abercrombie & Fitch, 과거 폐기했던 heritage brand Ruehl 재출시 준비",
-      "title_en": "Abercrombie & Fitch brings back Ruehl",
-      "body_kr": "Abercrombie & Fitch가 17년 전에 중단했던 heritage brand Ruehl을 부활시키며 premium pricing 전략을 추진합니다. 최고 $550에 달하는 price point를 책정해 고소득 consumer demand를 공략할 계획입니다.",
-      "body_en": "Abercrombie & Fitch is bringing back its defunct heritage brand Ruehl with premium price points up to $550. This strategic revival targets high-end consumer demand and brand portfolio expansion.",
-      "source": "Retail Dive",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGNzaEFtLUVXUWY0SlkxWnlWMklWNXRPd0djemp5NkJ4a0dyTWhiV2xUV3g2N2hmb0MxcTRCeDY5SnRRT3hhVWRhQTRMcHdTVXhpV3Y0VkhaNTB4TmkxOTd6WE1IakRmZG9oRlZJZmpRY25rWHppY2p2bFJzV0ZDenlSUWdSSjJWOTdoZw?oc=5",
-      "ageHours": 327.0060252777778
+      "category_kr": "주가/실적",
+      "category_en": "Stock / Performance",
+      "date": "2026.12.30",
+      "title_kr": "Abercrombie & Fitch 주가 52주 신고가 근접, 강세 유지",
+      "title_en": "Abercrombie Trades Near 52-Week High: Is Now the Right Time to Buy?",
+      "body_kr": "Abercrombie & Fitch 주가가 52주 신고가 근접하며 견조한 상승세를 기록했습니다. 연말 Holiday season의 sell-through 호조와 brand momentum이 실적 기대감을 높이고 있습니다.",
+      "body_en": "Abercrombie & Fitch shares traded near their 52-week high, supported by strong holiday sell-through and brand momentum.",
+      "source": "TradingView",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1MwQ1F0dWNKYXdwYkRRQ2lhaUFYLTdjNm93cWhxZE45eUlxckx0VndfWG1fYVRIRkpWb0hCQ2ZGWk5wVGRKaHJic3BZQ0xLQThvMXNvS0JLZDVuMHpibVo4ejNEd3JyRk1HcHp4MC10V2ltczFNR3A4bFB3MEVxMkxCamswSmtqZEZla1hpcmhKRmdSb3oxWTJrd3Q2aFJaTl9aZEhBNWNsa3hTYkJvVmMtM1JFSndFa3BWV25B?oc=5",
+      "ageHours": 8.356378055555556
+    },
+    {
+      "brand": "Kohl's",
+      "brandLabel": "Kohl's",
+      "category_kr": "경영/실적",
+      "category_en": "Business / Performance",
+      "date": "2026.12.30",
+      "title_kr": "Kohl's CEO Bender, 긍정적 sales momentum 유지 의지 표명",
+      "title_en": "Kohl's CEO Bender vows to maintain positive sales momentum",
+      "body_kr": "Kohl's의 CEO Tom Bender가 최근 실적 반등에 힘입어 긍정적인 sales momentum을 지속하겠다고 밝혔습니다. 향후 merchandise 전략과 promotion을 통한 traffic 확보가 주목됩니다.",
+      "body_en": "Kohl's CEO Tom Bender vowed to maintain positive sales momentum following recent turnaround efforts, with a focus on traffic and merchandising.",
+      "source": "Milwaukee Journal Sentinel",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ0xmNGtGWTRUM0JLQW45LXhnUnNJTHZUSHJJQURuV3hwekRYT21vR3pDSjBrUWJoZjNXdHMzQkt0Zy12LXJ2ODE3a01MTkVuS21pZUw1ZldlQngzbHRyR3I3S2QxcHFNY0YwUnJfVFlEaXRVM2g1XzhXdEtHNmVDWkhWNUw4Tm5OS25YY09VOHBzR3UzbkhDVERpLV9QVkU0d2RST0dBMEt0eGM0cWJ1cEZxcXRubGd2YW5ibU5JcXlVZ3FlRE5pVWhVcnFMbTdzV0E?oc=5",
+      "ageHours": 11.973061666666666
     }
   ]
 }
