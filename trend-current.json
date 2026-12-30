@@ -1,45 +1,54 @@
 {
   "ok": true,
-  "asOf": "2026-12-29T23:40:04.876Z",
-  "generatedDateKST": "2026-12-30",
+  "asOf": "2026-12-30T23:48:33.445Z",
+  "generatedDateKST": "2026-12-31",
   "refreshStatus": "VERIFIED",
   "stale": false,
   "items": [
     {
       "level": "HIGH",
-      "title_kr": "USTR의 광범위한 Section 301 제조 과잉생산 관세 제안",
-      "title_en": "USTR Proposes Wide-Ranging Section 301 Manufacturing Overcapacity Tariffs",
-      "body_kr": "미국 무역대표부(USTR)가 중국발 제조 과잉생산에 대응하기 위한 광범위한 Section 301 관세 인상을 제안함에 따라 대미 수출업체들의 타격이 예상됩니다.",
-      "body_en": "As the USTR proposes wide-ranging Section 301 tariffs targeting manufacturing overcapacity from China, apparel vendors relying on Chinese supply chains face potential cost pressures.",
-      "action_kr": "중국 외 지역(동남아 등)으로의 소싱 다변화 시나리오를 점검하고, 향후 Section 301 관세 확대에 대비해 원가 구조(costing) 리스크를 재검토할 것.",
-      "action_en": "Audit sourcing footprint to diversify away from China and re-evaluate costing models to prepare for potential Section 301 tariff expansions.",
-      "source": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTW1CZUVOaXhVeUVQeW0xbzBaUVZwazZidHU1anZ6TC04MVdtN3lCWHlUOGVtTUhVOTZOdUF2SERsWl9YUThyY3JFME9NcDFKY0lwTU9uR09sTkVLMG1sZmp0MzVsWW5JWGJ4cWZMd0dMTkJoQjlET2dNdi1PVWdNRFJxemJxRV9hVXZnZUV6X2FNMGFBN1l2TnBDYnN2OWdkeDVZWVV4cTItNjFDUHo0bE1TOWRCQ21nRWRmNDN4LUxROXlRbWZOVU5SbGRtaExDYzBMSkx1UFlMdS1Kcl94aFZPYWhuOHctNEZzS0RrZw?oc=5",
-      "date": "2026.12.27"
+      "title_kr": "미국 '초과 생산' 관세 및 아시아발 'China+1' 루프홀 타격 대응",
+      "title_en": "Response to US 'Excess Capacity' Tariffs and Asia 'China+1' Loophole Crackdown",
+      "body_kr": "미국의 대중국 및 아시아 공급망을 겨냥한 신규 '초과 생산' 관세와 'China+1' 루프홀 차단 정책이 가시화되면서 어패럴 벤더들의 원산지 전략 재검토가 불가피해졌습니다.",
+      "body_en": "As new US 'Excess Capacity' tariffs and measures to close the 'China+1' loophole in Asia materialize, apparel vendors must reassess their sourcing origin strategies.",
+      "action_kr": "영업·소싱 팀은 중국 외 국가의 capacity 다변화 및 세부 costing 시뮬레이션을 즉시 실행하십시오.",
+      "action_en": "Sales and sourcing teams must immediately diversify capacity outside China and run detailed costing simulations.",
+      "source": "Rhodium Group",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdXZMVVBkcWxVVThkMlRtZWlEem1EOUd1RGhyS24tSEd1cXZIZXJhOUJBemQxNXRiT21jbzRyanZybG0xVnROcUxuWjh4bEZpbXBsWGp0T3Y1NEJEb01BaVB4U2NOMldYYVotYjU1cEh4UnozWlJ4cjFMOHFQakU4aQ?oc=5",
+      "date": "2026.12.07"
     },
     {
-      "level": "MEDIUM",
-      "title_kr": "패션 소매업계의 할인 의존 탈피 움직임과 마진 방어",
-      "title_en": "How Fashion Retailers Are Breaking Their Discounting Habit",
-      "body_kr": "주요 패션 리테일러들이 과도한 할인 판매 관행에서 벗어나 정가 판매 전략을 강화하며 마진 방어에 주력하고 있습니다.",
-      "body_en": "Fashion retailers are actively shifting away from heavy discounting habits to protect profit margins and prioritize full-price sell-through.",
-      "action_kr": "바이어들의 고마진 품목 요구에 맞춰 품질과 가치(value) 중심의 제품 제안을 강화하고, 프로모션 마진 압박에 대한 사전 대응책을 마련할 것.",
-      "action_en": "Align product proposals with buyer focus on full-price margins, ensuring quality and perceived value justify non-discounted retail price points.",
+      "level": "HIGH",
+      "title_kr": "패션 리테일러들의 할인 관행 탈피 및 가성비 수요 집중",
+      "title_en": "Fashion Retailers Breaking Discounting Habits and Focus on Value Demand",
+      "body_kr": "Major apparel retailers are moving away from excessive discounting, and consumer preference for value and practical fashion remains strong, as highlighted in 2026 reports.",
+      "action_kr": "머천다이징 팀은 저마진 구조를 탈피하고, 가치 중심의 어패럴 제품군 개발 및 효율적 margin 확보 방안을 수립하십시오.",
+      "action_en": "Merchandising teams should move away from low-margin structures, develop value-driven apparel lines, and secure efficient margins.",
       "source": "Glossy",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEItQmxVbF9fSnp2SENXZDhlSkFkMlhTLVRNVFl2bWVTNWcxQ21EY2lndGNEV2dvUzhGNEZucW5seF9BcUh1TzN3djN4aVBwTExwLXhOa2cyb2hJSEFITmRrVzE4VHFCUW83UXUzZ1Z6enE5d05wWW1fSnBleko5RFJfVmdCS2xJamc?oc=5",
       "date": "2026.12.28"
     },
     {
       "level": "MEDIUM",
-      "title_kr": "쉬인(Shein) 리포트로 본 미 소비자들의 다목적 패션 및 가치 선호",
-      "title_en": "Shein Report Highlights US Consumer Demand for Versatile Fashion and Value",
-      "body_kr": "최근 쉬인의 연말 리포트에 따르면 미국 소비자들이 다용도로 활용 가능한(versatile) 의류와 높은 가성비를 지속적으로 찾고 있는 것으로 나타났습니다.",
-      "body_en": "A recent Shein report underscores that U.S. consumers continue to prioritize high-value, trend-responsive, and versatile apparel items.",
-      "action_kr": "실용성과 활용도가 높은 베이직 및 트렌드 겸용 아이템의 샘플링을 제안하고, 빠른 납기를 위한 생산 capacity 효율성을 확보할 것.",
-      "action_en": "Pitch versatile, cost-effective apparel lines to buyers and optimize production capacity for rapid trend-response cycles.",
-      "source": "FashionUnited",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQU9KSVNpYjhBc3VOWjM3a2R6N3dTWmRPaV9MMmhpRlhJbW44Z1d4X3BkaFdyRjRTNGI0SGNmNV9QemtvQWZaM1dwQWhuLW9hU0hyVVpMeDJIS2tMSHdISlF6MWZpRWFoNzRjdWRmdDNCRjJ0TjJlV2xFUWZoWXVLN25JeW93bEZCbklhRmJTY0M0SkdlVmFVQ182U2xra3RXR2s3cGdUdXNsQ3JyaGF1T005M0xtQktoOU9YYVJsckV5aGhXMmFzZkplUUZ1WDJrM1RzczhOam12cVpwcm1qaw?oc=5",
-      "date": "2026.12.24"
+      "title_kr": "Abercrombie 등 주요 브랜드의 실적 강세와 바이어 니즈 대응",
+      "title_en": "Strong Performance of Key Brands Like Abercrombie and Buyer Demand Alignment",
+      "body_kr": "Key brands such as Abercrombie & Fitch are trading near 52-week highs, demonstrating solid performance and trend responsiveness.",
+      "action_kr": "영업 팀은 ANF 등 주요 바이어의 S/S 시즌 추가 오더 기회를 포착하고, 신속한 샘플링과 capacity 확보를 제안하십시오.",
+      "action_en": "Sales teams should capture S/S season add-on order opportunities with key buyers like ANF and propose fast sampling and capacity allocation.",
+      "source": "TradingView",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1MwQ1F0dWNKYXdwYkRRQ2lhaUFYLTdjNm93cWhxZE45eUlxckx0VndfWG1fYVRIRkpWb0hCQ2ZGWk5wVGRKaHJic3BZQ0xLQThvMXNvS0JLZDVuMHpibVo4ejNEd3JyRk1HcHp4MC10V2ltczFNR3A4bFB3MEVxMkxCamswSmtqZEZla1hpcmhKRmdSb3oxWTJrd3Q2aFJaTl9aZEhBNWNsa3hTYkJvVmMtM1JFSndFa3BWa25B?oc=5",
+      "date": "2026.12.30"
+    },
+    {
+      "level": "MEDIUM",
+      "title_kr": "글로벌 여성 어패럴 및 에슬레저 시장의 기능성·실용성 수요 증가",
+      "title_en": "Rising Demand for Functionality and Practicality in Global Women's Apparel and Athleisure",
+      "body_kr": "In the women's apparel and athleisure markets, workforce participation and demand for functional everyday clothing are driving continued growth.",
+      "action_kr": "소싱 및 디자인 팀은 기능성 소재(Activewear/Athleisure) 적용 비중을 확대하고 가격 경쟁력 있는 원단 소싱 루트를 다각화하십시오.",
+      "action_en": "Sourcing and design teams should increase the share of functional materials (Activewear/Athleisure) and diversify cost-competitive fabric sourcing routes.",
+      "source": "IMARC Group",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nV25VYy1pUVVVNVJBNDlLa21mUVhtdUNxaVotRmh6U1VuZnplRXp3Z0FXaDJtTmkzeTllQXc4bFBaSkhVQmdoeGtCSUJ4YUhja3Uwa2Uyb0Fqa1JKbHdueHgwQ3A1RFF5VVFZM0hwRW1YaWw0OThKYS13UUs3Zw?oc=5",
+      "date": "2026.12.30"
     }
   ]
 }
