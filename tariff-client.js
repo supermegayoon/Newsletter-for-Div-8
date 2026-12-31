@@ -19,6 +19,15 @@
     if(!p){p=document.createElement("section");p.id="daily-tariff-watch";p.className="tw-panel";document.getElementById("action")?.insertAdjacentElement("beforebegin",p);}
     p.innerHTML=`<div class="tw-head"><div><div class="tw-title">${en()?"DAILY APPAREL TARIFF WATCH":"DAILY 의류 관세 WATCH"}</div><div class="tw-sub">${en()?"Qualifying apparel basis · FTA/preference reflected · refreshed daily":"적격 의류 기준 · FTA/특혜관세 반영 · Daily 검증"}</div></div><div class="tw-updated">${new Date(last.asOf).toLocaleString()}</div></div><div class="tw-grid">${last.countries.map(x=>`<div class="tw-country"><div class="tw-country-head"><div class="tw-country-name">${x.country}<span class="tw-status ${cls(x.status)}">${x.status}</span></div><div class="tw-rate">${fmt(x)}</div></div><div class="tw-label">${en()?x.currentLabelEn:x.currentLabelKr}</div>${x.preference?.program?`<div class="tw-detail">${x.preference.program} · ${x.preference.status}</div>`:""}</div>`).join("")}</div><div class="tw-note">${en()?"Dashboard is now apparel-specific. 0% means qualifying apparel receives duty-free base treatment and no current country-wide additional duty is included in the headline. CAFTA-DR/HOPE/HELP eligibility depends on origin, program and quota rules. Final entry costing should still be checked by HTS/Chapter 98/99.":"이제 Dashboard는 의류 전용 기준입니다. 0%는 해당 특혜 프로그램 요건을 충족하는 의류의 기본관세가 Duty-Free이고, 현재 표시 대상 국가단위 추가관세가 없다는 의미입니다. CAFTA-DR/HOPE/HELP는 원산지·프로그램·쿼터 요건 충족이 필요하며 실제 Entry는 HTS/Chapter 98/99를 최종 확인해야 합니다."}</div>`;
 
+    if(last.countries.some(x=>x.caftaForcedLaborExemption?.heading==="9903.05.95")){
+      const link=document.createElement("a");
+      link.href="https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887";
+      link.target="_blank";link.rel="noopener noreferrer";
+      link.style.cssText="display:inline-block;margin-top:8px;font-size:10.5px";
+      link.textContent=en()?"CBP CSMS #69326983 · CAFTA-DR apparel exemption (9903.05.95) ↗":"CBP CSMS #69326983 · CAFTA-DR 적격 의류 면제 근거 (9903.05.95) ↗";
+      p.appendChild(link);
+    }
+
     // Authoritative CBP notice (not an unverified AI article).
     // Render separately so the +10% is never misread as a blanket CAFTA-DR duty.
     const cbp=(last.cbpAlerts||[]).find(x=>x.id==="CBP-70770148");

@@ -192,19 +192,20 @@
     },
     {
       "country": "Nicaragua",
-      "apparelEffectiveRate": 12.5,
-      "currentAdditionalRate": 12.5,
+      "apparelEffectiveRate": 0,
+      "currentAdditionalRate": 0,
       "status": "CURRENT",
-      "currentLabelKr": "CAFTA-DR 적격 의류: 기본관세 0% + 강제노동 Section 301 12.5% · 2026년 동안 Nicaragua 노동인권 Section 301 추가관세율은 0% · CBP CSMS #70770148: Nicaragua 노동인권 Section 301 — 2027-01-01부터 비-CAFTA-DR 원산지 적용 대상 +10%, 2028-01-01부터 +15%. CAFTA-DR 원산지 충족품은 면제(SPI P/P+). 기존 기타 관세 별도.",
-      "currentLabelEn": "CAFTA-DR qualifying apparel: 0% base duty + current Forced Labor Section 301 12.5% · Nicaragua labor rights Section 301 additional rate is 0% during 2026 · CBP CSMS #70770148: Nicaragua labor-rights Section 301 +10% on covered non-CAFTA-DR-originating entries from Jan 1, 2027; +15% from Jan 1, 2028. CAFTA-DR originating goods exempt with SPI P/P+. Other duties remain separate.",
+      "currentLabelKr": "CAFTA-DR 무관세 통관 적격 섬유·의류: 기본관세 0%, 7월 강제노동 Section 301 면제(HTS 9903.05.95). 비적격품 일반 추가세율 12.5% (별도 예외 및 기타 관세 확인). · CBP CSMS #70770148: Nicaragua 노동인권 Section 301 — 2027-01-01부터 비-CAFTA-DR 원산지 적용 대상 +10%, 2028-01-01부터 +15%. CAFTA-DR 원산지 충족품은 면제(SPI P/P+). 기존 기타 관세 별도.",
+      "currentLabelEn": "Textiles/apparel entered duty-free under CAFTA-DR: 0% base duty and exempt from July Forced Labor Section 301 (HTS 9903.05.95). General additional rate for nonqualifying goods: 12.5% (other exceptions and duties require separate checks). · CBP CSMS #70770148: Nicaragua labor-rights Section 301 +10% on covered non-CAFTA-DR-originating entries from Jan 1, 2027; +15% from Jan 1, 2028. CAFTA-DR originating goods exempt with SPI P/P+. Other duties remain separate.",
       "components": [
         {
           "name": "Forced Labor Section 301 Duty",
-          "rate": 12.5,
-          "status": "CURRENT",
-          "effectiveDate": "2026-07-23",
-          "noteKr": "강제노동 조사 대상 기타 국가에 대한 12.5% 추가관세",
-          "noteEn": "12.5% additional duty for other investigated economies under forced labor actions"
+          "rate": 0,
+          "status": "EXEMPT",
+          "effectiveDate": "2026-07-24",
+          "nonQualifyingGeneralRate": 12.5,
+          "noteKr": "CAFTA-DR 무관세 통관 적격 섬유·의류: 기본관세 0%, 7월 강제노동 Section 301 면제(HTS 9903.05.95). 비적격품 일반 추가세율 12.5% (별도 예외 및 기타 관세 확인).",
+          "noteEn": "Textiles/apparel entered duty-free under CAFTA-DR: 0% base duty and exempt from July Forced Labor Section 301 (HTS 9903.05.95). General additional rate for nonqualifying goods: 12.5% (other exceptions and duties require separate checks)."
         },
         {
           "name": "Nicaragua Labor Rights Section 301 Duty",
@@ -243,6 +244,11 @@
           "publishedDate": "2026-12-28"
         },
         {
+          "title": "CBP CSMS #69326983 — CAFTA-DR textile/apparel exemption (9903.05.95)",
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",
+          "publishedDate": "2026-07-23"
+        },
+        {
           "title": "USTR Section 301 Action on Nicaragua’s Acts, Policies, and Practices Relating to Labor Rights, Human Rights and Fundamental Freedoms, and the Rule of Law",
           "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2025/december/ustr-section-301-action-nicaraguas-acts-policies-and-practices-relating-labor-rights-human-rights"
         },
@@ -266,23 +272,31 @@
         "source": "https://content.govdelivery.com/bulletins/gd/USDHSCBP-437dde4",
         "statementKr": "CBP CSMS #70770148: Nicaragua 노동인권 Section 301 — 2027-01-01부터 비-CAFTA-DR 원산지 적용 대상 +10%, 2028-01-01부터 +15%. CAFTA-DR 원산지 충족품은 면제(SPI P/P+). 기존 기타 관세 별도.",
         "statementEn": "CBP CSMS #70770148: Nicaragua labor-rights Section 301 +10% on covered non-CAFTA-DR-originating entries from Jan 1, 2027; +15% from Jan 1, 2028. CAFTA-DR originating goods exempt with SPI P/P+. Other duties remain separate."
+      },
+      "caftaForcedLaborExemption": {
+        "heading": "9903.05.95",
+        "generalNote": "29(d)(v)",
+        "qualifyingRate": 0,
+        "nonQualifyingGeneralRate": 12.5,
+        "source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887"
       }
     },
     {
       "country": "Guatemala",
-      "apparelEffectiveRate": 10,
-      "currentAdditionalRate": 10,
+      "apparelEffectiveRate": 0,
+      "currentAdditionalRate": 0,
       "status": "CURRENT",
-      "currentLabelKr": "CAFTA-DR 적격 의류: 기본관세 0% + 강제노동 Section 301 10%",
-      "currentLabelEn": "CAFTA-DR qualifying apparel: 0% base duty + current Forced Labor Section 301 10%",
+      "currentLabelKr": "CAFTA-DR 무관세 통관 적격 섬유·의류: 기본관세 0%, 7월 강제노동 Section 301 면제(HTS 9903.05.95). 비적격품 일반 추가세율 10% (별도 예외 및 기타 관세 확인).",
+      "currentLabelEn": "Textiles/apparel entered duty-free under CAFTA-DR: 0% base duty and exempt from July Forced Labor Section 301 (HTS 9903.05.95). General additional rate for nonqualifying goods: 10% (other exceptions and duties require separate checks).",
       "components": [
         {
           "name": "Forced Labor Section 301 Duty",
-          "rate": 10,
-          "status": "CURRENT",
-          "effectiveDate": "2026-07-23",
-          "noteKr": "강제노동 수입 금지 조치를 채택한 국가에 적용되는 10%",
-          "noteEn": "10% rate applicable to economies that have imposed a forced labor import prohibition"
+          "rate": 0,
+          "status": "EXEMPT",
+          "effectiveDate": "2026-07-24",
+          "nonQualifyingGeneralRate": 10,
+          "noteKr": "CAFTA-DR 무관세 통관 적격 섬유·의류: 기본관세 0%, 7월 강제노동 Section 301 면제(HTS 9903.05.95). 비적격품 일반 추가세율 10% (별도 예외 및 기타 관세 확인).",
+          "noteEn": "Textiles/apparel entered duty-free under CAFTA-DR: 0% base duty and exempt from July Forced Labor Section 301 (HTS 9903.05.95). General additional rate for nonqualifying goods: 10% (other exceptions and duties require separate checks)."
         }
       ],
       "preference": {
@@ -300,26 +314,39 @@
       "pending": [],
       "sources": [
         {
+          "title": "CBP CSMS #69326983 — CAFTA-DR textile/apparel exemption (9903.05.95)",
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",
+          "publishedDate": "2026-07-23"
+        },
+        {
           "title": "USTR Takes Action in Forced Labor Section 301 Investigations",
           "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations"
         }
-      ]
+      ],
+      "caftaForcedLaborExemption": {
+        "heading": "9903.05.95",
+        "generalNote": "29(d)(v)",
+        "qualifyingRate": 0,
+        "nonQualifyingGeneralRate": 10,
+        "source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887"
+      }
     },
     {
       "country": "Costa Rica",
-      "apparelEffectiveRate": 12.5,
-      "currentAdditionalRate": 12.5,
+      "apparelEffectiveRate": 0,
+      "currentAdditionalRate": 0,
       "status": "CURRENT",
-      "currentLabelKr": "CAFTA-DR 적격 의류: 기본관세 0% + 강제노동 Section 301 12.5%",
-      "currentLabelEn": "CAFTA-DR qualifying apparel: 0% base duty + current Forced Labor Section 301 12.5%",
+      "currentLabelKr": "CAFTA-DR 무관세 통관 적격 섬유·의류: 기본관세 0%, 7월 강제노동 Section 301 면제(HTS 9903.05.95). 비적격품 일반 추가세율 12.5% (별도 예외 및 기타 관세 확인).",
+      "currentLabelEn": "Textiles/apparel entered duty-free under CAFTA-DR: 0% base duty and exempt from July Forced Labor Section 301 (HTS 9903.05.95). General additional rate for nonqualifying goods: 12.5% (other exceptions and duties require separate checks).",
       "components": [
         {
           "name": "Forced Labor Section 301 Duty",
-          "rate": 12.5,
-          "status": "CURRENT",
-          "effectiveDate": "2026-07-23",
-          "noteKr": "강제노동 조사 대상 기타 국가에 대한 12.5% 추가관세",
-          "noteEn": "12.5% additional duty for other investigated economies under forced labor actions"
+          "rate": 0,
+          "status": "EXEMPT",
+          "effectiveDate": "2026-07-24",
+          "nonQualifyingGeneralRate": 12.5,
+          "noteKr": "CAFTA-DR 무관세 통관 적격 섬유·의류: 기본관세 0%, 7월 강제노동 Section 301 면제(HTS 9903.05.95). 비적격품 일반 추가세율 12.5% (별도 예외 및 기타 관세 확인).",
+          "noteEn": "Textiles/apparel entered duty-free under CAFTA-DR: 0% base duty and exempt from July Forced Labor Section 301 (HTS 9903.05.95). General additional rate for nonqualifying goods: 12.5% (other exceptions and duties require separate checks)."
         }
       ],
       "preference": {
@@ -337,26 +364,39 @@
       "pending": [],
       "sources": [
         {
+          "title": "CBP CSMS #69326983 — CAFTA-DR textile/apparel exemption (9903.05.95)",
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",
+          "publishedDate": "2026-07-23"
+        },
+        {
           "title": "USTR Takes Action in Forced Labor Section 301 Investigations",
           "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations"
         }
-      ]
+      ],
+      "caftaForcedLaborExemption": {
+        "heading": "9903.05.95",
+        "generalNote": "29(d)(v)",
+        "qualifyingRate": 0,
+        "nonQualifyingGeneralRate": 12.5,
+        "source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887"
+      }
     },
     {
       "country": "El Salvador",
-      "apparelEffectiveRate": 10,
-      "currentAdditionalRate": 10,
+      "apparelEffectiveRate": 0,
+      "currentAdditionalRate": 0,
       "status": "CURRENT",
-      "currentLabelKr": "CAFTA-DR 적격 의류: 기본관세 0% + 강제노동 Section 301 10%",
-      "currentLabelEn": "CAFTA-DR qualifying apparel: 0% base duty + current Forced Labor Section 301 10%",
+      "currentLabelKr": "CAFTA-DR 무관세 통관 적격 섬유·의류: 기본관세 0%, 7월 강제노동 Section 301 면제(HTS 9903.05.95). 비적격품 일반 추가세율 10% (별도 예외 및 기타 관세 확인).",
+      "currentLabelEn": "Textiles/apparel entered duty-free under CAFTA-DR: 0% base duty and exempt from July Forced Labor Section 301 (HTS 9903.05.95). General additional rate for nonqualifying goods: 10% (other exceptions and duties require separate checks).",
       "components": [
         {
           "name": "Forced Labor Section 301 Duty",
-          "rate": 10,
-          "status": "CURRENT",
-          "effectiveDate": "2026-07-23",
-          "noteKr": "상호무역협정(ART)을 통해 강제노동 수입 금지 공약을 체결한 국가에 적용되는 10%",
-          "noteEn": "10% rate applicable to economies with commitments under Agreements on Reciprocal Trade"
+          "rate": 0,
+          "status": "EXEMPT",
+          "effectiveDate": "2026-07-24",
+          "nonQualifyingGeneralRate": 10,
+          "noteKr": "CAFTA-DR 무관세 통관 적격 섬유·의류: 기본관세 0%, 7월 강제노동 Section 301 면제(HTS 9903.05.95). 비적격품 일반 추가세율 10% (별도 예외 및 기타 관세 확인).",
+          "noteEn": "Textiles/apparel entered duty-free under CAFTA-DR: 0% base duty and exempt from July Forced Labor Section 301 (HTS 9903.05.95). General additional rate for nonqualifying goods: 10% (other exceptions and duties require separate checks)."
         }
       ],
       "preference": {
@@ -374,10 +414,22 @@
       "pending": [],
       "sources": [
         {
+          "title": "CBP CSMS #69326983 — CAFTA-DR textile/apparel exemption (9903.05.95)",
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",
+          "publishedDate": "2026-07-23"
+        },
+        {
           "title": "USTR Takes Action in Forced Labor Section 301 Investigations",
           "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations"
         }
-      ]
+      ],
+      "caftaForcedLaborExemption": {
+        "heading": "9903.05.95",
+        "generalNote": "29(d)(v)",
+        "qualifyingRate": 0,
+        "nonQualifyingGeneralRate": 10,
+        "source": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887"
+      }
     },
     {
       "country": "Haiti",

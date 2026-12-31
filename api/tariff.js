@@ -24,6 +24,7 @@ const MAX_AGE_MS = 24 * 60 * 60 * 1000;
 const COPS = ["Vietnam","Indonesia","Bangladesh","Cambodia","Nicaragua","Guatemala","Costa Rica","El Salvador","Haiti"];
 
 const CORE_URLS = [
+  "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",
   "https://uscode.house.gov/us/usc/119-136/t19/s2703a/",
   "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm",
   "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436e585?reqfrom=share",
@@ -118,7 +119,8 @@ async function fetchPage(url){
   const markers=h==="uscode.house.gov"&&sourceUrl.includes("2703a")
     ? [/\(h\)\s*Termination/i]
     : (h==="govinfo.gov"||h.endsWith(".govinfo.gov"))&&sourceUrl.includes("PLAW-119publ103")
-      ? [/Section 213A\(h\) of the Caribbean Basin Economic Recovery Act/i] : [];
+      ? [/Section 213A\(h\) of the Caribbean Basin Economic Recovery Act/i] : h==="content.govdelivery.com"&&sourceUrl.includes("421d887")
+      ? [/As provided in heading 9903\.05\.95/i] : [];
   const match=markers.map(re=>stripped.match(re)).find(Boolean);
   const excerpt=match ? stripped.slice(Math.max(0,match.index-250),match.index+1200)+"\n"+stripped.slice(0,10000) : stripped;
   return {url:sourceUrl,html,text:excerpt.slice(0,18000)};
@@ -255,6 +257,7 @@ CRITICAL:
 - Future rates or TRQs = PENDING, never included before effective date.
 - For Bangladesh/Cambodia/Indonesia textile/apparel TRQs, keep PENDING until an official implementation/effective-date notice is found.
 - CAFTA-DR and HOPE/HELP/CBTPA are base-duty preference programs. Reflect their 0% base duty in the apparel headline, BUT do not assume they exempt a separate Section 301 duty unless official evidence says so.
+- CBP CSMS #69326983 and HTSUS 9903.05.95 exempt textile/apparel defined in General Note 29(d)(v) entered duty-free under CAFTA-DR from July Forced Labor Section 301. For Nicaragua, Guatemala, Costa Rica and El Salvador, exclude this duty from the qualifying apparel headline; report the general nonqualifying rate separately and check other exceptions/duties.
 - Product/HTS-specific exceptions are CONDITIONAL and should not change a generalized apparel headline rate unless the official text supports doing so.
 - The Feb. 24, 2026 Section 122 temporary 10% surcharge expired July 24, 2026 unless supplied newer official text explicitly shows an extension. Do not include an expired surcharge.
 - Nicaragua's separate Section 301 rate is 0% during 2026 if the supplied official source confirms it; future 2027/2028 rates belong in pending.
@@ -323,11 +326,39 @@ function applyHaitiExpiry(doc, now=new Date()){
   })};
 }
 
+const CAFTA_FORCED_LABOR_CBP={title:"CBP CSMS #69326983 — CAFTA-DR textile/apparel exemption (9903.05.95)",url:"https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",publishedDate:"2026-07-23"};
+const CAFTA_FORCED_LABOR_RATES={Nicaragua:12.5,Guatemala:10,"Costa Rica":12.5,"El Salvador":10};
+// The headline is for qualifying apparel, not a general-country or nonqualifying rate.
+// Preserve any separately reported duties; never assert zero when the rest is unverified.
+function applyCaftaApparelExemption(doc){
+  if(!doc||doc.mode!=="APPAREL"||!Array.isArray(doc.countries))return doc;
+  return {...doc,countries:doc.countries.map(row=>{
+    const general=CAFTA_FORCED_LABOR_RATES[row.country];
+    if(general==null)return row;
+    const kr=`CAFTA-DR 무관세 통관 적격 섬유·의류: 기본관세 0%, 7월 강제노동 Section 301 면제(HTS 9903.05.95). 비적격품 일반 추가세율 ${general}% (별도 예외 및 기타 관세 확인).`;
+    const en=`Textiles/apparel entered duty-free under CAFTA-DR: 0% base duty and exempt from July Forced Labor Section 301 (HTS 9903.05.95). General additional rate for nonqualifying goods: ${general}% (other exceptions and duties require separate checks).`;
+    const isJuly=c=>/(forced\s*labor.*section\s*301|section\s*301.*forced\s*labor)/i.test(c.name||"")&&(!c.effectiveDate||["2026-07-23","2026-07-24"].includes(c.effectiveDate));
+    const other=(row.components||[]).filter(c=>!isJuly(c));
+    const hasUnverifiedOther=other.some(c=>!["PENDING","EXEMPT","CONDITIONAL"].includes(c.status)&& (c.status!=="CURRENT"||c.rate==null||!Number.isFinite(Number(c.rate))||Number(c.rate)!==0));
+    // A new positive conditional duty may apply to qualifying apparel; the separate
+    // Nicaragua labor-rights duty is already known to exclude CAFTA-DR originating goods.
+    const otherConditional=other.some(c=>c.status==="CONDITIONAL"&&Number(c.rate)!==0&&!/Nicaragua Labor Rights Section 301/i.test(c.name||""));
+    const verified=row.status==="CURRENT"&&row.preference?.program==="CAFTA-DR"&&row.preference?.status==="ACTIVE"&&
+      [0,general].includes(row.apparelEffectiveRate)&&[0,general].includes(row.currentAdditionalRate)&&!hasUnverifiedOther&&!otherConditional;
+    const components=[{name:"Forced Labor Section 301 Duty",rate:0,status:"EXEMPT",effectiveDate:"2026-07-24",nonQualifyingGeneralRate:general,noteKr:kr,noteEn:en},...other];
+    const sources=[CAFTA_FORCED_LABOR_CBP,...(row.sources||[]).filter(x=>x.url!==CAFTA_FORCED_LABOR_CBP.url)];
+    return {...row,apparelEffectiveRate:verified?0:null,currentAdditionalRate:verified?0:null,status:verified?"CURRENT":"VERIFY",
+      currentLabelKr:verified?kr:"다른 관세 적용 여부 추가 확인 필요. "+kr,
+      currentLabelEn:verified?en:"Other duty treatment requires verification. "+en,
+      components,sources,
+      caftaForcedLaborExemption:{heading:"9903.05.95",generalNote:"29(d)(v)",qualifyingRate:0,nonQualifyingGeneralRate:general,source:CAFTA_FORCED_LABOR_CBP.url}};
+  })};
+}
+
 const NICARAGUA_CBP={title:"CBP CSMS #70770148 — Nicaragua Section 301",url:"https://content.govdelivery.com/bulletins/gd/USDHSCBP-437dde4",publishedDate:"2026-12-28"};
-function applyCbpGuidance(doc){
+function applyCbpGuidance(doc,now=new Date()){
  if(!doc||!Array.isArray(doc.countries))return doc;
- const today=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
- const rate=today>="2028-01-01"?15:today>="2027-01-01"?10:0;
+ const rate=now>=new Date("2028-01-01T05:01:00Z")?15:now>=new Date("2027-01-01T05:01:00Z")?10:0;
  const kr="CBP CSMS #70770148: Nicaragua 노동인권 Section 301 — 2027-01-01부터 비-CAFTA-DR 원산지 적용 대상 +10%, 2028-01-01부터 +15%. CAFTA-DR 원산지 충족품은 면제(SPI P/P+). 기존 기타 관세 별도.";
  const en="CBP CSMS #70770148: Nicaragua labor-rights Section 301 +10% on covered non-CAFTA-DR-originating entries from Jan 1, 2027; +15% from Jan 1, 2028. CAFTA-DR originating goods exempt with SPI P/P+. Other duties remain separate.";
  const countries=doc.countries.map(row=>{
@@ -354,12 +385,12 @@ module.exports=async function handler(req,res){
   // 24h shared cache.
   if(saved&&saved.refreshStatus==="VERIFIED"&&ageMs(saved.asOf)<MAX_AGE_MS){
     res.setHeader("Cache-Control","s-maxage=3600, stale-while-revalidate=7200");
-    return res.status(200).json({...applyHaitiExpiry(applyCbpGuidance(saved)),stale:false,servedFrom:"saved"});
+    return res.status(200).json({...applyHaitiExpiry(applyCbpGuidance(applyCaftaApparelExemption(saved))),stale:false,servedFrom:"saved"});
   }
 
   try{
     const sources=await collectSources();
-    const fresh=applyHaitiExpiry(applyCbpGuidance(await verifyWithGemini(sources,saved)));
+    const fresh=applyHaitiExpiry(applyCbpGuidance(applyCaftaApparelExemption(await verifyWithGemini(sources,saved))));
     try{await saveSaved(fresh,sha);}catch(e){console.error("[Tariff] GitHub save failed",e);}
     res.setHeader("Cache-Control","s-maxage=3600, stale-while-revalidate=7200");
     return res.status(200).json({...fresh,servedFrom:"fresh",sourceCount:sources.length});
@@ -367,7 +398,7 @@ module.exports=async function handler(req,res){
     console.error("[Tariff] refresh failed",e);
     if(saved){
       return res.status(200).json({
-        ...applyHaitiExpiry(applyCbpGuidance(saved)),stale:true,refreshStatus:"STALE_FALLBACK",
+        ...applyHaitiExpiry(applyCbpGuidance(applyCaftaApparelExemption(saved))),stale:true,refreshStatus:"STALE_FALLBACK",
         refreshError:e?.message||"Daily tariff refresh failed",servedFrom:"stale"
       });
     }
