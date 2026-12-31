@@ -1,0 +1,320 @@
+{
+  "ok": true,
+  "generatedDateKST": "2026-12-31",
+  "asOf": "2026-12-30T23:00:46.082Z",
+  "schedule": "Mon-Fri 08:00 KST",
+  "windowDays": 7,
+  "analysisMode": "GEMINI",
+  "buyers": [
+    {
+      "buyer": "Kohl's",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "타겟 등 주요 경쟁사들이 연말 및 신년 맞이 대규모 클리어런스 할인과 재고 소진에 돌입함.",
+        "en": "Major competitors like Target are launching massive post-holiday clearance sales and inventory markdowns."
+      },
+      "competitors": [
+        {
+          "name": "Target",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "50% 이상의 파격적인 클리어런스 할인과 신년 맞이 신상품 프로모션을 개시함.",
+            "en": "Launched clearance savings of 50% or more and fresh New Year finds."
+          },
+          "whyItMatters": {
+            "kr": "소비자들의 연말 쇼핑 예산을 흡수하며 시장 점유율을 위협함.",
+            "en": "Captures post-holiday consumer wallet share and drives intense promotional pressure."
+          },
+          "action": {
+            "kr": "카테고리별 전략적 마크다운 및 신년 기획전 속도 조절 필요.",
+            "en": "Adjust promotional cadence and execute targeted clearance markdowns."
+          },
+          "sources": [
+            {
+              "source": "Target Corporation",
+              "sourceTier": "OFFICIAL",
+              "date": "2026.12.28",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFZPYUVNSDVLaFZ3UWRqX3Q0ZGtGZWR4VDFGM0xSMURMREpuMG1iakQyY2k2ZzJGWnVJaTZaWkpka1RSdUdGNmxsWkpkVHBORmV4YUFPR3VrbnBXS3RtT0U1VXl4NkhiRGFlNmRHSnd0VWxHS3FULTJwUGJFS1phUjI5MkFmeWZDbU9ZRTBVZVVGSHhYc21F?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "A&F / Hollister",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "아리따(Aritzia) 등 주요 패션 리테일러들이 할인율을 조정하며 브랜드 가치 방어에 나섬.",
+        "en": "Key competitors like Aritzia are adjusting discounting habits to protect brand equity."
+      },
+      "competitors": [
+        {
+          "name": "Aritzia",
+          "signal": "PRICE",
+          "move": {
+            "kr": "패션 리테일러들의 과도한 할인 관행 탈피 및 가격 정책 조정 움직임 포착.",
+            "en": "Fashion retailers are breaking their heavy discounting habit."
+          },
+          "whyItMatters": {
+            "kr": "정가 판매 중심 전략을 통해 프리미엄 포지셔닝을 강화하는 추세임.",
+            "en": "Strengthens premium brand positioning through disciplined pricing strategies."
+          },
+          "action": {
+            "kr": "무분별한 할인 경쟁을 지양하고 프로마진 유지를 위한 상품력 강화 집중.",
+            "en": "Avoid excessive discounting and focus on full-price gross margin protection."
+          },
+          "sources": [
+            {
+              "source": "Glossy",
+              "sourceTier": "INDUSTRY",
+              "date": "2026.12.28",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVEItQmxVbF9fSnp2SENXZDhlSkFkMlhTLVRNVFl2bWVTNWcxQ21EY2lndGNEV2dvUzhGNEZucW5seF9BcUh1TzN3djN4aVBwTExwLXhOa2cyb2hJSEFITmRrVzE4VHFCUW83UXUzZ1Z6enE5d05wWW1fSnBleko5RFJfVmdCS2xJamc?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Macy's",
+      "competitionLevel": "HIGH",
+      "keyTakeaway": {
+        "kr": "노드스트롬(Nordstrom) 등 주요 백화점 경쟁사들이 연말 쇼핑객을 겨냥해 공격적인 할인 행사를 진행 중임.",
+        "en": "Key department store competitors like Nordstrom are running aggressive year-end sales."
+      },
+      "competitors": [
+        {
+          "name": "Nordstrom",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "최대 84% 할인 등을 포함한 대규모 연말 및 애프터 크리스마스 할인 프로모션 실시.",
+            "en": "Running extensive end-of-year clothing deals with discounts up to 84% off."
+          },
+          "whyItMatters": {
+            "kr": "연말 기프트 카드 소지자 및 백화점 주 고객층의 이탈을 유발할 수 있음.",
+            "en": "Diverts gift card spend and high-intent holiday shoppers away from Macy's."
+          },
+          "action": {
+            "kr": "단기 쿠폰 코드 발행 및 기프트 카드 활용 프로모션 강화 필요.",
+            "en": "Enhance targeted coupon codes and gift card incentives to retain traffic."
+          },
+          "sources": [
+            {
+              "source": "Travel + Leisure",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.27",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0hqVkZ2R2ZoZ0pqbUEwZlNkSmJtd0VpSWVhbzZiRDAtaXhRS0JQMzdqdVhGeU9YU2VMX3ItN3E2czNtRHllc3hJOTlRZnZIYVJNOXZ2TDNRZklySmF1RlFSUmZ6X0YzWHZRWDVEYTJ5WERSLTk2ZlhwNlppQUlkWTA4cURVQ2RzMHNkQ2o2VnRvQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Ann Taylor",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "바나나 리퍼블릭(Banana Republic) 등 경쟁 브랜드들이 점포 폐쇄 및 구조조정과 함께 연말 할인을 병행함.",
+        "en": "Competitors like Banana Republic are combining store closures with end-of-year promotional markdowns."
+      },
+      "competitors": [
+        {
+          "name": "Banana Republic",
+          "signal": "STORE",
+          "move": {
+            "kr": "오프라인 매장 추가 폐쇄 및 구조조정 계획 발표와 함께 연말 세일 진행.",
+            "en": "Announced further store closures and job cuts while running boxing week sales."
+          },
+          "whyItMatters": {
+            "kr": "오프라인 유통망 재편을 통해 수익성 중심의 체질 개선을 도모함.",
+            "en": "Reflects ongoing retail footprint rationalization focused on profitability."
+          },
+          "action": {
+            "kr": "효율성 낮은 오프라인 매장 점검 및 옴니채널 재고 최적화 검토.",
+            "en": "Evaluate retail footprint efficiency and optimize omnichannel inventory flow."
+          },
+          "sources": [
+            {
+              "source": "TheStreet",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.28",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qLWRENDBpMU11TlppQlBFQjVycklfNXJuRDUtZ1dHOVJORzZkZDNtNGtrNENYLWY1NlZmNjdGRHpyQmVwRG93eTlNei1OOVozX3BfZGZvRDhSVW1WdzNYV3dfWXBKVE5QS0RsLVdnY3ozdw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "buyer": "Talbot's",
+      "competitionLevel": "MEDIUM",
+      "keyTakeaway": {
+        "kr": "랜드스엔(Lands' End) 등 주요 타겟 경쟁사들이 연말 시즌 기프트 카드 소지자 타겟 프로모션을 확대함.",
+        "en": "Direct competitors like Lands' End are aggressively targeting holiday gift card spend."
+      },
+      "competitors": [
+        {
+          "name": "Lands' End",
+          "signal": "PROMOTION",
+          "move": {
+            "kr": "연말 기프트 카드 활용을 위한 대규모 애프터 크리스마스 세일 및 기획전 전개.",
+            "en": "Launched wide-ranging after-Christmas sales to maximize gift card spending."
+          },
+          "whyItMatters": {
+            "kr": "중장년층 및 여성복 시장에서 고객 재구매율을 높이는 데 기여함.",
+            "en": "Drives post-holiday customer retention and sales conversion in core demographics."
+          },
+          "action": {
+            "kr": "기프트 카드 프로모션 및 시니어 여성 타겟 맞춤형 프로모션 강화.",
+            "en": "Optimize post-holiday promotional campaigns targeted at core female demographics."
+          },
+          "sources": [
+            {
+              "source": "CNN",
+              "sourceTier": "GENERAL",
+              "date": "2026.12.26",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTTNfLVBJUGxLS3c0c1dUbHFhR3I5UTBRNll0MXZYWlFtX1RwLTZQMjBMWlF1ZGVHRUd6eWZsS21VMEU3eGs5WENoWXZGYlNQQlpMOEZfcXZ2MU5ZbmNjY01JM0pUUzNhWF9wdFIwR2lRWFhqSE11aGItWTZlR05fb2VsSWZTQQ?oc=5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "socialPulse": {
+    "ok": true,
+    "generatedDateKST": "2026-12-31",
+    "windowDays": 14,
+    "analysisMode": "SOURCE_ONLY",
+    "brands": [
+      "Kohl's",
+      "A&F / Hollister",
+      "Macy's",
+      "Ann Taylor",
+      "Talbot's"
+    ],
+    "items": [
+      {
+        "brand": "Kohl's",
+        "platform": "News",
+        "date": "2026-12-25",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkp3aVFxT3RiSmpCNWd3dU5HRVZQV3llbWpscVg4c3BYbUlNV3gzTDR5SGp3cV9FMk10MzRoVFpVUFVQSldDeXVGRUJrNnR4M1ltY3pmU2dNUE1zd0hGbHQtak1qZzNQZWZocTY5VVFsS1JUNmVzNzRBSG9tTlFxTUNfLVc3WUxzOVRCay1QVQ?oc=5",
+        "publisher": "Yahoo Finance",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "",
+          "en": "Why Is Kohl's (KSS) Down 15% Since Last Earnings Report? - Yahoo Finance"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "A&F / Hollister",
+        "platform": "News",
+        "date": "2026-12-30",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON1MxUHNHcUNHZ3dUOHNUME1wRjVYRm5TdjZrNV9oN1Q3bERNWE5PbFJ0X2o5dmw1NXpZemY5THdxbEdyc2hGSHVVQWF3WXc1cWFaVklYSlQxYVVOZXhpeUowNjRvUnpCcWJUVmppMHlxMG9oYkpCSk1MRDJkS3VOVjV6d2xXaHMteU83TFFROHg?oc=5",
+        "publisher": "Nasdaq",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "",
+          "en": "Abercrombie Trades Near 52-Week High: Is Now the Right Time to Buy? - Nasdaq"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Macy's",
+        "platform": "News",
+        "date": "2026-12-30",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTkFfUndPOFcxR2VlWUpwRjVON05uV0FNUHNvTGFpY01oLVlZVDhyVUxwN3dnUkNZN3JXb1BDeVYzaGRoZlZVbDByeDlDNXlMRGZHdUkyVTE4Y2Zuc0dSbTZHSW5WLTNGNGNGRXdGZVVUSTNwc3FzVzVTa3JJVWFmVlZWNWFBSVFUZWZ1ZGtLbUE0cl9BdkcyQndqd0k2Y0dYRlJtYjIyclJPdkk4YzItV3JzNkZhNlpmZkVVRUJBS0dZYmpZZjVPQU53c29SSzZPUmU1MnNHSjlSaVVhY2tRZjhnTm5ILXRZQ2tadjRB?oc=5",
+        "publisher": "Top Class Actions",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "",
+          "en": "Judge denies final approval of $10.5M Macy’s bedsheet settlement - Top Class Actions"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Ann Taylor",
+        "platform": "News",
+        "date": "2026-12-30",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkRSXzZXVVdQV0x4ZVhTSEVEdXo0QUg0UmpjOS1DWVhxeXZqRzc2ODFacmpGeTJWbmpxWUttcDdmNjdkbVFLQ29jY3RoRW5GWHk5cENlUFJHbVE5bWF0SVkzM2lDMGhQcGJBYy1MbEZvM3dabVZrZDhMdkZHbkx4dTZ1bWRMRHhGa3ByUjkzWHFVOVV3bDkzdGQ2LVIwbzlFcWJEMC1TR1pjU3VBSlMzWQ?oc=5",
+        "publisher": "LancasterOnline",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "",
+          "en": "Mary Ann Taylor Harsch - LancasterOnline"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      },
+      {
+        "brand": "Talbot's",
+        "platform": "News",
+        "date": "2026-12-26",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05ZlNsNUJxclkxdWYtUjI4bFFGSW9EMUIwVThsR2pMWUdlX01lRjIzWEdOUGRiekI1eDlKSHRfTnBCSnNwcTRfcTFybW54WlU5enZzeTNxbTdkYWxzd2NxZzVfeHduN0YzbE5r?oc=5",
+        "publisher": "People.com",
+        "signal": "UPDATE",
+        "headline": {
+          "kr": "",
+          "en": "These Are the Only After-Christmas Sales Worth Your Gift Card Money: Macy’s, Talbots, Nordstrom, and More from $10 - People.com"
+        },
+        "summary": {
+          "kr": "",
+          "en": ""
+        },
+        "whyItMatters": {
+          "kr": "",
+          "en": ""
+        },
+        "action": {
+          "kr": "",
+          "en": ""
+        },
+        "sourceOnly": true
+      }
+    ]
+  }
+}
