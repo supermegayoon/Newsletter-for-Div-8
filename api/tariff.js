@@ -24,6 +24,9 @@ const MAX_AGE_MS = 24 * 60 * 60 * 1000;
 const COPS = ["Vietnam","Indonesia","Bangladesh","Cambodia","Nicaragua","Guatemala","Costa Rica","El Salvador","Haiti"];
 
 const CORE_URLS = [
+  "https://uscode.house.gov/us/usc/119-136/t19/s2703a/",
+  "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm",
+  "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436e585?reqfrom=share",
   "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
   "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/july/fact-sheet-ustr-section-301-action-response-failure-60-economies-ban-imports-produced-forced-labor",
   "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-failure-impose-and-effectively-enforce-prohibition-importation-goods-produced-forced",
@@ -96,7 +99,9 @@ function official(url=""){
            h==="federalregister.gov"||h.endsWith(".federalregister.gov")||
            h==="cbp.gov"||h.endsWith(".cbp.gov")||
            h==="usitc.gov"||h.endsWith(".usitc.gov")||
-           h==="hts.usitc.gov"||h==="trade.gov"||h.endsWith(".trade.gov");
+           h==="hts.usitc.gov"||h==="trade.gov"||h.endsWith(".trade.gov")||
+           h==="govinfo.gov"||h.endsWith(".govinfo.gov")||h==="uscode.house.gov"||
+           (h==="content.govdelivery.com"&&new URL(url).pathname.startsWith("/accounts/USDHSCBP/bulletins/"));
   }catch{return false;}
 }
 async function fetchPage(url){
@@ -106,7 +111,17 @@ async function fetchPage(url){
   });
   if(!r.ok)throw new Error(`${new URL(url).hostname} ${r.status}`);
   const html=await r.text();
-  return {url:r.url||url,html,text:stripTags(html).slice(0,18000)};
+  const stripped=stripTags(html);
+  // Include the operative legal text, not just the beginning of a long statute.
+  const sourceUrl=r.url||url;
+  const h=new URL(sourceUrl).hostname;
+  const markers=h==="uscode.house.gov"&&sourceUrl.includes("2703a")
+    ? [/\(h\)\s*Termination/i]
+    : (h==="govinfo.gov"||h.endsWith(".govinfo.gov"))&&sourceUrl.includes("PLAW-119publ103")
+      ? [/Section 213A\(h\) of the Caribbean Basin Economic Recovery Act/i] : [];
+  const match=markers.map(re=>stripped.match(re)).find(Boolean);
+  const excerpt=match ? stripped.slice(Math.max(0,match.index-250),match.index+1200)+"\n"+stripped.slice(0,10000) : stripped;
+  return {url:sourceUrl,html,text:excerpt.slice(0,18000)};
 }
 function extractOfficialLinks(page){
   const out=[],base=page.url;
@@ -244,7 +259,7 @@ CRITICAL:
 - The Feb. 24, 2026 Section 122 temporary 10% surcharge expired July 24, 2026 unless supplied newer official text explicitly shows an extension. Do not include an expired surcharge.
 - Nicaragua's separate Section 301 rate is 0% during 2026 if the supplied official source confirms it; future 2027/2028 rates belong in pending.
 - Haiti was not one of the listed 60 economies in the supplied Forced Labor Section 301 action. Do not assign that tariff to Haiti. Current 2026 official U.S. trade-preference evidence should be checked for HOPE/HELP/CBTPA; if active and the apparel qualifies, headline apparelEffectiveRate should be 0.
-- If current Haiti HOPE/HELP or any separate additional-duty status cannot be established from supplied current official sources, use VERIFY instead of guessing.
+- For Haiti, P.L. 119-103 §2009 amended 19 U.S.C. §2703a(h): the HOPE/HELP duty-free program is extended through December 31, 2028, not 2026. Do not attribute that same sunset to CBTPA, or equate the CBP quota period with the program expiration. If a later verified law changes the program, identify the new statute explicitly. Preserve conditional eligibility and separate duties. If current Haiti apparel eligibility or additional-duty status cannot be established from supplied official sources, use VERIFY instead of guessing.
 - If evidence is insufficient/conflicting: status VERIFY, currentAdditionalRate null.
 - Newer implementation/Federal Register notices override older announcements.
 
@@ -292,6 +307,22 @@ ${JSON.stringify(sources)}
 }
 
 
+const HAITI_HOPE_LAW={"title":"19 U.S.C. §2703a(h) — Haiti HOPE/HELP termination (P.L. 119-103 §2009)","url":"https://uscode.house.gov/us/usc/119-136/t19/s2703a/"};
+const HAITI_HOPE_ACT={"title":"Public Law 119-103 §2009 — Extension of Haiti Economic Lift Program","url":"https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm"};
+const HAITI_QUOTA_2027={"title":"CBP CSMS #70706565 — 2027 Haiti HOPE quota","url":"https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436e585?reqfrom=share"};
+function applyHaitiExpiry(doc, now=new Date()){
+  if(!doc||!Array.isArray(doc.countries)||now>=new Date("2029-01-01T05:00:00Z"))return doc;
+  const kr="HOPE/HELP는 법률(P.L. 119-103 §2009)에 따라 2028년 12월 31일까지 연장. 적격 의류·원산지·쿼터 요건 충족 시 해당 기본관세 면제. CBTPA는 별도 프로그램이며 다른 추가관세도 별도 확인.";
+  const en="HOPE/HELP extended through Dec. 31, 2028 under P.L. 119-103 §2009 for qualifying apparel subject to origin and quota requirements. CBTPA is a separate program; verify other additional duties independently.";
+  return {...doc,countries:doc.countries.map(row=>{
+    if(row.country!=="Haiti")return row;
+    const statusKr=row.status==="VERIFY"?"현재 관세율 확인 필요. ":"";
+    const statusEn=row.status==="VERIFY"?"Current duty rate requires verification. ":"";
+    const sources=[HAITI_HOPE_LAW,HAITI_HOPE_ACT,HAITI_QUOTA_2027,...(row.sources||[]).filter(s=>![HAITI_HOPE_LAW.url,HAITI_HOPE_ACT.url,HAITI_QUOTA_2027.url].includes(s.url))];
+    return {...row,currentLabelKr:statusKr+kr,currentLabelEn:statusEn+en,preference:{...row.preference,noteKr:kr,noteEn:en},sources};
+  })};
+}
+
 const NICARAGUA_CBP={title:"CBP CSMS #70770148 — Nicaragua Section 301",url:"https://content.govdelivery.com/bulletins/gd/USDHSCBP-437dde4",publishedDate:"2026-12-28"};
 function applyCbpGuidance(doc){
  if(!doc||!Array.isArray(doc.countries))return doc;
@@ -323,12 +354,12 @@ module.exports=async function handler(req,res){
   // 24h shared cache.
   if(saved&&saved.refreshStatus==="VERIFIED"&&ageMs(saved.asOf)<MAX_AGE_MS){
     res.setHeader("Cache-Control","s-maxage=3600, stale-while-revalidate=7200");
-    return res.status(200).json({...applyCbpGuidance(saved),stale:false,servedFrom:"saved"});
+    return res.status(200).json({...applyHaitiExpiry(applyCbpGuidance(saved)),stale:false,servedFrom:"saved"});
   }
 
   try{
     const sources=await collectSources();
-    const fresh=applyCbpGuidance(await verifyWithGemini(sources,saved));
+    const fresh=applyHaitiExpiry(applyCbpGuidance(await verifyWithGemini(sources,saved)));
     try{await saveSaved(fresh,sha);}catch(e){console.error("[Tariff] GitHub save failed",e);}
     res.setHeader("Cache-Control","s-maxage=3600, stale-while-revalidate=7200");
     return res.status(200).json({...fresh,servedFrom:"fresh",sourceCount:sources.length});
@@ -336,7 +367,7 @@ module.exports=async function handler(req,res){
     console.error("[Tariff] refresh failed",e);
     if(saved){
       return res.status(200).json({
-        ...applyCbpGuidance(saved),stale:true,refreshStatus:"STALE_FALLBACK",
+        ...applyHaitiExpiry(applyCbpGuidance(saved)),stale:true,refreshStatus:"STALE_FALLBACK",
         refreshError:e?.message||"Daily tariff refresh failed",servedFrom:"stale"
       });
     }

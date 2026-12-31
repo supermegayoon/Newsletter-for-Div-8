@@ -384,14 +384,14 @@
       "apparelEffectiveRate": 0,
       "currentAdditionalRate": 0,
       "status": "CURRENT",
-      "currentLabelKr": "HOPE/HELP/CBTPA 적격 의류: 무관세 0% · 2026년 12월 31일까지 연장됨 (강제노동 301조 60개 경제권 명단 미포함)",
-      "currentLabelEn": "HOPE/HELP/CBTPA qualifying apparel: currently duty-free 0% · extended through Dec. 31, 2026 (not one of the 60 economies in Forced Labor Section 301 action)",
+      "currentLabelKr": "HOPE/HELP는 법률(P.L. 119-103 §2009)에 따라 2028년 12월 31일까지 연장. 적격 의류·원산지·쿼터 요건 충족 시 해당 기본관세 면제. CBTPA는 별도 프로그램이며 다른 추가관세도 별도 확인.",
+      "currentLabelEn": "HOPE/HELP extended through Dec. 31, 2028 under P.L. 119-103 §2009 for qualifying apparel subject to origin and quota requirements. CBTPA is a separate program; verify other additional duties independently.",
       "components": [],
       "preference": {
         "program": "HOPE/HELP/CBTPA",
         "status": "ACTIVE",
-        "noteKr": "적격 의류 및 원산지/쿼터 요건 충족 시 2026년 12월 31일까지 무관세 혜택 적용",
-        "noteEn": "Duty-free preference active through December 31, 2026, for qualifying apparel"
+        "noteKr": "HOPE/HELP는 법률(P.L. 119-103 §2009)에 따라 2028년 12월 31일까지 연장. 적격 의류·원산지·쿼터 요건 충족 시 해당 기본관세 면제. CBTPA는 별도 프로그램이며 다른 추가관세도 별도 확인.",
+        "noteEn": "HOPE/HELP extended through Dec. 31, 2028 under P.L. 119-103 §2009 for qualifying apparel subject to origin and quota requirements. CBTPA is a separate program; verify other additional duties independently."
       },
       "trq": {
         "status": "ACTIVE",
@@ -401,6 +401,18 @@
       },
       "pending": [],
       "sources": [
+        {
+          "title": "19 U.S.C. §2703a(h) — Haiti HOPE/HELP termination (P.L. 119-103 §2009)",
+          "url": "https://uscode.house.gov/us/usc/119-136/t19/s2703a/"
+        },
+        {
+          "title": "Public Law 119-103 §2009 — Extension of Haiti Economic Lift Program",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ103/html/PLAW-119publ103.htm"
+        },
+        {
+          "title": "CBP CSMS #70706565 — 2027 Haiti HOPE quota",
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436e585?reqfrom=share"
+        },
         {
           "title": "Haiti Trade Preference",
           "url": "https://www.trade.gov/haiti-trade-preference"
