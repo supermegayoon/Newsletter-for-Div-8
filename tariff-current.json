@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "asOf": "2027-01-01T04:50:24.362Z",
+  "asOf": "2027-01-02T07:31:36.556Z",
   "basis": "APPAREL MODE: current effective duty treatment for qualifying apparel; FTA/preference base duty reflected.",
   "mode": "APPAREL",
   "refreshStatus": "VERIFIED",
@@ -209,8 +209,8 @@
         },
         {
           "name": "Nicaragua Labor Rights Section 301 Duty",
-          "rate": 0,
-          "status": "PENDING",
+          "rate": 10,
+          "status": "CONDITIONAL",
           "effectiveDate": "2027-01-01",
           "noteKr": "CBP CSMS #70770148: Nicaragua 노동인권 Section 301 — 2027-01-01부터 비-CAFTA-DR 원산지 적용 대상 +10%, 2028-01-01부터 +15%. CAFTA-DR 원산지 충족품은 면제(SPI P/P+). 기존 기타 관세 별도.",
           "noteEn": "CBP CSMS #70770148: Nicaragua labor-rights Section 301 +10% on covered non-CAFTA-DR-originating entries from Jan 1, 2027; +15% from Jan 1, 2028. CAFTA-DR originating goods exempt with SPI P/P+. Other duties remain separate."
@@ -231,8 +231,8 @@
       "pending": [
         {
           "name": "Nicaragua Labor Rights Section 301 Duty — non-CAFTA-DR only",
-          "rate": 10,
-          "effectiveDate": "2027-01-01",
+          "rate": 15,
+          "effectiveDate": "2028-01-01",
           "noteKr": "CBP CSMS #70770148: Nicaragua 노동인권 Section 301 — 2027-01-01부터 비-CAFTA-DR 원산지 적용 대상 +10%, 2028-01-01부터 +15%. CAFTA-DR 원산지 충족품은 면제(SPI P/P+). 기존 기타 관세 별도.",
           "noteEn": "CBP CSMS #70770148: Nicaragua labor-rights Section 301 +10% on covered non-CAFTA-DR-originating entries from Jan 1, 2027; +15% from Jan 1, 2028. CAFTA-DR originating goods exempt with SPI P/P+. Other duties remain separate."
         }
@@ -247,14 +247,6 @@
           "title": "CBP CSMS #69326983 — CAFTA-DR textile/apparel exemption (9903.05.95)",
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",
           "publishedDate": "2026-07-23"
-        },
-        {
-          "title": "USTR Section 301 Action on Nicaragua’s Acts, Policies, and Practices Relating to Labor Rights, Human Rights and Fundamental Freedoms, and the Rule of Law",
-          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2025/december/ustr-section-301-action-nicaraguas-acts-policies-and-practices-relating-labor-rights-human-rights"
-        },
-        {
-          "title": "USTR Takes Action in Forced Labor Section 301 Investigations",
-          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations"
         }
       ],
       "caftaForcedLaborExemption": {
@@ -267,7 +259,7 @@
       "nicaraguaSection301": {
         "cbpNotice": "70770148",
         "heading": "9903.89.01",
-        "rateNonCaftaDR": 0,
+        "rateNonCaftaDR": 10,
         "rate2027": 10,
         "rate2028": 15,
         "effectiveDate": "2027-01-01",
@@ -317,10 +309,6 @@
           "title": "CBP CSMS #69326983 — CAFTA-DR textile/apparel exemption (9903.05.95)",
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",
           "publishedDate": "2026-07-23"
-        },
-        {
-          "title": "USTR Takes Action in Forced Labor Section 301 Investigations",
-          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations"
         }
       ],
       "caftaForcedLaborExemption": {
@@ -367,10 +355,6 @@
           "title": "CBP CSMS #69326983 — CAFTA-DR textile/apparel exemption (9903.05.95)",
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",
           "publishedDate": "2026-07-23"
-        },
-        {
-          "title": "USTR Takes Action in Forced Labor Section 301 Investigations",
-          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations"
         }
       ],
       "caftaForcedLaborExemption": {
@@ -417,10 +401,6 @@
           "title": "CBP CSMS #69326983 — CAFTA-DR textile/apparel exemption (9903.05.95)",
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/421d887",
           "publishedDate": "2026-07-23"
-        },
-        {
-          "title": "USTR Takes Action in Forced Labor Section 301 Investigations",
-          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations"
         }
       ],
       "caftaForcedLaborExemption": {
@@ -447,9 +427,9 @@
       },
       "trq": {
         "status": "ACTIVE",
-        "effectiveDate": "",
-        "noteKr": "Value-Added, Woven, Knit TPL 등 HOPE/HELP 및 CBTPA 쿼터 프로그램 활성",
-        "noteEn": "HOPE/HELP and CBTPA quota programs (Value-Added, Woven, Knit TPLs) active"
+        "effectiveDate": "2026-12-21",
+        "noteKr": "2027 Haiti HOPE 쿼터 및 TPL 활성 (CBP Quota Bulletin 26-409)",
+        "noteEn": "2027 Haiti HOPE quotas and TPLs active (CBP Quota Bulletin 26-409)"
       },
       "pending": [],
       "sources": [
@@ -464,10 +444,6 @@
         {
           "title": "CBP CSMS #70706565 — 2027 Haiti HOPE quota",
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436e585?reqfrom=share"
-        },
-        {
-          "title": "Haiti Trade Preference",
-          "url": "https://www.trade.gov/haiti-trade-preference"
         }
       ]
     }
